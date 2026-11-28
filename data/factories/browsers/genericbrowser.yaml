@@ -1463,6 +1463,7 @@ rules:
   /stripesiteinspector/i: stripe-site-inspector
   /agent-hunt-research/i: agent-hunt-research
   /img-dataset-fetcher/i: img-dataset-fetcher
+  /totalemailextractor/i: total-email-extractor
   # @todo
   /steamchaturllookup/i: steam-chat-url-lookup
   /dynatracesynthetic/i: dynatrace-synthetic
@@ -1892,6 +1893,7 @@ rules:
   /semaltindexer/i: semalt-indexer
   /liberatoribot/i: liberatori-bot
   /image-fetcher/i: image-fetcher
+  /agenttrustbot/i: agent-trust-bot
   # @todo
   /researchscan/i: rwth-aachen-researchscan
   /dataprovider/i: dataprovider-spider
@@ -2138,6 +2140,7 @@ rules:
   /laboreyebot/i: labor-eye-bot
   /deepleadbot/i: deep-lead-bot
   /a11yscanbot/i: a11y-scan-bot
+  /fragsvenbot/i: frag-sven-bot
   # @todo
   /domainscan/i: domainscan-server-monitoring
   /jobroboter/i: jobroboter
@@ -2379,6 +2382,7 @@ rules:
   /marvenbot/i: marven-bot
   /eriounbot/i: erioun-bot
   /minakibot/i: minaki-bot
+  /fisionbot/i: fision-bot
   # @todo:
   /neevabot/i: neevabot
   /msoffice/i: office
@@ -2766,13 +2770,13 @@ rules:
   /scraper/i: generic-bot
   /connect/i: generic-bot
   /monitor/i: generic-bot
-  /fetcher/i: generic-bot
   /finder/i: generic-bot
   /spider/i: generic-bot
   /lookup/i: generic-bot
   /crawl/i: generic-bot
   /probe/i: generic-bot
   /index/i: generic-bot
+  /fetch/i: generic-bot
   /bot\//i: generic-bot
   /^searchbot\/[0-9\.]+$/i: search-bot
   /^mozilla\/[0-9]\.0 \(compatible\)$/i: generic-bot

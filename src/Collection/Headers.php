@@ -493,6 +493,7 @@ final readonly class Headers
                         case 'sebot-wa':
                         case 'liberatori-bot':
                         case 'wechat-app':
+                        case 'google-news':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 

@@ -431,6 +431,8 @@ enum Os: string implements OsInterface
 
     case fortiOS = 'FortiOS';
 
+    case knoppix = 'Knoppix';
+
     /**
      * @throws void
      *
@@ -638,6 +640,7 @@ enum Os: string implements OsInterface
             'hyperos', 'hyper-os' => self::hyperOS,
             'myos', 'my-os' => self::myOS,
             'fortios', 'forti-os' => self::fortiOS,
+            'knoppix' => self::knoppix,
             default => self::unknown,
         };
     }
@@ -762,6 +765,7 @@ enum Os: string implements OsInterface
             self::fydeOS => 'fyde',
             self::myOS => 'zte',
             self::fortiOS => 'fortinet',
+            self::knoppix => 'klaus-knopper',
             default => null,
         };
     }

@@ -1705,6 +1705,14 @@ final class OsTest extends TestCase
                 'version' => ['factory' => null, 'search' => null],
                 'key' => 'webian',
             ],
+            [
+                'type' => 'Knoppix',
+                'name' => 'Knoppix',
+                'marketingName' => 'Knoppix',
+                'company' => 'klaus-knopper',
+                'version' => ['factory' => null, 'search' => null],
+                'key' => 'knoppix',
+            ],
         ];
     }
 }

@@ -15232,6 +15232,15 @@ agent-trust-collector:
     search:
       - AgentTrust-Collector
   engine: unknown
+agent-trust-bot:
+  name: AgentTrustBot
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - AgentTrustBot
+  engine: unknown
 hud-hud-host-probe:
   name: HudHud-HostProbe
   manufacturer: unknown
@@ -17032,4 +17041,31 @@ minaki-bot:
     factory: \BrowserDetector\Version\VersionBuilderFactory
     search:
       - MinakiBot
+  engine: unknown
+fision-bot:
+  name: FisionBot
+  manufacturer: ismailov-consulting
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - FisionBot
+  engine: unknown
+total-email-extractor:
+  name: TotalEmailExtractor
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - TotalEmailExtractor
+  engine: unknown
+frag-sven-bot:
+  name: FragSvenBot
+  manufacturer: sven-lentwojt
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - FragSvenBot
   engine: unknown
