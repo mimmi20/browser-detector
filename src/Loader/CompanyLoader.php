@@ -21,7 +21,7 @@ use UaResult\Company\Company;
 final readonly class CompanyLoader implements CompanyLoaderInterface
 {
     /**
-     * @phpstan-param Data\DataInterface&Data\Company $initData
+     * @param Data\Company&Data\DataInterface $initData
      *
      * @throws void
      */

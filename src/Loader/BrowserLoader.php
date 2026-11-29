@@ -31,7 +31,7 @@ final class BrowserLoader implements BrowserLoaderInterface
     use VersionFactoryTrait;
 
     /**
-     * @phpstan-param Data\DataInterface&Data\Client $initData
+     * @param Data\Client&Data\DataInterface $initData
      *
      * @throws void
      */

@@ -28,7 +28,7 @@ use UaResult\Device\Display;
 final readonly class DeviceLoader implements DeviceLoaderInterface
 {
     /**
-     * @phpstan-param Data\DataInterface&Data\Device $initData
+     * @param Data\DataInterface&Data\Device $initData
      *
      * @throws void
      */

@@ -64,7 +64,7 @@ final class XOperaminiPhoneUaDeviceCodeTest extends TestCase
             ->expects(self::once())
             ->method('normalize')
             ->with($value)
-            ->willReturn(value: null);
+            ->willReturn(null);
 
         $xOperaminiPhoneUaDeviceCode = new XOperaminiPhoneUaDeviceCode(
             deviceParser: $deviceParser,

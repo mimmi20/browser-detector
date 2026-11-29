@@ -155,7 +155,7 @@ final class SafariTest extends TestCase
             ->expects(self::once())
             ->method('mapSafariVersion')
             ->with($mappedVersion)
-            ->willReturn(value: null);
+            ->willReturn(null);
 
         assert($versionBuilder instanceof VersionFactoryInterface);
         assert($safariHelper instanceof SafariInterface);
@@ -325,7 +325,7 @@ final class SafariTest extends TestCase
             ->expects(self::once())
             ->method('mapSafariVersion')
             ->with($version)
-            ->willReturn(value: null);
+            ->willReturn(null);
 
         assert($versionBuilder instanceof VersionFactoryInterface);
         assert($safariHelper instanceof SafariInterface);
@@ -360,7 +360,7 @@ final class SafariTest extends TestCase
             ->expects(self::once())
             ->method('mapSafariVersion')
             ->with($version)
-            ->willReturn(value: null);
+            ->willReturn(null);
 
         assert($versionBuilder instanceof VersionFactoryInterface);
         assert($safariHelper instanceof SafariInterface);

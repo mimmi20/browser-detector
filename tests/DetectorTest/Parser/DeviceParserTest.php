@@ -258,7 +258,7 @@ final class DeviceParserTest extends TestCase
         $mobileDevice
             ->expects(self::once())
             ->method('isMobile')
-            ->willReturn(value: true);
+            ->willReturn(true);
 
         $tvDevice = $this->createMock(TvInterface::class);
         $tvDevice
@@ -319,13 +319,13 @@ final class DeviceParserTest extends TestCase
         $mobileDevice
             ->expects(self::once())
             ->method('isMobile')
-            ->willReturn(value: false);
+            ->willReturn(false);
 
         $tvDevice = $this->createMock(TvInterface::class);
         $tvDevice
             ->expects(self::once())
             ->method('isTvDevice')
-            ->willReturn(value: true);
+            ->willReturn(true);
 
         $desktopDevice = $this->createMock(DesktopInterface::class);
         $desktopDevice
@@ -381,19 +381,19 @@ final class DeviceParserTest extends TestCase
         $mobileDevice
             ->expects(self::once())
             ->method('isMobile')
-            ->willReturn(value: false);
+            ->willReturn(false);
 
         $tvDevice = $this->createMock(TvInterface::class);
         $tvDevice
             ->expects(self::once())
             ->method('isTvDevice')
-            ->willReturn(value: false);
+            ->willReturn(false);
 
         $desktopDevice = $this->createMock(DesktopInterface::class);
         $desktopDevice
             ->expects(self::once())
             ->method('isDesktopDevice')
-            ->willReturn(value: true);
+            ->willReturn(true);
 
         $deviceParser = new DeviceParser(
             $darwinParser,
@@ -443,19 +443,19 @@ final class DeviceParserTest extends TestCase
         $mobileDevice
             ->expects(self::once())
             ->method('isMobile')
-            ->willReturn(value: false);
+            ->willReturn(false);
 
         $tvDevice = $this->createMock(TvInterface::class);
         $tvDevice
             ->expects(self::once())
             ->method('isTvDevice')
-            ->willReturn(value: false);
+            ->willReturn(false);
 
         $desktopDevice = $this->createMock(DesktopInterface::class);
         $desktopDevice
             ->expects(self::once())
             ->method('isDesktopDevice')
-            ->willReturn(value: false);
+            ->willReturn(false);
 
         $deviceParser = new DeviceParser(
             $darwinParser,

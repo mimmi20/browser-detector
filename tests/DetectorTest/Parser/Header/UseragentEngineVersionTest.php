@@ -245,7 +245,7 @@ final class UseragentEngineVersionTest extends TestCase
         $version
             ->expects(self::once())
             ->method('getVersion')
-            ->willReturn(value: null);
+            ->willReturn(null);
 
         $loadedEngine = $this->createMock(EngineInterface::class);
         $loadedEngine

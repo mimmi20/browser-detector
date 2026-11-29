@@ -70,7 +70,7 @@ final class XUcbrowserDeviceUaPlatformCodeTest extends TestCase
             ->expects(self::once())
             ->method('normalize')
             ->with($value)
-            ->willReturn(value: null);
+            ->willReturn(null);
 
         $xUcbrowserDeviceUaPlatformCode = new XUcbrowserDeviceUaPlatformCode(
             platformParser: $platformParser,

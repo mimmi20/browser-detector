@@ -65,7 +65,7 @@ final class XOperaminiPhoneUaEngineCodeTest extends TestCase
             ->expects(self::once())
             ->method('normalize')
             ->with($value)
-            ->willReturn(value: null);
+            ->willReturn(null);
 
         $xOperaminiPhoneUaEngineCode = new XOperaminiPhoneUaEngineCode(
             engineParser: $engineParser,
