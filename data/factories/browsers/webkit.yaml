@@ -311,14 +311,18 @@ rules:
   /mywatchparty/i: my-watch-party
   /focuskeeper/i: focus-keeper
   /yolobrowser/i: yolo-browser
+  '/em ?client/i': em-client
   /turtlecast/i: turtlecast
   /imoandroid/i: imo-international-calls-chat
   /ravesocial/i: rave-social
   /aliexpress/i: ali-express
   /citrixvpn/i: citrix-vpn
+  /chatgpt\//i: chatgpt-app
+  /startpage/i: startpage-private-search-engine
   /kobo.+\//i: kobo-ereader
   /sleipnir/i: sleipnir
   /netflix/i: netflix-app
+  /acrobat/i: adobe-acrobat-reader
   /hcom\//i: hotels-com
   /edga\//i: 'edge mobile for android'
   /edgw\//i: 'edge webview'
@@ -450,6 +454,7 @@ rules:
   /spotify/i: spotify-app
   /shapbot/i: shap-bot
   /grokapp/i: grok-app
+  /brave/i: brave
   /safari/i: safari
   /grindr/i: grindr
   /readkit/i: readkit
@@ -485,7 +490,6 @@ rules:
   /rubybrowser/i: ruby-browser
   /iheartradio/i: iheart-radio
   /radiopublic/i: radio-public
-  /chatgpt\//i: chatgpt-app
   /linkdexbot/i: 'linkdex bot'
   /arcmobile2/i: arc-search
   /xiaoyuzhou/i: xiao-yu-zhou

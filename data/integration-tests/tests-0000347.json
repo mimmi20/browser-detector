@@ -3127,7 +3127,7 @@
         "bits": 0
       },
       "client": {
-        "name": "TrustBot",
+        "name": "AgentTrustBot",
         "modus": null,
         "version": "1.0.0",
         "manufacturer": "unknown",
@@ -3827,12 +3827,12 @@
         "bits": 0
       },
       "client": {
-        "name": "Chrome",
+        "name": "Generic Bot",
         "modus": null,
-        "version": "130.0.0",
-        "manufacturer": "google",
-        "type": "browser",
-        "isbot": false,
+        "version": null,
+        "manufacturer": "unknown",
+        "type": "crawler",
+        "isbot": true,
         "bits": 0
       },
       "os": {
@@ -4677,12 +4677,12 @@
         "bits": 0
       },
       "client": {
-        "name": "Chrome",
+        "name": "Generic Bot",
         "modus": null,
-        "version": "131.0.0.0",
-        "manufacturer": "google",
-        "type": "browser",
-        "isbot": false,
+        "version": null,
+        "manufacturer": "unknown",
+        "type": "crawler",
+        "isbot": true,
         "bits": 0
       },
       "os": {

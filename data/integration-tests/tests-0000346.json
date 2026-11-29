@@ -2177,12 +2177,12 @@
         "bits": 0
       },
       "client": {
-        "name": "Firefox",
+        "name": "Generic Bot",
         "modus": null,
-        "version": "128.0.0",
-        "manufacturer": "mozilla-foundation",
-        "type": "browser",
-        "isbot": false,
+        "version": null,
+        "manufacturer": "unknown",
+        "type": "crawler",
+        "isbot": true,
         "bits": 0
       },
       "os": {
@@ -4727,10 +4727,10 @@
         "bits": 0
       },
       "client": {
-        "name": "nbot",
+        "name": "FisionBot",
         "modus": null,
         "version": "1.0.0",
-        "manufacturer": "unknown",
+        "manufacturer": "ismailov-consulting",
         "type": "crawler",
         "isbot": true,
         "bits": 0
@@ -4786,10 +4786,10 @@
         "bits": 0
       },
       "os": {
-        "name": "Linux",
-        "marketingName": "Linux",
+        "name": "Knoppix",
+        "marketingName": "Knoppix",
         "version": null,
-        "manufacturer": "linux-foundation",
+        "manufacturer": "klaus-knopper",
         "bits": 0
       },
       "engine": {

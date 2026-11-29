@@ -210,7 +210,8 @@ rules:
   /ethicrawl/i: ethicrawl
   /gaisbot/i: gais-bot
   /thinkchaos/i: think-chaos
-  '/(?<![\/\(])robots(?!\.txt)|testcrawler/i': testcrawler
+  /robotstxtfetcher/i: robots-txt-fetcher
+  '/(?<![\/\(])robots(?![\._\-]txt)|testcrawler/i': testcrawler
   /mediumbot-metatagfetcher/i: mediumbot-metatag-fetcher
   /mediumbot-proxyfetcher/i: mediumbot-proxy-fetcher
   /arquivo-web-crawler/i: arquivo-web-crawler
@@ -1499,6 +1500,7 @@ rules:
   /mediahomepagecheck/i: media-homepage-check
   /clairmap-sitecrawl/i: clairmap-sitecrawl
   /pdf-metadata-check/i: pdf-metadata-check
+  /ilaromarketscanbot/i: ilaro-market-scan-bot
   # @todo
   /digitalshadowsbot/i: digital-shadows-bot
   /netpeakcheckerbot/i: netpeak-checker-bot
@@ -1894,6 +1896,9 @@ rules:
   /liberatoribot/i: liberatori-bot
   /image-fetcher/i: image-fetcher
   /agenttrustbot/i: agent-trust-bot
+  /logoonmoonbot/i: logo-on-moon-bot
+  /adnimationbot/i: adnimation-bot
+  /whogetsmydata/i: who-gets-my-data
   # @todo
   /researchscan/i: rwth-aachen-researchscan
   /dataprovider/i: dataprovider-spider
@@ -2141,6 +2146,7 @@ rules:
   /deepleadbot/i: deep-lead-bot
   /a11yscanbot/i: a11y-scan-bot
   /fragsvenbot/i: frag-sven-bot
+  /fontscanbot/i: font-scan-bot
   # @todo
   /domainscan/i: domainscan-server-monitoring
   /jobroboter/i: jobroboter
@@ -2520,6 +2526,7 @@ rules:
   /uternbot/i: utern-bot
   /favi\.sh/i: favi-sh
   /ant-html/i: ant-html
+  /ousanbot/i: ousan-bot
   # @todo:
   /whatcms/i: what-cms
   /phoenix/i: phoenix

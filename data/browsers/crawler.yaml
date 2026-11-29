@@ -17069,3 +17069,66 @@ frag-sven-bot:
     search:
       - FragSvenBot
   engine: unknown
+logo-on-moon-bot:
+  name: LogoOnMoonBot
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - LogoOnMoonBot
+  engine: unknown
+ilaro-market-scan-bot:
+  name: IlaroMarketScanBot
+  manufacturer: ilaro
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - IlaroMarketScanBot
+  engine: unknown
+adnimation-bot:
+  name: AdnimationBot
+  manufacturer: adnimation
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - AdnimationBot
+  engine: unknown
+font-scan-bot:
+  name: FontScanBot
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - FontScanBot
+  engine: unknown
+who-gets-my-data:
+  name: WhoGetsMyData
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - WhoGetsMyData
+  engine: unknown
+robots-txt-fetcher:
+  name: RobotsTxtFetcher
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - RobotsTxtFetcher
+  engine: unknown
+ousan-bot:
+  name: OusanBot
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - OusanBot
+  engine: unknown
