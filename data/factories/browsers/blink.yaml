@@ -249,9 +249,11 @@ rules:
   /com\.google\.maps|androidmapswebview/i: google-maps
   '/valve steam gameoverlay/i': steam-in-game-overlay
   /ok(?:android|ios|app)/i: odnoklassniki
+  /corpmap-redirectcheck/i: corp-map-redirect-check
   /loungescale-research/i: lounge-scale-research
   '/trill app_version/i': tiktok
   /aliexpressandroid/i: ali-express
+  /kundensuche-check/i: kundensuche-check
   /reddit\/version/i: reddit-app
   /surfsharkandroid/i: surfshark-app
   /topsecret\.chat/i: top-secret-chat

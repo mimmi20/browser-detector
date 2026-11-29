@@ -503,6 +503,7 @@ rules:
   '/citrix(?:receiver| workspace| viewer)|cwawebview|cwa\//i': citrix-workspace
   /oupeng|com\.oupeng\.browser/i: 'oupeng browser'
   /amazonmusic|^harley/i: amazon-music
+  /rcappmobile/i: ring-central-app
   /pulse\//i: pulse
   /focusios/i: 'firefox focus ios'
   /himalaya/i: himalaya
