@@ -64,7 +64,7 @@ final class XUcbrowserDeviceUaDeviceCodeTest extends TestCase
             ->expects(self::once())
             ->method('normalize')
             ->with($value)
-            ->willReturn(value: null);
+            ->willReturn(null);
 
         $xUcbrowserDeviceUaDeviceCode = new XUcbrowserDeviceUaDeviceCode(
             deviceParser: $deviceParser,

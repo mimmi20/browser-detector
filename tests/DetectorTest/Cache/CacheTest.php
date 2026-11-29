@@ -42,12 +42,12 @@ final class CacheTest extends TestCase
             ->expects(self::once())
             ->method('set')
             ->with($cacheId, ['content' => serialize($version)])
-            ->willReturn(value: true);
+            ->willReturn(true);
         $adapter
             ->expects(self::once())
             ->method('has')
             ->with($cacheId)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $adapter
             ->expects(self::once())
             ->method('get')
@@ -87,11 +87,11 @@ final class CacheTest extends TestCase
             ->expects(self::once())
             ->method('has')
             ->with('version')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $adapter
             ->expects(self::once())
             ->method('set')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $adapter
             ->expects(self::never())
             ->method('get');
@@ -130,16 +130,16 @@ final class CacheTest extends TestCase
             ->expects(self::once())
             ->method('has')
             ->with('version')
-            ->willReturn(value: true);
+            ->willReturn(true);
         $adapter
             ->expects(self::once())
             ->method('set')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $adapter
             ->expects(self::once())
             ->method('get')
             ->with('version')
-            ->willReturn(value: null);
+            ->willReturn(null);
         $adapter
             ->expects(self::never())
             ->method('delete');
@@ -175,7 +175,7 @@ final class CacheTest extends TestCase
             ->expects(self::once())
             ->method('has')
             ->with('version')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $adapter
             ->expects(self::never())
             ->method('set');

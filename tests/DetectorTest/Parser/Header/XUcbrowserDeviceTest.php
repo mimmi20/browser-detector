@@ -80,7 +80,7 @@ final class XUcbrowserDeviceTest extends TestCase
             ->expects($searchCode ? self::once() : self::never())
             ->method('getItem')
             ->with(mb_strtolower($normalitedUa))
-            ->willReturn(value: null);
+            ->willReturn(null);
 
         $logger = $this->createMock(LoggerInterface::class);
         $logger
@@ -332,7 +332,7 @@ final class XUcbrowserDeviceTest extends TestCase
             ->expects(self::once())
             ->method('normalize')
             ->with($value)
-            ->willReturn(value: null);
+            ->willReturn(null);
 
         $mappingFileParser = $this->createMock(MappingfileLoaderInterface::class);
         $mappingFileParser

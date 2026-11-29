@@ -135,7 +135,7 @@ final class BrowserLoaderTest extends TestCase
             ->expects(self::once())
             ->method('getItem')
             ->with('test-key')
-            ->willReturn(value: null);
+            ->willReturn(null);
 
         $companyLoader = $this->createMock(CompanyLoaderInterface::class);
         $companyLoader

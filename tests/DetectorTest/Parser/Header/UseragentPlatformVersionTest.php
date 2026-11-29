@@ -142,7 +142,7 @@ final class UseragentPlatformVersionTest extends TestCase
             ->expects(self::once())
             ->method('normalize')
             ->with($value)
-            ->willReturn(value: null);
+            ->willReturn(null);
 
         $useragentPlatformVersion = new UseragentPlatformVersion(
             platformParser: $platformParser,
@@ -180,7 +180,7 @@ final class UseragentPlatformVersionTest extends TestCase
             ->expects(self::once())
             ->method('normalize')
             ->with($value)
-            ->willReturn(value: null);
+            ->willReturn(null);
 
         $useragentPlatformVersion = new UseragentPlatformVersion(
             platformParser: $platformParser,

@@ -79,7 +79,7 @@ final class DetectorTest extends TestCase
         $header
             ->expects(self::never())
             ->method('hasDeviceIsMobile')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getDeviceIsMobile');
@@ -156,7 +156,7 @@ final class DetectorTest extends TestCase
             ->expects(self::once())
             ->method('hasItem')
             ->with($hash)
-            ->willReturn(value: true);
+            ->willReturn(true);
         $cache
             ->expects(self::once())
             ->method('getItem')
@@ -242,35 +242,35 @@ final class DetectorTest extends TestCase
         $header
             ->expects(self::once())
             ->method('hasDeviceArchitecture')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getDeviceArchitecture');
         $header
             ->expects(self::once())
             ->method('hasDeviceBitness')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getDeviceBitness');
         $header
             ->expects(self::once())
             ->method('hasDeviceIsMobile')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getDeviceIsMobile');
         $header
             ->expects(self::once())
             ->method('hasDeviceCode')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getDeviceCode');
         $header
             ->expects(self::once())
             ->method('hasClientCode')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getClientCode');
@@ -283,28 +283,28 @@ final class DetectorTest extends TestCase
         $header
             ->expects(self::once())
             ->method('hasPlatformCode')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getPlatformCode');
         $header
             ->expects(self::once())
             ->method('hasPlatformVersion')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getPlatformVersionWithOs');
         $header
             ->expects(self::once())
             ->method('hasEngineCode')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getEngineCode');
         $header
             ->expects(self::once())
             ->method('hasEngineVersion')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getEngineVersionWithEngine');
@@ -383,7 +383,7 @@ final class DetectorTest extends TestCase
             ->expects(self::once())
             ->method('hasItem')
             ->with($hash)
-            ->willReturn(value: false);
+            ->willReturn(false);
         $cache
             ->expects(self::never())
             ->method('getItem');
@@ -471,7 +471,7 @@ final class DetectorTest extends TestCase
         $header
             ->expects(self::once())
             ->method('hasDeviceArchitecture')
-            ->willReturn(value: true);
+            ->willReturn(true);
         $header
             ->expects(self::once())
             ->method('getDeviceArchitecture')
@@ -479,28 +479,28 @@ final class DetectorTest extends TestCase
         $header
             ->expects(self::once())
             ->method('hasDeviceBitness')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getDeviceBitness');
         $header
             ->expects(self::once())
             ->method('hasDeviceIsMobile')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getDeviceIsMobile');
         $header
             ->expects(self::once())
             ->method('hasDeviceCode')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getDeviceCode');
         $header
             ->expects(self::once())
             ->method('hasClientCode')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getClientCode');
@@ -513,28 +513,28 @@ final class DetectorTest extends TestCase
         $header
             ->expects(self::once())
             ->method('hasPlatformCode')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getPlatformCode');
         $header
             ->expects(self::once())
             ->method('hasPlatformVersion')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getPlatformVersionWithOs');
         $header
             ->expects(self::once())
             ->method('hasEngineCode')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getEngineCode');
         $header
             ->expects(self::once())
             ->method('hasEngineVersion')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getEngineVersionWithEngine');
@@ -613,7 +613,7 @@ final class DetectorTest extends TestCase
             ->expects(self::once())
             ->method('hasItem')
             ->with($hash)
-            ->willReturn(value: false);
+            ->willReturn(false);
         $cache
             ->expects(self::never())
             ->method('getItem');
@@ -700,14 +700,14 @@ final class DetectorTest extends TestCase
         $header
             ->expects(self::once())
             ->method('hasDeviceArchitecture')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getDeviceArchitecture');
         $header
             ->expects(self::once())
             ->method('hasDeviceBitness')
-            ->willReturn(value: true);
+            ->willReturn(true);
         $header
             ->expects(self::once())
             ->method('getDeviceBitness')
@@ -715,21 +715,21 @@ final class DetectorTest extends TestCase
         $header
             ->expects(self::once())
             ->method('hasDeviceIsMobile')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getDeviceIsMobile');
         $header
             ->expects(self::once())
             ->method('hasDeviceCode')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getDeviceCode');
         $header
             ->expects(self::once())
             ->method('hasClientCode')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getClientCode');
@@ -742,28 +742,28 @@ final class DetectorTest extends TestCase
         $header
             ->expects(self::once())
             ->method('hasPlatformCode')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getPlatformCode');
         $header
             ->expects(self::once())
             ->method('hasPlatformVersion')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getPlatformVersionWithOs');
         $header
             ->expects(self::once())
             ->method('hasEngineCode')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getEngineCode');
         $header
             ->expects(self::once())
             ->method('hasEngineVersion')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getEngineVersionWithEngine');
@@ -842,7 +842,7 @@ final class DetectorTest extends TestCase
             ->expects(self::once())
             ->method('hasItem')
             ->with($hash)
-            ->willReturn(value: false);
+            ->willReturn(false);
         $cache
             ->expects(self::never())
             ->method('getItem');
@@ -928,36 +928,36 @@ final class DetectorTest extends TestCase
         $header
             ->expects(self::once())
             ->method('hasDeviceArchitecture')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getDeviceArchitecture');
         $header
             ->expects(self::once())
             ->method('hasDeviceBitness')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getDeviceBitness');
         $header
             ->expects(self::once())
             ->method('hasDeviceIsMobile')
-            ->willReturn(value: true);
+            ->willReturn(true);
         $header
             ->expects(self::once())
             ->method('getDeviceIsMobile')
-            ->willReturn(value: true);
+            ->willReturn(true);
         $header
             ->expects(self::once())
             ->method('hasDeviceCode')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getDeviceCode');
         $header
             ->expects(self::once())
             ->method('hasClientCode')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getClientCode');
@@ -970,28 +970,28 @@ final class DetectorTest extends TestCase
         $header
             ->expects(self::once())
             ->method('hasPlatformCode')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getPlatformCode');
         $header
             ->expects(self::once())
             ->method('hasPlatformVersion')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getPlatformVersionWithOs');
         $header
             ->expects(self::once())
             ->method('hasEngineCode')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getEngineCode');
         $header
             ->expects(self::once())
             ->method('hasEngineVersion')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getEngineVersionWithEngine');
@@ -1070,7 +1070,7 @@ final class DetectorTest extends TestCase
             ->expects(self::once())
             ->method('hasItem')
             ->with($hash)
-            ->willReturn(value: false);
+            ->willReturn(false);
         $cache
             ->expects(self::never())
             ->method('getItem');
@@ -1158,28 +1158,28 @@ final class DetectorTest extends TestCase
         $header
             ->expects(self::once())
             ->method('hasDeviceArchitecture')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getDeviceArchitecture');
         $header
             ->expects(self::once())
             ->method('hasDeviceBitness')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getDeviceBitness');
         $header
             ->expects(self::once())
             ->method('hasDeviceIsMobile')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getDeviceIsMobile');
         $header
             ->expects(self::once())
             ->method('hasDeviceCode')
-            ->willReturn(value: true);
+            ->willReturn(true);
         $header
             ->expects(self::once())
             ->method('getDeviceCode')
@@ -1187,7 +1187,7 @@ final class DetectorTest extends TestCase
         $header
             ->expects(self::once())
             ->method('hasClientCode')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getClientCode');
@@ -1200,28 +1200,28 @@ final class DetectorTest extends TestCase
         $header
             ->expects(self::once())
             ->method('hasPlatformCode')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getPlatformCode');
         $header
             ->expects(self::once())
             ->method('hasPlatformVersion')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getPlatformVersionWithOs');
         $header
             ->expects(self::once())
             ->method('hasEngineCode')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getEngineCode');
         $header
             ->expects(self::once())
             ->method('hasEngineVersion')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getEngineVersionWithEngine');
@@ -1300,7 +1300,7 @@ final class DetectorTest extends TestCase
             ->expects(self::once())
             ->method('hasItem')
             ->with($hash)
-            ->willReturn(value: false);
+            ->willReturn(false);
         $cache
             ->expects(self::never())
             ->method('getItem');
@@ -1431,28 +1431,28 @@ final class DetectorTest extends TestCase
         $header
             ->expects(self::once())
             ->method('hasDeviceArchitecture')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getDeviceArchitecture');
         $header
             ->expects(self::once())
             ->method('hasDeviceBitness')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getDeviceBitness');
         $header
             ->expects(self::once())
             ->method('hasDeviceIsMobile')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getDeviceIsMobile');
         $header
             ->expects(self::once())
             ->method('hasDeviceCode')
-            ->willReturn(value: true);
+            ->willReturn(true);
         $header
             ->expects(self::once())
             ->method('getDeviceCode')
@@ -1460,7 +1460,7 @@ final class DetectorTest extends TestCase
         $header
             ->expects(self::once())
             ->method('hasClientCode')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getClientCode');
@@ -1473,28 +1473,28 @@ final class DetectorTest extends TestCase
         $header
             ->expects(self::once())
             ->method('hasPlatformCode')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getPlatformCode');
         $header
             ->expects(self::once())
             ->method('hasPlatformVersion')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getPlatformVersionWithOs');
         $header
             ->expects(self::once())
             ->method('hasEngineCode')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getEngineCode');
         $header
             ->expects(self::once())
             ->method('hasEngineVersion')
-            ->willReturn(value: false);
+            ->willReturn(false);
         $header
             ->expects(self::never())
             ->method('getEngineVersionWithEngine');
@@ -1590,7 +1590,7 @@ final class DetectorTest extends TestCase
             ->expects(self::once())
             ->method('hasItem')
             ->with($hash)
-            ->willReturn(value: false);
+            ->willReturn(false);
         $cache
             ->expects(self::never())
             ->method('getItem');

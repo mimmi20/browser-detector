@@ -231,7 +231,7 @@ final class XDeviceUseragentTest extends TestCase
             ->expects(self::once())
             ->method('normalize')
             ->with($value)
-            ->willReturn(value: null);
+            ->willReturn(null);
 
         $xDeviceUseragent = new XDeviceUseragent(deviceParser: $deviceParser, normalizer: $normalizer);
 
