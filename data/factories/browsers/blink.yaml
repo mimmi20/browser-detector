@@ -247,7 +247,8 @@ rules:
   /imoandroid\/20\d{2}/i: imo-hd-video-calls-chat
   /grokapp/i: grok-app
   /com\.google\.maps|androidmapswebview/i: google-maps
-  '/ok(?:android|ios|app)/i': odnoklassniki
+  '/valve steam gameoverlay/i': steam-in-game-overlay
+  /ok(?:android|ios|app)/i: odnoklassniki
   /loungescale-research/i: lounge-scale-research
   '/trill app_version/i': tiktok
   /aliexpressandroid/i: ali-express

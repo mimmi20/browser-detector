@@ -5495,3 +5495,12 @@ neo-browser:
     search:
       - Neo
   engine: unknown
+steam-in-game-overlay:
+  name: 'Steam In-Game Overlay'
+  manufacturer: valve
+  type: service-agent
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - 'Valve Steam GameOverlay'
+  engine: null
