@@ -2139,10 +2139,10 @@
         "bits": 0
       },
       "client": {
-        "name": "Safari",
+        "name": "Brave",
         "modus": null,
-        "version": "26.7.1",
-        "manufacturer": "apple",
+        "version": null,
+        "manufacturer": "brave-software",
         "type": "browser",
         "isbot": false,
         "bits": 0
@@ -2591,7 +2591,7 @@
       "client": {
         "name": "Safari",
         "modus": null,
-        "version": null,
+        "version": "27.3.0",
         "manufacturer": "apple",
         "type": "browser",
         "isbot": false,
@@ -2739,10 +2739,10 @@
         "bits": 0
       },
       "client": {
-        "name": "Safari",
+        "name": "Brave",
         "modus": null,
-        "version": "27.2.1",
-        "manufacturer": "apple",
+        "version": null,
+        "manufacturer": "brave-software",
         "type": "browser",
         "isbot": false,
         "bits": 0
@@ -3743,12 +3743,12 @@
         "bits": 0
       },
       "client": {
-        "name": "Chrome",
+        "name": "Steam In-Game Overlay",
         "modus": null,
-        "version": "126.0.6478.183",
-        "manufacturer": "google",
-        "type": "browser",
-        "isbot": false,
+        "version": null,
+        "manufacturer": "valve",
+        "type": "service-agent",
+        "isbot": true,
         "bits": 0
       },
       "os": {

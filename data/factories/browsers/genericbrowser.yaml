@@ -1126,6 +1126,7 @@ rules:
   /turtlecast/i: turtlecast
   /naverworks/i: line-works
   '/opera news/i': opera-news
+  /chatgpt\//i: chatgpt-app
   /mxplayer/i: mx-player
   /netflix/i: netflix-app
   /yelpapp/i: yelp-mobile
@@ -1819,6 +1820,7 @@ rules:
   /shiftsignalbot/i: shift-signal-bot
   /metacrawlerbot/i: meta-crawler-bot
   /epochal-search/i: epochal-search
+  /amle-sitecheck/i: amle-site-check
   # @todo
   /censysinspect/i: censysinspect
   /t3versionsbot/i: t3-versions-bot
@@ -1907,6 +1909,7 @@ rules:
   /adnimationbot/i: adnimation-bot
   /whogetsmydata/i: who-gets-my-data
   /audiencecheck/i: audience-check
+  /safemailproxy/i: safe-mail-proxy
   # @todo
   /researchscan/i: rwth-aachen-researchscan
   /dataprovider/i: dataprovider-spider
@@ -2158,6 +2161,7 @@ rules:
   /fontscanbot/i: font-scan-bot
   /rmagedonbot/i: rmagedon-bot
   '/crm hunter/i': crm-hunter
+  /weberknecht/i: weberknecht
   # @todo
   /domainscan/i: domainscan-server-monitoring
   /jobroboter/i: jobroboter
@@ -2436,7 +2440,6 @@ rules:
   /fasthttp/i: fasthttp
   /test-bot/i: test-bot
   /superbot/i: superbot
-  /chatgpt\//i: chatgpt-app
   /^client\//i: client-app
   /newsboat/i: newsboat
   /studybot/i: study-bot
@@ -2543,6 +2546,7 @@ rules:
   /kauaibot/i: kauai-bot
   /reconbot/i: recon-bot
   /bakenbot/i: baken-bot
+  /kwickbot/i: kwick-bot
   # @todo:
   /whatcms/i: what-cms
   /phoenix/i: phoenix
@@ -2589,6 +2593,7 @@ rules:
   /silovik/i: silovik
   /databot/i: data-bot
   /bapcbot/i: bapc-bot
+  /findall/i: find-all
   # @todo:
   /onbbot/i: onbbot
   /orbbot/i: orbbot
@@ -2797,6 +2802,7 @@ rules:
   /index/i: generic-bot
   /fetch/i: generic-bot
   /check/i: generic-bot
+  /robot/i: generic-bot
   /bot\//i: generic-bot
   /scan/i: generic-bot
   /^searchbot\/[0-9\.]+$/i: search-bot

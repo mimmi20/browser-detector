@@ -17294,3 +17294,48 @@ epochal-search:
     search:
       - Epochal-Search
   engine: unknown
+kwick-bot:
+  name: Kwickbot
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Kwickbot
+  engine: unknown
+safe-mail-proxy:
+  name: SafeMailProxy
+  manufacturer: 5x2-online
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - SafeMailProxy
+  engine: unknown
+weberknecht:
+  name: Weberknecht
+  manufacturer: softhub
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Weberknecht
+  engine: unknown
+find-all:
+  name: FindAll
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - FindAll
+  engine: unknown
+amle-site-check:
+  name: AMLE-SiteCheck
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - AMLE-SiteCheck
+  engine: unknown

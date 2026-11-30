@@ -327,10 +327,10 @@
         "bits": 0
       },
       "client": {
-        "name": "Safari",
+        "name": "Brave",
         "modus": null,
-        "version": null,
-        "manufacturer": "apple",
+        "version": "1.0.0",
+        "manufacturer": "brave-software",
         "type": "browser",
         "isbot": false,
         "bits": 0
@@ -577,10 +577,10 @@
         "bits": 0
       },
       "client": {
-        "name": "nbot",
+        "name": "IlaroMarketScanBot",
         "modus": null,
         "version": "1.0.0",
-        "manufacturer": "unknown",
+        "manufacturer": "ilaro",
         "type": "crawler",
         "isbot": true,
         "bits": 0
@@ -2177,7 +2177,7 @@
         "bits": 0
       },
       "client": {
-        "name": "nbot",
+        "name": "LogoOnMoonBot",
         "modus": null,
         "version": "1.0.0",
         "manufacturer": "unknown",
@@ -2227,12 +2227,12 @@
         "bits": 0
       },
       "client": {
-        "name": null,
+        "name": "Generic Bot",
         "modus": null,
         "version": null,
         "manufacturer": "unknown",
-        "type": "unknown",
-        "isbot": false,
+        "type": "crawler",
+        "isbot": true,
         "bits": 0
       },
       "os": {

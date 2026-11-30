@@ -5498,7 +5498,7 @@ neo-browser:
 steam-in-game-overlay:
   name: 'Steam In-Game Overlay'
   manufacturer: valve
-  type: service-agent
+  type: browser
   version:
     factory: \BrowserDetector\Version\VersionBuilderFactory
     search:

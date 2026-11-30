@@ -494,6 +494,7 @@ final readonly class Headers
                         case 'liberatori-bot':
                         case 'wechat-app':
                         case 'google-news':
+                        case '360-speed-browser':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 
