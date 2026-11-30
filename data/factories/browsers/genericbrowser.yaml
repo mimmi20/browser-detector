@@ -512,6 +512,7 @@ rules:
   /xovionpagecrawler/i: xovionpagecrawler
   /scaleupxq-crawler/i: scaleupxq-crawler
   /vibalofeedcrawler/i: vibalo-feed-crawler
+  /adstxtcrawlertp/i: ads-txt-crawler-tp
   /ads-?txt-?crawler/i: ads-txt-crawler
   /meta-externalads/i: meta-externalads
   /seolyticscrawler/i: seolytics-crawler
@@ -521,7 +522,6 @@ rules:
   /openindexspider/i: openindex-spider
   /siteone-crawler/i: siteone-crawler
   '/sublinq crawler/i': sublinq-crawler
-  /adstxtcrawlertp/i: ads-txt-crawler-tp
   /birdcrawlerbot|crawladebot/i: bird-crawler-bot
   /recordedfuture/i: recorded-future
   /sandobacrawler/i: sandoba-crawler
@@ -1340,6 +1340,7 @@ rules:
   /hsd-public-business-contact-research/i: hsd-public-business-contact-research
   /bugbountyresearcher-.*hackerone\.com/i: hacker-one-bug-bounty-researcher
   /mediayo-appadstxt-content-validator/i: mediayo-appadstxt-content-validator
+  '/sonicwall mobile connect for os x/i': sonic-wall-mobile-connect-for-os-x
   /fraunhofersit-securitytxtresearch/i: fraunhofer-sit-security-txt-research
   /cloudanchor-contentsubjectpilot/i: cloud-anchor-content-subject-pilot
   /url-classifier\/.*insidepacket/i: inside-packet-url-classifier
@@ -2649,6 +2650,7 @@ rules:
   /shapbot/i: shap-bot
   /scooter/i: scooter
   /libhttp/i: lib-http
+  /ppbot/i: pagepeeker
   /reqwest/i: reqwest
   /grafana/i: grafana
   /punkmap/i: punk-map
@@ -2767,7 +2769,6 @@ rules:
   /pa11y/i: pa11y
   /adbot/i: ad-bot
   /iabot/i: internet-archive-bot
-  /ppbot/i: pagepeeker
   /xai\//i: xai-bot
   # @todo
   /nmap/i: nmap
