@@ -99,14 +99,12 @@ jobs:
       skip-librabbitmq-install: true
       skip-libgif-install: true
       upload-codecov: true
-      upload-codeclimate: false
       upload-coveralls: true
       upload-flag: ""
       use-phpstan: true
       skip-infection: true
       option-phpunit: ""
     secrets:
-      ENV_CODECLIMATE_API_KEY: ${{ secrets.CODECLIMATE_API_KEY }}
       ENV_CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}
       ENV_STRYKER_DASHBOARD_API_KEY: ${{ secrets.STRYKER_DASHBOARD_API_KEY }}
 
@@ -127,14 +125,12 @@ jobs:
       skip-librabbitmq-install: true
       skip-libgif-install: true
       upload-codecov: true
-      upload-codeclimate: false
       upload-coveralls: true
       upload-flag: ""
       use-phpstan: true
       skip-infection: true
       option-phpunit: ""
     secrets:
-      ENV_CODECLIMATE_API_KEY: ${{ secrets.CODECLIMATE_API_KEY }}
       ENV_CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}
       ENV_STRYKER_DASHBOARD_API_KEY: ${{ secrets.STRYKER_DASHBOARD_API_KEY }}
 

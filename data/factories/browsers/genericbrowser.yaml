@@ -201,6 +201,7 @@ rules:
   /yeti|naver\.com\/robots/i: naverbot
   /slack-imgproxy/i: slack-img-proxy
   '/snap[ -]url[ -]preview(?: service)?/i': snap-url-preview-service
+  /agow-poi-robots-audit/i: agow-poi-robots-audit
   /maklerlistebayern/i: makler-liste-bayern
   /magpie-crawler/i: magpie-crawler
   /oai-searchbot/i: oai-searchbot
@@ -1296,7 +1297,6 @@ rules:
   /public-homepage-check/i: public-homepage-check
   /glassdollarwwwindexer/i: glass-dollar-www-indexer
   /company-data-research/i: company-data-research
-  /agow-poi-robots-audit/i: agow-poi-robots-audit
   /shopware-research-bot/i: shopware-research-bot
   /multi-country-domains/i: multi-country-domains
   /go-containerregistry/i: go-container-registry
@@ -1417,6 +1417,7 @@ rules:
   /brief-websiteverifier/i: brief-website-verifier
   /bugbountyresearcher\//i: hacker-one-bug-bounty-researcher
   /retrodocumentresearch/i: retro-document-research
+  /barrierefreifinderbot/i: barrierefrei-finder-bot
   # @todo
   /adsbot-google-mobile/i: adsbot-google-mobile
   /smarttech-imageproxy/i: smarttech-image-proxy
@@ -1590,6 +1591,7 @@ rules:
   /re-script-leadbot/i: re-script-lead-bot
   /ecommercedetector/i: ecommerce-detector
   /actes-activecheck/i: actes-active-check
+  /nametech-devcheck/i: nametech-devcheck
   # @todo
   /uphonewebbrowser/i: uphone-browser
   /accessiblewebbot/i: accessible-web-bot
@@ -2406,6 +2408,7 @@ rules:
   /minakibot/i: minaki-bot
   /fisionbot/i: fision-bot
   /veskonbot/i: veskon-bot
+  /stripebot/i: stripe-bot
   # @todo:
   /neevabot/i: neevabot
   /msoffice/i: office

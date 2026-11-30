@@ -17339,3 +17339,30 @@ amle-site-check:
     search:
       - AMLE-SiteCheck
   engine: unknown
+barrierefrei-finder-bot:
+  name: BarrierefreiFinderBot
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - BarrierefreiFinderBot
+  engine: unknown
+stripe-bot:
+  name: Stripebot
+  manufacturer: stripe
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Stripebot
+  engine: unknown
+nametech-devcheck:
+  name: nametech-devcheck
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - nametech-devcheck
+  engine: unknown

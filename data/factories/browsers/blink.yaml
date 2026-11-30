@@ -442,11 +442,13 @@ rules:
   /geedoshopproductfinder/i: geedo-product-search
   /posthogimagefetcherbot/i: post-hog-image-fetcher-bot
   /google-gemininotebook/i: google-gemini-notebook
+  /barrierefreifinderbot/i: barrierefrei-finder-bot
   /gemini-deep-research/i: gemini-deep-research
   '/com\.tcl\.browser|\d+\/tclwebkit\d+[.\d]*/i': browse-here
   /geedoproductsearch/i: geedo-product-search
   /googleagent-search/i: google-agent-search
   /iaskbot|iaskspider/i: i-ask-bot
+  /nametech-devcheck/i: nametech-devcheck
   /rakutenwebsearch/i: rakuten-web-search
   /yandexmedianabot/i: yandex-mediana-bot
   /microsoftpreview/i: microsoft-preview
@@ -482,6 +484,7 @@ rules:
   /centurybot/i: century-bot
   /sectorbot/i: sector-bot
   /minakibot/i: minaki-bot
+  /stripebot/i: stripe-bot
   /dragon\//i: dragon
   /amzn-user/i: amzn-user
   /builtwith/i: built-with-crawler
