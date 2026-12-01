@@ -41,6 +41,14 @@ final readonly class UseragentDeviceCode implements DeviceCodeInterface
 {
     use AutoUpdateDeviceDataTrait;
 
+    // parts of the tizen device-code pattern in getDeviceCode(), which uses the devicecode body twice
+    private const string TIZEN_PREFIX = 'mozilla\/[\d.]+ \(samsung; ';
+
+    private const string TIZEN_MARKER = ' tizen\/[\d.]+ like android;';
+
+    private const string TIZEN_DEVICECODE = '(?|(?P<devicecode>(?>[^);\/]+)).*' . self::TIZEN_MARKER
+        . '|(?P<devicecode>(?>[^);\/][^);\/]*(?=' . self::TIZEN_MARKER . '))).*' . self::TIZEN_MARKER . ')';
+
     /** @throws void */
     public function __construct(
         private DeviceParserInterface $deviceParser,
@@ -192,7 +200,8 @@ final readonly class UseragentDeviceCode implements DeviceCodeInterface
             // prefix with a non-empty run is the leftmost match if there is any, so it is taken once per line (outer
             // first branch); a prefix whose run spans a line break, the only other case that can match, is tried
             // on its own (outer second branch). Same matches and captures as before.
-            '/(?|^(?>.*?mozilla\/[\d.]+ \(samsung; (?=[^);\/]))(?|(?P<devicecode>(?>[^);\/]+)).* tizen\/[\d.]+ like android;|(?P<devicecode>(?>[^);\/][^);\/]*(?= tizen\/[\d.]+ like android;))).* tizen\/[\d.]+ like android;)|mozilla\/[\d.]+ \(samsung; (?=[^);\/\n]*\n)(?|(?P<devicecode>(?>[^);\/]+)).* tizen\/[\d.]+ like android;|(?P<devicecode>(?>[^);\/][^);\/]*(?= tizen\/[\d.]+ like android;))).* tizen\/[\d.]+ like android;))/im',
+            '/(?|^(?>.*?' . self::TIZEN_PREFIX . '(?=[^);\/]))' . self::TIZEN_DEVICECODE
+                . '|' . self::TIZEN_PREFIX . '(?=[^);\/\n]*\n)' . self::TIZEN_DEVICECODE . ')/im',
             '/goeuroandroid\/[\d.]+ \((?P<devicecode>[^);\/]+); android [\d.]+; okhttp\/[\d.]+\) webview/i',
             '/bitwarden_mobile\/[\d.]+ \(android [\d.]+; sdk [\d.]+; model (?P<devicecode>[^);\/]+)/i',
             '/amazon (?P<devicecode>[^);\/]+) kepler\/[\d.]+/i',
