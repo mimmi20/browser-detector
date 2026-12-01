@@ -161,7 +161,11 @@ final readonly class UseragentDeviceCode implements DeviceCodeInterface
             '/snapchat\/[\d.]+ \((?P<devicecode>[^;]+); andr[o0]id [\d.]+#/i',
             '/samsung-(?P<devicecode>[^();\/]+) opera\/[\d.]+ \(j2me\/midp; opera mini/i',
             '/(?P<devicecode>[^();\/]+) opera\/[\d.]+ \(j2me\/midp; opera mini/i',
-            '/samsung-(?P<devicecode>[^);\/](?:(?! (?:opera|netfront|build|syncml))[^);\/])*+(?:(?= (?:opera|netfront|build|syncml))[^);\/](?:(?! (?:opera|netfront|build|syncml))[^);\/])*+)*).* (?:opera|netfront|build|syncml)/i',
+            // Do not simplify the following patterns back to "(?P<devicecode>[^);\/]+)(?:.*)? X": the overlapping
+            // quantifiers backtrack quadratically and hit the PCRE backtrack limit on long input (CWE-1333).
+            // Same capture in two linear branches: the whole run if X follows it, else the run up to the last X
+            // inside it (a plain character backtrack, which does not count against the limit).
+            '/samsung-(?|(?P<devicecode>(?>[^);\/]+)).* (?:opera|netfront|build|syncml)|(?P<devicecode>(?>[^);\/][^);\/]*(?= (?:opera|netfront|build|syncml)))).* (?:opera|netfront|build|syncml))/i',
             '/samsung-(?P<devicecode>[^);\/]+)(?:.*)?$/i',
             '/softbank\/[\d.]+\/(?P<devicecode>[^\/]+)\//i',
             '/mozilla\/[\d.]+ \(linux; os [\d.]+; (?P<devicecode>[^;\/]+) user\/(?:[^)]+)?\)/i',
@@ -170,15 +174,18 @@ final readonly class UseragentDeviceCode implements DeviceCodeInterface
             '/mozilla\/[\d.]+ \(jig browser(?: web;|9i?| core)?(?: [\d.]+)?; (?P<devicecode>[^);]+)/i',
             '/^amazon;(?P<devicecode>[^);\/]+);/i',
             '/^smarttv_(?P<devicecode>[^);\/_]+)_build/i',
-            '/^(?P<devicecode>[^);\/](?:(?! build\/)[^);\/])*+(?:(?= build\/)[^);\/](?:(?! build\/)[^);\/])*+)*).* build\//i',
+            // two-branch form, see the CWE-1333 note on the "samsung-" pattern above
+            '/^(?|(?P<devicecode>(?>[^);\/]+)).* build\/|(?P<devicecode>(?>[^);\/][^);\/]*(?= build\/))).* build\/)/i',
             '/mozilla\/[\d.]+ \(qtembedded; linux; c\) applewebkit\/[\d.]+ \(khtml, like gecko\) (?P<devicecode>[^);\/]+) stbapp ver:/i',
             '/com\.amazon\.sics\/[\d.]+ \((?P<devicecode>[^;]+); android [\d.]+;/i',
             '/bookshelf-android\/[\d.]+ \(android os\/[\d.]+; (?P<devicecode>[^);\/]+)\)/i',
-            '/portalmmm\/[\d.]+ (?P<devicecode>[^);\/](?:(?!\()[^);\/])*+(?:(?=\()[^);\/](?:(?!\()[^);\/])*+)*).*\(/i',
+            // two-branch form, see the CWE-1333 note on the "samsung-" pattern above
+            '/portalmmm\/[\d.]+ (?|(?P<devicecode>(?>[^);\/]+)).*\(|(?P<devicecode>(?>[^);\/][^);\/]*(?=\())).*\()/i',
             '/^0?(?P<devicecode>[^);\/]+)\/huawei\/[\d.]+\//i',
             '/huawei\/[\d.]+\/0?(?P<devicecode>[^);\/]+)\//i',
-            '/samsung (?P<devicecode>[^);\/](?:(?! syncml_dm client)[^);\/])*+(?:(?= syncml_dm client)[^);\/](?:(?! syncml_dm client)[^);\/])*+)*).* syncml_dm client/i',
-            '/mozilla\/[\d.]+ \(samsung; (?P<devicecode>[^);\/](?:(?! tizen\/[\d.]+ like android;)[^);\/])*+(?:(?= tizen\/[\d.]+ like android;)[^);\/](?:(?! tizen\/[\d.]+ like android;)[^);\/])*+)*).* tizen\/[\d.]+ like android;/i',
+            // next two: two-branch form, see the CWE-1333 note on the "samsung-" pattern above
+            '/samsung (?|(?P<devicecode>(?>[^);\/]+)).* syncml_dm client|(?P<devicecode>(?>[^);\/][^);\/]*(?= syncml_dm client))).* syncml_dm client)/i',
+            '/mozilla\/[\d.]+ \(samsung; (?|(?P<devicecode>(?>[^);\/]+)).* tizen\/[\d.]+ like android;|(?P<devicecode>(?>[^);\/][^);\/]*(?= tizen\/[\d.]+ like android;))).* tizen\/[\d.]+ like android;)/i',
             '/goeuroandroid\/[\d.]+ \((?P<devicecode>[^);\/]+); android [\d.]+; okhttp\/[\d.]+\) webview/i',
             '/bitwarden_mobile\/[\d.]+ \(android [\d.]+; sdk [\d.]+; model (?P<devicecode>[^);\/]+)/i',
             '/amazon (?P<devicecode>[^);\/]+) kepler\/[\d.]+/i',

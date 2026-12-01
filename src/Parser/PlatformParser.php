@@ -39,6 +39,8 @@ final readonly class PlatformParser implements PlatformParserInterface
     public function parse(string $useragent): OsInterface
     {
         $regexes = [
+            // anchored + atomic so the tail is scanned once, not once per "quest"/"pacific" (CWE-1333);
+            // the "m" flag keeps it equivalent to the unanchored form on multi-line input
             '/^(?>.*?(?:pacific|(?<!like )quest)).+oculusbrowser|standalone hmd|portalgo/im' => Os::horizon,
             '/leafos/i' => Os::leafOs,
             '/cloud phone/i' => Os::puffinOs,
@@ -157,7 +159,10 @@ final readonly class PlatformParser implements PlatformParserInterface
             '/linux like android/i' => Os::linux,
             '/andr0id|android[ _]?tv|g[o0][o0]gle[ _]tv|smarttv 4k|smart[ _]?tv|bravia ([248]k|bf1|vu3|tl2?)|android[ _]?uhd[ _]?tv/i' => Os::androidtv,
             '/sm-r[0-9]{3}/i' => Os::wearos,
-            '/android (\d[\d.]*+);.+release(?:_sp)?\.go$/i' => Os::androidGo,
+            // "\d[\d.]*+", not "\d+[.\d]*": overlapping digit quantifiers backtrack quadratically (CWE-1333);
+            // anchored + atomic like the horizon pattern so the tail is scanned once per line, not once per
+            // "android N;"; "(?=\n?\z)" is the non-multiline "$", which the "m" flag would otherwise change
+            '/^(?>.*?android (\d[\d.]*+);).+release(?:_sp)?\.go(?=\n?\z)/im' => Os::androidGo,
             '/Lineage_(\d+[.\d]*)|(?:Android (\d([\d.])*);? )?(?:lineage_\w+|Switch(?: Lite| OLED)?\))/i' => Os::lineageos,
             '/(?<![o_])andr[0o]id|silk|juc ?\(linux;|adr |gingerbread|ucweb\/2\.0 \(linux;|vre;|beyondpod|htc_sensation_z710e|puffin\/[\d\.]+a[tp]|okhttp|fban\/fb4a.*fbsv\/|ddg[_-]android|omdroid|podkicker\/|podkicker pro\/|\d+\/tclwebkit(?:\d+[.\d]*)|server_android/i' => Os::android,
             '/watchos|apple watch|watch os/i' => Os::watchos,

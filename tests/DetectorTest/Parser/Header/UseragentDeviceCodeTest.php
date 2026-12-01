@@ -24,6 +24,7 @@ use UaNormalizer\Normalizer\NormalizerInterface;
 use UaParser\DeviceParserInterface;
 
 use function mb_strtolower;
+use function str_repeat;
 
 #[CoversClass(className: UseragentDeviceCode::class)]
 final class UseragentDeviceCodeTest extends TestCase
@@ -299,5 +300,113 @@ final class UseragentDeviceCodeTest extends TestCase
         self::assertNull(
             $useragentDeviceCode->getDeviceCode($value),
         );
+    }
+
+    /**
+     * The capture has to reach the mapping file unchanged, otherwise the lookup for the expected code fails and
+     * the device parser (expected never) is asked instead.
+     *
+     * @throws Exception
+     */
+    #[DataProvider(methodName: 'providerCapturedDeviceCodes')]
+    #[DataProvider(methodName: 'providerBacktrackingInputs')]
+    public function testDeviceCodeIsCaptured(string $value, string $expectedFind): void
+    {
+        $logger = $this->createMock(LoggerInterface::class);
+        $logger
+            ->expects(self::never())
+            ->method('info');
+        $logger
+            ->expects(self::never())
+            ->method('notice');
+        $logger
+            ->expects(self::never())
+            ->method('warning');
+        $logger
+            ->expects(self::never())
+            ->method('error');
+        $logger
+            ->expects(self::never())
+            ->method('critical');
+        $logger
+            ->expects(self::never())
+            ->method('alert');
+        $logger
+            ->expects(self::never())
+            ->method('emergency');
+
+        $deviceParser = $this->createMock(DeviceParserInterface::class);
+        $deviceParser
+            ->expects(self::never())
+            ->method('parse');
+
+        $mappingFileParser = $this->createMock(MappingfileLoaderInterface::class);
+        $mappingFileParser
+            ->expects(self::once())
+            ->method('init');
+        $mappingFileParser
+            ->expects(self::atLeastOnce())
+            ->method('getItem')
+            ->willReturnCallback(
+                static fn (string $find): string | null => $find === $expectedFind ? 'test=device' : null,
+            );
+
+        $normalizer = $this->createMock(NormalizerInterface::class);
+        $normalizer
+            ->expects(self::once())
+            ->method('normalize')
+            ->with($value)
+            ->willReturn($value);
+
+        $useragentDeviceCode = new UseragentDeviceCode(
+            deviceParser: $deviceParser,
+            normalizer: $normalizer,
+            mappingFileParser: $mappingFileParser,
+            logger: $logger,
+            autoUpdate: false,
+        );
+
+        self::assertSame('test=device', $useragentDeviceCode->getDeviceCode($value));
+    }
+
+    /**
+     * real user agents for the patterns rewritten against CWE-1333
+     *
+     * @return array<string, array{string, string}>
+     *
+     * @throws void
+     */
+    public static function providerCapturedDeviceCodes(): array
+    {
+        return [
+            'samsung- opera' => [
+                'SAMSUNG-SM-B312E Opera/9.80 (J2ME/MIDP; Opera Mini/4.5.35503/35.6368; U; en) Presto/2.8.119 Version/11.10',
+                'sm-b312e opera',
+            ],
+            'build' => ['SM-G960F Build/R16NW', 'sm-g960f'],
+            'portalmmm' => ['portalmmm/2.0 N600i(c100;TB)', 'n600i'],
+            'syncml' => ['SAMSUNG SGH-E250 SyncML_DM Client', 'sgh-e250'],
+            'tizen' => [
+                'Mozilla/5.0 (SAMSUNG; SAMSUNG-GT-I9500/1.0; U; Tizen/1.0 like Android; xx) AppleWebKit/535.7 (KHTML, like Gecko) SLP Browser/1.0 Mobile',
+                'samsung-gt-i9500',
+            ],
+        ];
+    }
+
+    /**
+     * CWE-1333 regression: before the fix these inputs exhausted the PCRE backtrack limit, preg_match() returned
+     * false and the device code "a" was never captured
+     *
+     * @return array<string, array{string, string}>
+     *
+     * @throws void
+     */
+    public static function providerBacktrackingInputs(): array
+    {
+        return [
+            'backtracking: samsung- opera' => ['SAMSUNG-A Opera' . str_repeat('a', 8000), 'a'],
+            'backtracking: syncml' => ['SAMSUNG A SyncML_DM Client' . str_repeat('a', 8000), 'a'],
+            'backtracking: portalmmm' => ['portalmmm/1.0 a(' . str_repeat('a', 8000), 'a'],
+        ];
     }
 }
