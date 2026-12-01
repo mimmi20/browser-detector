@@ -140,7 +140,9 @@ final readonly class PlatformParser implements PlatformParserInterface
             '/unix/i' => Os::unix,
             '/fydeos/i' => Os::fydeOS,
             '/kukui|(?<!i)cros(?!s)|build\/r\d+-\d+[.\d]+|(?<!for)chromebook/i' => Os::chromeos,
-            '/fire os|(?:andr[o0]id (\d([\d.])*);? |amazon;|smarttv_)aft|aeo[acbhkt]|[ (]kf[adfgjkmorstq]|.+firetvstick2018|cordova-amazon-fireos/i' => Os::fireos,
+            // "(?<=.)firetvstick2018" matches exactly when ".+firetvstick2018" does, without scanning to the end
+            // of the line from every start position (CWE-1333); only the match result is used
+            '/fire os|(?:andr[o0]id (\d([\d.])*);? |amazon;|smarttv_)aft|aeo[acbhkt]|[ (]kf[adfgjkmorstq]|(?<=.)firetvstick2018|cordova-amazon-fireos/i' => Os::fireos,
             '/(?<!bq )kepler[\\/ ]/i' => Os::vegaOS,
             '/kaios/i' => Os::kaios,
             '/spreadtrum/i' => Os::mocorOS,

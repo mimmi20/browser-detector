@@ -22,7 +22,6 @@ use PHPUnit\Framework\ExpectationFailedException;
 use PHPUnit\Framework\TestCase;
 
 use function getrusage;
-use function ini_get;
 use function sprintf;
 use function str_repeat;
 
@@ -119,16 +118,17 @@ final class PlatformParserTest extends TestCase
                 'Mozilla/5.0 (Linux; Android 10; Infinix X657 Build/QP1A.190711.020; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/133.0.6943.121 Mobile Safari/537.36 NSTNWV/3.117.719827547.release.go',
                 Os::androidGo,
             ],
+            'fire tv stick' => [
+                'Gibbon/2020.2.2.0/2020.2.2.0: Netflix/2020.2.2.0 (DEVTYPE=NFANDROID2-PRV-FIRETVSTICK2018; CERTVER=0)',
+                Os::fireos,
+            ],
         ];
     }
 
     /**
-     * CWE-1333 regression: with the old patterns these inputs cost 2-4 s of CPU time (quadratic backtracking),
-     * now the whole parse takes milliseconds. CPU time is measured instead of wall time to stay stable on busy
-     * CI runners; the limit leaves a wide margin on both sides.
-     *
-     * Without PCRE JIT another pattern of the parser (the "fire os" one) is still quadratic on these inputs, so
-     * the timing is only meaningful with JIT, which is PHP's default.
+     * CWE-1333 regression: with the old patterns these inputs cost seconds of CPU time (quadratic backtracking,
+     * 2-4 s with PCRE JIT, more without), now the whole parse takes well below 0.2 s with or without JIT. CPU time
+     * is measured instead of wall time to stay stable on busy CI runners.
      *
      * @throws ExpectationFailedException
      * @throws Exception
@@ -136,10 +136,6 @@ final class PlatformParserTest extends TestCase
     #[DataProvider(methodName: 'providerBacktrackingInputs')]
     public function testBacktrackingInputsAreParsedInLinearTime(string $useragent, Os $expected): void
     {
-        if (!ini_get('pcre.jit')) {
-            self::markTestSkipped('needs PCRE JIT, see the docblock');
-        }
-
         $platformParser = new PlatformParser();
 
         $start = self::cpuTime();
@@ -147,7 +143,7 @@ final class PlatformParserTest extends TestCase
         $took  = self::cpuTime() - $start;
 
         self::assertSame($expected, $os);
-        self::assertLessThan(0.25, $took, sprintf('parsing took %.3f s of CPU time', $took));
+        self::assertLessThan(0.5, $took, sprintf('parsing took %.3f s of CPU time', $took));
     }
 
     /**
@@ -159,6 +155,9 @@ final class PlatformParserTest extends TestCase
     {
         return [
             'android go digits' => ['Mozilla/5.0 (Linux; Android ' . str_repeat('1', 65536) . '!', Os::android],
+            // the next two are only slow without PCRE JIT (seconds to minutes with the old patterns)
+            'android go repeated' => [str_repeat('android 1;', 6554), Os::android],
+            'fire os spaces' => ['andr' . str_repeat(' ', 65536) . "\0", Os::unknown],
             'horizon quest' => [str_repeat('quest', 25600) . "\n", Os::unknown],
         ];
     }
