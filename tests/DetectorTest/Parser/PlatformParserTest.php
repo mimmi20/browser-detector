@@ -139,6 +139,13 @@ final class PlatformParserTest extends TestCase
             'centos el6' => ['Wget/1.12 (linux-gnu) kernel 2.6.32-504.el6.x86_64', Os::centos],
             'android tclwebkit' => ['20/tclwebkit1.0.2', Os::android],
             'android fban' => ['Mozilla/5.0 [FBAN/FB4A;FBAV/580.0.0.51.74;FBSV/12;]', Os::android],
+            // the "fban" branch is anchored per line ("m" flag): a later line still matches, but "fbsv/" has to be
+            // on the same line as "fban/fb4a"
+            'android fban on second line' => [
+                "Mozilla/5.0 [FBAN/FB4A;FBAV/1.0;]\nMozilla/5.0 [FBAN/FB4A;FBAV/1.0;FBSV/12;]",
+                Os::android,
+            ],
+            'android fban split over lines' => ["Mozilla/5.0 [FBAN/FB4A;FBAV/1.0;]\n[FBSV/12;]", Os::unknown],
         ];
     }
 
