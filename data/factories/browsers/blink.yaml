@@ -247,9 +247,13 @@ rules:
   /imoandroid\/20\d{2}/i: imo-hd-video-calls-chat
   /grokapp/i: grok-app
   /com\.google\.maps|androidmapswebview/i: google-maps
-  '/ok(?:android|ios|app)/i': odnoklassniki
+  '/valve steam gameoverlay/i': steam-in-game-overlay
+  /ok(?:android|ios|app)/i: odnoklassniki
+  /corpmap-redirectcheck/i: corp-map-redirect-check
+  /loungescale-research/i: lounge-scale-research
   '/trill app_version/i': tiktok
   /aliexpressandroid/i: ali-express
+  /kundensuche-check/i: kundensuche-check
   /reddit\/version/i: reddit-app
   /surfsharkandroid/i: surfshark-app
   /topsecret\.chat/i: top-secret-chat
@@ -289,12 +293,14 @@ rules:
   /aria2app/i: aria2-app
   /kimi\//i: kimi-app
   /buscari/i: seekee
+  /aionbot/i: aion-bot
   /xshare/i: xshare
   /boohee/i: boohee
   /grindr/i: grindr
   /lark\//i: lark-browser
   /crosswalk/i: crosswalk
   /dubox;/i: terabox-app
+  /klarna/i: klarna-app
   /com\.google\.android\.googlequicksearchbox/i: google-app
   '/(?:cpu iphone os|cpu os).*(?<!agent)version[ \/][0-9_.]+ +chrome\/(?:2[89]|[3-9][0-9]|[1-9][0-9]{2})\D/i': 'chrome for ios'
   '/(?<!agent)version[ \/][0-9_.]+ +chrome\/(?:2[89]|[3-9][0-9]|[1-9][0-9]{2})\D/i': 'chrome webview'
@@ -433,12 +439,16 @@ rules:
   /google-shopping-quality/i: google-shopping-quality
   /yandexaccessibilitybot/i: yandex-accessibility-bot
   /google-adwords-instant/i: google-adwords-instant
+  /geedoshopproductfinder/i: geedo-product-search
+  /posthogimagefetcherbot/i: post-hog-image-fetcher-bot
   /google-gemininotebook/i: google-gemini-notebook
+  /barrierefreifinderbot/i: barrierefrei-finder-bot
   /gemini-deep-research/i: gemini-deep-research
   '/com\.tcl\.browser|\d+\/tclwebkit\d+[.\d]*/i': browse-here
   /geedoproductsearch/i: geedo-product-search
   /googleagent-search/i: google-agent-search
   /iaskbot|iaskspider/i: i-ask-bot
+  /nametech-devcheck/i: nametech-devcheck
   /rakutenwebsearch/i: rakuten-web-search
   /yandexmedianabot/i: yandex-mediana-bot
   /microsoftpreview/i: microsoft-preview
@@ -447,6 +457,7 @@ rules:
   '/private browser/i': sp-browser
   /akonileadhuntbot/i: akoni-lead-hunt-bot
   /aranet-searchbot/i: aranet-search-bot
+  /millionroundsbot/i: million-rounds-bot
   /ahrefssiteaudit/i: ahrefs-site-audit
   /psfinanzappdemo/i: ps-finanzapp
   /ruxitsynthetic/i: ruxit-synthetic
@@ -455,10 +466,14 @@ rules:
   /opengraph\.io/i: open-graph-io
   /google-amphtml/i: google-amphtml
   /readerservices/i: adobe-acrobat-reader
+  /amle-sitecheck/i: amle-site-check
   /oai-searchbot/i: oai-searchbot
+  /whogetsmydata/i: who-gets-my-data
   /surfybrowser/i: surfy-browser
   /prospectorbr/i: prospector-br
   /shoptechscan/i: shop-tech-scan
+  /speardatabot/i: spear-data-bot
+  /modatscanner/i: modat-scanner
   /bitsightbot/i: bitsightbot
   '/ojr browser/i': ojr-browser
   /searchcraft/i: search-craft
@@ -468,6 +483,8 @@ rules:
   /nfsbrowser/i: nfs-browser
   /centurybot/i: century-bot
   /sectorbot/i: sector-bot
+  /minakibot/i: minaki-bot
+  /stripebot/i: stripe-bot
   /dragon\//i: dragon
   /amzn-user/i: amzn-user
   /builtwith/i: built-with-crawler
@@ -489,6 +506,7 @@ rules:
   /hola\//i: hola
   /tusk\//i: tusk-browser
   /useragent/i: generic-bot
+  /research/i: generic-bot
   /^chrome$/i: generic-bot
   '/(?<!t)chr[o0]me\//i': chrome
   /chromeframe/i: chrome-frame

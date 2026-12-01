@@ -879,6 +879,8 @@ duckduck-app:
       - ddg_android
       - DuckDuckGo
       - ddg_win
+      - Ddg
+      - ddg
   engine: null
 ecosia:
   name: Ecosia
@@ -5485,3 +5487,21 @@ cool-browser:
     search:
       - Chrome
   engine: unknown
+neo-browser:
+  name: 'Norton Neo'
+  manufacturer: gen-digital
+  type: browser
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Neo
+  engine: unknown
+steam-in-game-overlay:
+  name: 'Steam In-Game Overlay'
+  manufacturer: valve
+  type: browser
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - 'Valve Steam GameOverlay'
+  engine: null

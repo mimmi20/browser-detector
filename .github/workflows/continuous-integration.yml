@@ -82,31 +82,55 @@ jobs:
       use-code-scanning: false
       phpcs-options: "-d memory_limit=512M"
 
-  tests:
-    name: "UnitTests"
+  tests1:
+    name: "UnitTests with pcre.jit=1"
 
     needs: "analytics"
 
     uses: "mimmi20/ci/.github/workflows/test-php.yml@8.5"
     with:
       extensions: "ctype, dom, fileinfo, intl, simplexml, tokenizer, xml, xmlwriter"
-      ini-values: "opcache.enable=1, opcache.fast_shutdown=0, zend.assertions=1, assert.exception=On, intl.default_locale=de, intl.use_exceptions=1, zend.exception_ignore_args=0"
+      ini-values: "opcache.enable=1, opcache.fast_shutdown=0, zend.assertions=1, assert.exception=On, intl.default_locale=de, intl.use_exceptions=1, zend.exception_ignore_args=0, pcre.jit=1"
       coverage: "xdebug"
       composer-options: "--optimize-autoloader --prefer-dist --prefer-stable -v"
-      test-name: ""
+      test-name: "pcre-jit-on"
       min-msi: 98
       min-covered-msi: 98
       skip-librabbitmq-install: true
       skip-libgif-install: true
       upload-codecov: true
-      upload-codeclimate: false
       upload-coveralls: true
       upload-flag: ""
       use-phpstan: true
       skip-infection: true
       option-phpunit: ""
     secrets:
-      ENV_CODECLIMATE_API_KEY: ${{ secrets.CODECLIMATE_API_KEY }}
+      ENV_CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}
+      ENV_STRYKER_DASHBOARD_API_KEY: ${{ secrets.STRYKER_DASHBOARD_API_KEY }}
+
+  tests2:
+    name: "UnitTests with pcre.jit=0"
+
+    needs: "analytics"
+
+    uses: "mimmi20/ci/.github/workflows/test-php.yml@8.5"
+    with:
+      extensions: "ctype, dom, fileinfo, intl, simplexml, tokenizer, xml, xmlwriter"
+      ini-values: "opcache.enable=1, opcache.fast_shutdown=0, zend.assertions=1, assert.exception=On, intl.default_locale=de, intl.use_exceptions=1, zend.exception_ignore_args=0, pcre.jit=0"
+      coverage: "xdebug"
+      composer-options: "--optimize-autoloader --prefer-dist --prefer-stable -v"
+      test-name: "pcre-jit-off"
+      min-msi: 98
+      min-covered-msi: 98
+      skip-librabbitmq-install: true
+      skip-libgif-install: true
+      upload-codecov: true
+      upload-coveralls: true
+      upload-flag: ""
+      use-phpstan: true
+      skip-infection: true
+      option-phpunit: ""
+    secrets:
       ENV_CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}
       ENV_STRYKER_DASHBOARD_API_KEY: ${{ secrets.STRYKER_DASHBOARD_API_KEY }}
 
@@ -183,7 +207,8 @@ jobs:
     if: always()
 
     needs:
-      - "tests"
+      - "tests1"
+      - "tests2"
 
     steps:
       - name: Failing run

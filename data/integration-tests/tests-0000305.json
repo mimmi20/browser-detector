@@ -1027,7 +1027,7 @@
         "bits": 0
       },
       "client": {
-        "name": "nbot",
+        "name": "ReconBot",
         "modus": null,
         "version": "1.0.0",
         "manufacturer": "unknown",
@@ -1736,10 +1736,10 @@
         "bits": 0
       },
       "os": {
-        "name": "JavaOS",
-        "marketingName": "JavaOS",
+        "name": null,
+        "marketingName": null,
         "version": null,
-        "manufacturer": "sun",
+        "manufacturer": "unknown",
         "bits": 0
       },
       "engine": {
@@ -1877,12 +1877,12 @@
         "bits": 0
       },
       "client": {
-        "name": null,
+        "name": "KIM-CRM Address Assistant",
         "modus": null,
-        "version": null,
-        "manufacturer": "unknown",
-        "type": "unknown",
-        "isbot": false,
+        "version": "1.0.0",
+        "manufacturer": "tdm",
+        "type": "crawler",
+        "isbot": true,
         "bits": 0
       },
       "os": {
@@ -1927,9 +1927,9 @@
         "bits": 0
       },
       "client": {
-        "name": "enrich",
+        "name": "GlobalDirectoryBot",
         "modus": null,
-        "version": null,
+        "version": "1.0.0",
         "manufacturer": "unknown",
         "type": "crawler",
         "isbot": true,
@@ -3077,10 +3077,10 @@
         "bits": 0
       },
       "client": {
-        "name": "nbot",
+        "name": "VeskonBot",
         "modus": null,
         "version": "1.0.0",
-        "manufacturer": "unknown",
+        "manufacturer": "arde",
         "type": "crawler",
         "isbot": true,
         "bits": 0
@@ -3227,12 +3227,12 @@
         "bits": 0
       },
       "client": {
-        "name": null,
+        "name": "Generic Bot",
         "modus": null,
         "version": null,
         "manufacturer": "unknown",
-        "type": "unknown",
-        "isbot": false,
+        "type": "crawler",
+        "isbot": true,
         "bits": 0
       },
       "os": {
@@ -4277,12 +4277,12 @@
         "bits": 0
       },
       "client": {
-        "name": null,
+        "name": "Generic Bot",
         "modus": null,
         "version": null,
         "manufacturer": "unknown",
-        "type": "unknown",
-        "isbot": false,
+        "type": "crawler",
+        "isbot": true,
         "bits": 0
       },
       "os": {
@@ -4327,12 +4327,12 @@
         "bits": 0
       },
       "client": {
-        "name": null,
+        "name": "Generic Bot",
         "modus": null,
         "version": null,
         "manufacturer": "unknown",
-        "type": "unknown",
-        "isbot": false,
+        "type": "crawler",
+        "isbot": true,
         "bits": 0
       },
       "os": {

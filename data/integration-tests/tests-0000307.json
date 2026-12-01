@@ -77,10 +77,10 @@
         "bits": 0
       },
       "client": {
-        "name": "Safari",
+        "name": "Startpage",
         "modus": null,
-        "version": "27.2.0",
-        "manufacturer": "apple",
+        "version": null,
+        "manufacturer": "surfboard",
         "type": "browser",
         "isbot": false,
         "bits": 0
@@ -427,7 +427,7 @@
         "bits": 0
       },
       "client": {
-        "name": "SiteReview",
+        "name": "MapDBWebsiteReview",
         "modus": null,
         "version": "1.0.0",
         "manufacturer": "unknown",
@@ -1477,12 +1477,12 @@
         "bits": 0
       },
       "client": {
-        "name": null,
+        "name": "AudienceCheck",
         "modus": null,
         "version": null,
         "manufacturer": "unknown",
-        "type": "unknown",
-        "isbot": false,
+        "type": "crawler",
+        "isbot": true,
         "bits": 0
       },
       "os": {

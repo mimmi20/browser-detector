@@ -1485,3 +1485,12 @@ colloquy:
     search:
       - Colloquy
   engine: null
+sonic-wall-mobile-connect-for-os-x:
+  name: 'SonicWALL Mobile Connect for OS X'
+  manufacturer: sonic-wall
+  type: application
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - 'SonicWALL Mobile Connect for OS X'
+  engine: null

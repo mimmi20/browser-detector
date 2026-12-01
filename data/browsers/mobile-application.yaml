@@ -4814,3 +4814,12 @@ cm-launcher:
     factory: null
     search: null
   engine: null
+ring-central-app:
+  name: RingCentral
+  manufacturer: ring-central
+  type: mobile-application
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - RCAppMobile
+  engine: null

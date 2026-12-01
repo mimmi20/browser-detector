@@ -223,7 +223,7 @@ rules:
   '/qwant(mobile)?\/|qwantios/i': qwant-mobile
   '/sunrisebrowser|sunrise[\/ ]/i': sunrise
   '/odyssey web browser/i': odyssey-web-browser
-  /ddg-ios-|duckduckgo/i: duckduck-app
+  /ddg-ios-|duckduckgo|ddg\//i: duckduck-app
   '/origyn web browser/i': origyn-web-browser
   /safariviewservice/i: safari-view-service
   /grapeshotcrawler/i: grapeshotcrawler
@@ -311,14 +311,18 @@ rules:
   /mywatchparty/i: my-watch-party
   /focuskeeper/i: focus-keeper
   /yolobrowser/i: yolo-browser
+  '/em ?client/i': em-client
   /turtlecast/i: turtlecast
   /imoandroid/i: imo-international-calls-chat
   /ravesocial/i: rave-social
   /aliexpress/i: ali-express
   /citrixvpn/i: citrix-vpn
+  /chatgpt\//i: chatgpt-app
+  /startpage/i: startpage-private-search-engine
   /kobo.+\//i: kobo-ereader
   /sleipnir/i: sleipnir
   /netflix/i: netflix-app
+  /acrobat/i: adobe-acrobat-reader
   /hcom\//i: hotels-com
   /edga\//i: 'edge mobile for android'
   /edgw\//i: 'edge webview'
@@ -449,6 +453,8 @@ rules:
   /worldbot/i: world-bot
   /spotify/i: spotify-app
   /shapbot/i: shap-bot
+  /grokapp/i: grok-app
+  /brave/i: brave
   /safari/i: safari
   /grindr/i: grindr
   /readkit/i: readkit
@@ -472,7 +478,6 @@ rules:
   /com\.meevii\.bibleKJV/i: bible-kjv
   /sohunews/i: sohunews-app
   /wallanews/i: walla-news
-  /grokapp/i: grok-app
   '/ok(?:android|ios|app)/i': odnoklassniki
   /wirtschaftswoche-ios/i: wirtschafts-woche
   /applenews|news\//i: applenews
@@ -485,7 +490,6 @@ rules:
   /rubybrowser/i: ruby-browser
   /iheartradio/i: iheart-radio
   /radiopublic/i: radio-public
-  /chatgpt\//i: chatgpt-app
   /linkdexbot/i: 'linkdex bot'
   /arcmobile2/i: arc-search
   /xiaoyuzhou/i: xiao-yu-zhou
@@ -499,6 +503,7 @@ rules:
   '/citrix(?:receiver| workspace| viewer)|cwawebview|cwa\//i': citrix-workspace
   /oupeng|com\.oupeng\.browser/i: 'oupeng browser'
   /amazonmusic|^harley/i: amazon-music
+  /rcappmobile/i: ring-central-app
   /pulse\//i: pulse
   /focusios/i: 'firefox focus ios'
   /himalaya/i: himalaya

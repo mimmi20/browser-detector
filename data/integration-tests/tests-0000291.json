@@ -333,8 +333,8 @@
       },
       "os": {
         "name": "Windows",
-        "marketingName": "Windows 11",
-        "version": "11.0.0",
+        "marketingName": "Windows 10",
+        "version": "10.0.0",
         "manufacturer": "microsoft",
         "bits": 64
       },
@@ -3435,10 +3435,10 @@
         "bits": 0
       },
       "client": {
-        "name": "Chrome",
+        "name": "360 Speed Browser",
         "modus": null,
-        "version": "146.0.0",
-        "manufacturer": "google",
+        "version": null,
+        "manufacturer": "qihoo",
         "type": "browser",
         "isbot": false,
         "bits": 0
@@ -3659,10 +3659,10 @@
         "bits": 0
       },
       "client": {
-        "name": "Chrome",
+        "name": "360 Speed Browser",
         "modus": null,
-        "version": "146.0.0",
-        "manufacturer": "google",
+        "version": null,
+        "manufacturer": "qihoo",
         "type": "browser",
         "isbot": false,
         "bits": 0
@@ -3715,10 +3715,10 @@
         "bits": 0
       },
       "client": {
-        "name": "Chrome",
+        "name": "360 Speed Browser",
         "modus": null,
-        "version": "146.0.0",
-        "manufacturer": "google",
+        "version": null,
+        "manufacturer": "qihoo",
         "type": "browser",
         "isbot": false,
         "bits": 0
@@ -3771,10 +3771,10 @@
         "bits": 0
       },
       "client": {
-        "name": "Chrome",
+        "name": "360 Speed Browser",
         "modus": null,
-        "version": "146.0.0",
-        "manufacturer": "google",
+        "version": null,
+        "manufacturer": "qihoo",
         "type": "browser",
         "isbot": false,
         "bits": 0
@@ -3953,10 +3953,10 @@
         "bits": 0
       },
       "client": {
-        "name": "Chrome",
+        "name": "360 Speed Browser",
         "modus": null,
-        "version": "146.0.0",
-        "manufacturer": "google",
+        "version": null,
+        "manufacturer": "qihoo",
         "type": "browser",
         "isbot": false,
         "bits": 0
@@ -5547,12 +5547,12 @@
         "bits": 0
       },
       "client": {
-        "name": "Chrome",
+        "name": "ModatScanner",
         "modus": null,
-        "version": "140.0.0.0",
-        "manufacturer": "google",
-        "type": "browser",
-        "isbot": false,
+        "version": "1.2.0",
+        "manufacturer": "modat",
+        "type": "security-checker",
+        "isbot": true,
         "bits": 0
       },
       "os": {
