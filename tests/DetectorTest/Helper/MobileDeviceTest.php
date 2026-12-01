@@ -14,14 +14,16 @@ declare(strict_types = 1);
 namespace BrowserDetectorTest\Helper;
 
 use BrowserDetector\Helper\MobileDevice;
+use BrowserDetectorTest\CpuTimeLimit;
 use Override;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\Attributes\RunInSeparateProcess;
 use PHPUnit\Framework\ExpectationFailedException;
 use PHPUnit\Framework\TestCase;
+use RuntimeException;
+use UnexpectedValueException;
 
-use function getrusage;
 use function ini_set;
 use function sprintf;
 use function str_repeat;
@@ -335,19 +337,28 @@ final class MobileDeviceTest extends TestCase
      * also catches the old pattern where JIT is available; CPU time keeps it stable on busy CI runners.
      *
      * @throws ExpectationFailedException
+     * @throws RuntimeException
+     * @throws UnexpectedValueException
      */
     #[DataProvider(methodName: 'providerBacktrackingInputs')]
     #[RunInSeparateProcess]
     public function testBacktrackingInputsWithoutJit(string $agent): void
     {
+        $limit = CpuTimeLimit::scaled(0.5);
+
         ini_set('pcre.jit', '0');
 
-        $start  = self::cpuTime();
+        $start  = CpuTimeLimit::now();
         $result = $this->mobileDevice->isMobile($agent);
-        $took   = self::cpuTime() - $start;
+        $took   = CpuTimeLimit::now() - $start;
 
         self::assertFalse($result);
-        self::assertLessThan(0.5, $took, sprintf('isMobile took %.3f s of CPU time', $took));
+
+        self::assertLessThan(
+            $limit,
+            $took,
+            sprintf('isMobile took %.3f s of CPU time, limit %.3f s', $took, $limit),
+        );
     }
 
     /**
@@ -361,13 +372,5 @@ final class MobileDeviceTest extends TestCase
             'windows nt' => [str_repeat('windows nt', 1600) . "\0"],
             'build/r' => [str_repeat('Build/R1-', 1778)],
         ];
-    }
-
-    /** @throws void */
-    private static function cpuTime(): float
-    {
-        $usage = getrusage();
-
-        return $usage['ru_utime.tv_sec'] + $usage['ru_utime.tv_usec'] / 1_000_000;
     }
 }

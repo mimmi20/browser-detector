@@ -15,16 +15,18 @@ namespace BrowserDetectorTest\Parser\Header;
 
 use BrowserDetector\Loader\MappingfileLoaderInterface;
 use BrowserDetector\Parser\Header\UseragentDeviceCode;
+use BrowserDetectorTest\CpuTimeLimit;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\Attributes\RunInSeparateProcess;
 use PHPUnit\Framework\Exception;
 use PHPUnit\Framework\TestCase;
 use Psr\Log\LoggerInterface;
+use RuntimeException;
 use UaNormalizer\Normalizer\NormalizerInterface;
 use UaParser\DeviceParserInterface;
+use UnexpectedValueException;
 
-use function getrusage;
 use function ini_set;
 use function mb_strtolower;
 use function sprintf;
@@ -430,11 +432,15 @@ final class UseragentDeviceCodeTest extends TestCase
      * CI runners.
      *
      * @throws Exception
+     * @throws RuntimeException
+     * @throws UnexpectedValueException
      */
     #[DataProvider(methodName: 'providerBacktrackingInputsWithoutJit')]
     #[RunInSeparateProcess]
     public function testBacktrackingInputWithoutJit(string $value): void
     {
+        $limit = CpuTimeLimit::scaled(0.5);
+
         ini_set('pcre.jit', '0');
 
         $logger = $this->createMock(LoggerInterface::class);
@@ -491,14 +497,17 @@ final class UseragentDeviceCodeTest extends TestCase
             autoUpdate: false,
         );
 
-        $usage = getrusage();
-        $start = $usage['ru_utime.tv_sec'] + $usage['ru_utime.tv_usec'] / 1_000_000;
+        $start = CpuTimeLimit::now();
         $code  = $useragentDeviceCode->getDeviceCode($value);
-        $usage = getrusage();
-        $took  = $usage['ru_utime.tv_sec'] + $usage['ru_utime.tv_usec'] / 1_000_000 - $start;
+        $took  = CpuTimeLimit::now() - $start;
 
         self::assertNull($code);
-        self::assertLessThan(0.5, $took, sprintf('getDeviceCode took %.3f s of CPU time', $took));
+
+        self::assertLessThan(
+            $limit,
+            $took,
+            sprintf('getDeviceCode took %.3f s of CPU time, limit %.3f s', $took, $limit),
+        );
     }
 
     /**

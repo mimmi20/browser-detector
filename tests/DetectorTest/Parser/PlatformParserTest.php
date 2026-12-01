@@ -15,14 +15,16 @@ namespace BrowserDetectorTest\Parser;
 
 use BrowserDetector\Data\Os;
 use BrowserDetector\Parser\PlatformParser;
+use BrowserDetectorTest\CpuTimeLimit;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\Attributes\RunInSeparateProcess;
 use PHPUnit\Framework\Exception;
 use PHPUnit\Framework\ExpectationFailedException;
 use PHPUnit\Framework\TestCase;
+use RuntimeException;
+use UnexpectedValueException;
 
-use function getrusage;
 use function ini_set;
 use function sprintf;
 use function str_repeat;
@@ -156,18 +158,27 @@ final class PlatformParserTest extends TestCase
      *
      * @throws ExpectationFailedException
      * @throws Exception
+     * @throws RuntimeException
+     * @throws UnexpectedValueException
      */
     #[DataProvider(methodName: 'providerBacktrackingInputs')]
     public function testBacktrackingInputsAreParsedInLinearTime(string $useragent, Os $expected): void
     {
+        $limit = CpuTimeLimit::scaled(0.5);
+
         $platformParser = new PlatformParser();
 
-        $start = self::cpuTime();
+        $start = CpuTimeLimit::now();
         $os    = $platformParser->parse($useragent);
-        $took  = self::cpuTime() - $start;
+        $took  = CpuTimeLimit::now() - $start;
 
         self::assertSame($expected, $os);
-        self::assertLessThan(0.5, $took, sprintf('parsing took %.3f s of CPU time', $took));
+
+        self::assertLessThan(
+            $limit,
+            $took,
+            sprintf('parsing took %.3f s of CPU time, limit %.3f s', $took, $limit),
+        );
     }
 
     /**
@@ -193,21 +204,30 @@ final class PlatformParserTest extends TestCase
      *
      * @throws ExpectationFailedException
      * @throws Exception
+     * @throws RuntimeException
+     * @throws UnexpectedValueException
      */
     #[DataProvider(methodName: 'providerBacktrackingInputsWithoutJit')]
     #[RunInSeparateProcess]
     public function testBacktrackingInputsWithoutJit(string $useragent): void
     {
+        $limit = CpuTimeLimit::scaled(0.5);
+
         ini_set('pcre.jit', '0');
 
         $platformParser = new PlatformParser();
 
-        $start = self::cpuTime();
+        $start = CpuTimeLimit::now();
         $os    = $platformParser->parse($useragent);
-        $took  = self::cpuTime() - $start;
+        $took  = CpuTimeLimit::now() - $start;
 
         self::assertSame(Os::unknown, $os);
-        self::assertLessThan(0.5, $took, sprintf('parsing took %.3f s of CPU time', $took));
+
+        self::assertLessThan(
+            $limit,
+            $took,
+            sprintf('parsing took %.3f s of CPU time, limit %.3f s', $took, $limit),
+        );
     }
 
     /**
@@ -223,13 +243,5 @@ final class PlatformParserTest extends TestCase
             'android digits' => [str_repeat('1', 48000) . "\n"],
             'android fban' => [str_repeat('fban/fb4a', 3556) . "\n"],
         ];
-    }
-
-    /** @throws void */
-    private static function cpuTime(): float
-    {
-        $usage = getrusage();
-
-        return $usage['ru_utime.tv_sec'] + $usage['ru_utime.tv_usec'] / 1_000_000;
     }
 }

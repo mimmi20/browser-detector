@@ -20,16 +20,17 @@ use BrowserDetector\Version\VersionBuilder;
 use BrowserDetector\Version\VersionBuilderInterface;
 use BrowserDetector\Version\VersionFactoryInterface;
 use BrowserDetector\Version\VersionInterface;
+use BrowserDetectorTest\CpuTimeLimit;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\Attributes\RunInSeparateProcess;
 use PHPUnit\Framework\Exception;
 use PHPUnit\Framework\ExpectationFailedException;
 use PHPUnit\Framework\TestCase;
+use RuntimeException;
 use UnexpectedValueException;
 
 use function assert;
-use function getrusage;
 use function ini_set;
 use function sprintf;
 use function str_repeat;
@@ -151,21 +152,29 @@ final class ChromeOsTest extends TestCase
      *
      * @throws ExpectationFailedException
      * @throws UnexpectedValueException
+     * @throws RuntimeException
      */
     #[DataProvider(methodName: 'providerBacktrackingInputs')]
     #[RunInSeparateProcess]
     public function testBacktrackingInputsWithoutJit(string $useragent): void
     {
+        $limit = CpuTimeLimit::scaled(0.5);
+
         ini_set('pcre.jit', '0');
 
         $chromeOs = new ChromeOs(new VersionBuilder());
 
-        $start           = self::cpuTime();
+        $start           = CpuTimeLimit::now();
         $detectedVersion = $chromeOs->detectVersion($useragent);
-        $took            = self::cpuTime() - $start;
+        $took            = CpuTimeLimit::now() - $start;
 
         self::assertNull($detectedVersion->getVersion());
-        self::assertLessThan(0.5, $took, sprintf('detectVersion took %.3f s of CPU time', $took));
+
+        self::assertLessThan(
+            $limit,
+            $took,
+            sprintf('detectVersion took %.3f s of CPU time, limit %.3f s', $took, $limit),
+        );
     }
 
     /**
@@ -179,13 +188,5 @@ final class ChromeOsTest extends TestCase
             'colons' => [str_repeat(':', 16000)],
             'build/r' => [str_repeat('Build/R1-', 1778)],
         ];
-    }
-
-    /** @throws void */
-    private static function cpuTime(): float
-    {
-        $usage = getrusage();
-
-        return $usage['ru_utime.tv_sec'] + $usage['ru_utime.tv_usec'] / 1_000_000;
     }
 }
