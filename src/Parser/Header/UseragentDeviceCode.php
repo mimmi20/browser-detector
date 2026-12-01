@@ -185,9 +185,14 @@ final readonly class UseragentDeviceCode implements DeviceCodeInterface
             '/portalmmm\/[\d.]+ (?|(?P<devicecode>(?>[^);\/]+)).*\(|(?P<devicecode>(?>[^);\/][^);\/]*(?=\())).*\()/i',
             '/^0?(?P<devicecode>[^);\/]+)\/huawei\/[\d.]+\//i',
             '/huawei\/[\d.]+\/0?(?P<devicecode>[^);\/]+)\//i',
-            // next two: two-branch form, see the CWE-1333 note on the "samsung-" pattern above
+            // two-branch form, see the CWE-1333 note on the "samsung-" pattern above
             '/samsung (?|(?P<devicecode>(?>[^);\/]+)).* syncml_dm client|(?P<devicecode>(?>[^);\/][^);\/]*(?= syncml_dm client))).* syncml_dm client)/i',
-            '/mozilla\/[\d.]+ \(samsung; (?|(?P<devicecode>(?>[^);\/]+)).* tizen\/[\d.]+ like android;|(?P<devicecode>(?>[^);\/][^);\/]*(?= tizen\/[\d.]+ like android;))).* tizen\/[\d.]+ like android;)/i',
+            // two-branch form for the devicecode (see the "samsung-" note above), plus: every "mozilla/... (samsung; "
+            // rescanned the rest of the line for " tizen/... like android;" (CWE-1333). On a line, the first such
+            // prefix with a non-empty run is the leftmost match if there is any, so it is taken once per line (outer
+            // first branch); a prefix whose run spans a line break, the only other case that can match, is tried
+            // on its own (outer second branch). Same matches and captures as before.
+            '/(?|^(?>.*?mozilla\/[\d.]+ \(samsung; (?=[^);\/]))(?|(?P<devicecode>(?>[^);\/]+)).* tizen\/[\d.]+ like android;|(?P<devicecode>(?>[^);\/][^);\/]*(?= tizen\/[\d.]+ like android;))).* tizen\/[\d.]+ like android;)|mozilla\/[\d.]+ \(samsung; (?=[^);\/\n]*\n)(?|(?P<devicecode>(?>[^);\/]+)).* tizen\/[\d.]+ like android;|(?P<devicecode>(?>[^);\/][^);\/]*(?= tizen\/[\d.]+ like android;))).* tizen\/[\d.]+ like android;))/im',
             '/goeuroandroid\/[\d.]+ \((?P<devicecode>[^);\/]+); android [\d.]+; okhttp\/[\d.]+\) webview/i',
             '/bitwarden_mobile\/[\d.]+ \(android [\d.]+; sdk [\d.]+; model (?P<devicecode>[^);\/]+)/i',
             '/amazon (?P<devicecode>[^);\/]+) kepler\/[\d.]+/i',

@@ -394,6 +394,11 @@ final class UseragentDeviceCodeTest extends TestCase
                 'Mozilla/5.0 (SAMSUNG; SAMSUNG-GT-I9500/1.0; U; Tizen/1.0 like Android; xx) AppleWebKit/535.7 (KHTML, like Gecko) SLP Browser/1.0 Mobile',
                 'samsung-gt-i9500',
             ],
+            // the first prefix on the line fails; the second matches through its run that spans a line break
+            'tizen run over a line break' => [
+                "Mozilla/5.0 (SAMSUNG; a) Mozilla/5.0 (SAMSUNG; GT-I9500\n Tizen/1.0 like Android; xx)",
+                'gt-i9500',
+            ],
             'j2me opera' => [
                 'MAUI_WAP_Browser; Lava ARC One Opera/9.80 (J2ME/MIDP; Opera Mini/4.4.29476/28.2766; U; en) Presto/2.8.119 Version/11.10',
                 'lava arc one',
@@ -419,19 +424,18 @@ final class UseragentDeviceCodeTest extends TestCase
     }
 
     /**
-     * CWE-1333 regression: without PCRE JIT the old j2me pattern needed seconds of CPU time for this input
-     * (quadratic backtracking), now the whole method takes milliseconds. JIT is switched off in a separate
-     * process, so the test also catches the old pattern where JIT is available; CPU time keeps it stable on busy
+     * CWE-1333 regression: without PCRE JIT the old j2me and tizen patterns needed seconds of CPU time for these
+     * inputs (quadratic backtracking), now the whole method takes milliseconds. JIT is switched off in a separate
+     * process, so the test also catches the old patterns where JIT is available; CPU time keeps it stable on busy
      * CI runners.
      *
      * @throws Exception
      */
+    #[DataProvider(methodName: 'providerBacktrackingInputsWithoutJit')]
     #[RunInSeparateProcess]
-    public function testBacktrackingInputWithoutJit(): void
+    public function testBacktrackingInputWithoutJit(string $value): void
     {
         ini_set('pcre.jit', '0');
-
-        $value = 'devicecode operaj2me' . str_repeat('midp', 6000) . "\0";
 
         $logger = $this->createMock(LoggerInterface::class);
         $logger
@@ -495,5 +499,18 @@ final class UseragentDeviceCodeTest extends TestCase
 
         self::assertNull($code);
         self::assertLessThan(0.5, $took, sprintf('getDeviceCode took %.3f s of CPU time', $took));
+    }
+
+    /**
+     * @return array<string, array<int, string>>
+     *
+     * @throws void
+     */
+    public static function providerBacktrackingInputsWithoutJit(): array
+    {
+        return [
+            'j2me opera' => ['devicecode operaj2me' . str_repeat('midp', 6000) . "\0"],
+            'tizen prefix repeated' => [str_repeat('mozilla/5.0 (samsung; ', 2182)],
+        ];
     }
 }
