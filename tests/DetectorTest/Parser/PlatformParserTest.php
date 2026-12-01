@@ -17,11 +17,13 @@ use BrowserDetector\Data\Os;
 use BrowserDetector\Parser\PlatformParser;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\Attributes\DataProvider;
+use PHPUnit\Framework\Attributes\RunInSeparateProcess;
 use PHPUnit\Framework\Exception;
 use PHPUnit\Framework\ExpectationFailedException;
 use PHPUnit\Framework\TestCase;
 
 use function getrusage;
+use function ini_set;
 use function sprintf;
 use function str_repeat;
 
@@ -122,6 +124,19 @@ final class PlatformParserTest extends TestCase
                 'Gibbon/2020.2.2.0/2020.2.2.0: Netflix/2020.2.2.0 (DEVTYPE=NFANDROID2-PRV-FIRETVSTICK2018; CERTVER=0)',
                 Os::fireos,
             ],
+            'harmonyos next hmos' => [
+                'com.huawei.hmos.browser (2in1;OpenHarmony-6.0.2.130;HAD-W24) NetworkSDK/8.0.10.309',
+                Os::harmonyosNext,
+            ],
+            'harmonyos next' => [
+                'Mozilla/5.0 (PC; OpenHarmony 5.0; HarmonyOS 5.0) AppleWebKit/537.36 (KHTML,like Gecko) Chrome/114.0.0.0 Safari/537.36 ArkWeb/4.1.6.1 Browser/harmony360Browser/1.0.0',
+                Os::harmonyosNext,
+            ],
+            'centos' => [
+                'Mozilla/5.0 (X11; U; Linux i686; en-US; rv:1.8.0.9) Gecko/20070316 CentOS/1.5.0.9-10.el5.centos Firefox/1.5.0.9 pango-text',
+                Os::centos,
+            ],
+            'centos el6' => ['Wget/1.12 (linux-gnu) kernel 2.6.32-504.el6.x86_64', Os::centos],
         ];
     }
 
@@ -159,6 +174,43 @@ final class PlatformParserTest extends TestCase
             'android go repeated' => [str_repeat('android 1;', 6554), Os::android],
             'fire os spaces' => ['andr' . str_repeat(' ', 65536) . "\0", Os::unknown],
             'horizon quest' => [str_repeat('quest', 25600) . "\n", Os::unknown],
+        ];
+    }
+
+    /**
+     * CWE-1333 regression: without PCRE JIT the old pattern needed seconds of CPU time for these inputs
+     * (quadratic backtracking), now it takes milliseconds. JIT is switched off in a separate process, so the test
+     * also catches the old pattern where JIT is available; CPU time keeps it stable on busy CI runners.
+     *
+     * @throws ExpectationFailedException
+     * @throws Exception
+     */
+    #[DataProvider(methodName: 'providerBacktrackingInputsWithoutJit')]
+    #[RunInSeparateProcess]
+    public function testBacktrackingInputsWithoutJit(string $useragent): void
+    {
+        ini_set('pcre.jit', '0');
+
+        $platformParser = new PlatformParser();
+
+        $start = self::cpuTime();
+        $os    = $platformParser->parse($useragent);
+        $took  = self::cpuTime() - $start;
+
+        self::assertSame(Os::unknown, $os);
+        self::assertLessThan(0.5, $took, sprintf('parsing took %.3f s of CPU time', $took));
+    }
+
+    /**
+     * @return array<string, array<int, string>>
+     *
+     * @throws void
+     */
+    public static function providerBacktrackingInputsWithoutJit(): array
+    {
+        return [
+            'hmos' => ['x ' . str_repeat('hmos', 6000) . "\n"],
+            'centos dashes' => ['x86' . str_repeat('-', 48000) . "\n"],
         ];
     }
 

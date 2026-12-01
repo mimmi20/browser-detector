@@ -17,10 +17,14 @@ use BrowserDetector\Helper\Desktop;
 use Override;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\Attributes\DataProvider;
+use PHPUnit\Framework\Attributes\RunInSeparateProcess;
 use PHPUnit\Framework\ExpectationFailedException;
 use PHPUnit\Framework\TestCase;
 
+use function getrusage;
+use function ini_set;
 use function sprintf;
+use function str_repeat;
 
 #[CoversClass(className: Desktop::class)]
 final class DesktopTest extends TestCase
@@ -146,6 +150,7 @@ final class DesktopTest extends TestCase
             ['CitrixReceiver/18.12.0.65534 (X11; Linux x86_64) Warthog/9.0.8024 (Release) X1Class CWACapable'],
             ['FortiGate (FortiOS 7.0) Chrome/ Safari/'],
             ['ddg_win/0.176.2.0'],
+            ['Dalvik/2.1.0 (U; Android 13; jacuzzi Build/R135-16209.50.0)'],
         ];
     }
 
@@ -186,6 +191,49 @@ final class DesktopTest extends TestCase
             ['Apple AppleTV6,2 tvOS/17.1.0 Lifetime-tvOS/5.14.0 CFNetwork/1485'],
             ['H443NM7F8H.CBSSportsApp/1.0 iOS/9.0 model/AppleTV5,3 build/13T393'],
             ['Mozilla/5.0 (Linux; Tizen 2.2.1.3; SM-R750) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/34.0.1847.76 efl-webengine/0.1.1.1 Mobile Safari/537.36'],
+            ['Dalvik/2.1.0 (U; Android 13; Pixel 7 Build/TQ3A.230805.001)'],
         ];
+    }
+
+    /**
+     * CWE-1333 regression: without PCRE JIT the old pattern needed seconds of CPU time for these inputs
+     * (quadratic backtracking), now it takes milliseconds. JIT is switched off in a separate process, so the test
+     * also catches the old pattern where JIT is available; CPU time keeps it stable on busy CI runners.
+     *
+     * @throws ExpectationFailedException
+     */
+    #[DataProvider(methodName: 'providerBacktrackingInputs')]
+    #[RunInSeparateProcess]
+    public function testBacktrackingInputsWithoutJit(string $agent): void
+    {
+        ini_set('pcre.jit', '0');
+
+        $start  = self::cpuTime();
+        $result = $this->desktop->isDesktopDevice($agent);
+        $took   = self::cpuTime() - $start;
+
+        self::assertFalse($result);
+        self::assertLessThan(0.5, $took, sprintf('isDesktopDevice took %.3f s of CPU time', $took));
+    }
+
+    /**
+     * @return array<string, array<int, string>>
+     *
+     * @throws void
+     */
+    public static function providerBacktrackingInputs(): array
+    {
+        return [
+            'colons' => [str_repeat(':', 16000)],
+            'build/r' => [str_repeat('Build/R1-', 1778)],
+        ];
+    }
+
+    /** @throws void */
+    private static function cpuTime(): float
+    {
+        $usage = getrusage();
+
+        return $usage['ru_utime.tv_sec'] + $usage['ru_utime.tv_usec'] / 1_000_000;
     }
 }

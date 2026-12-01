@@ -17,13 +17,17 @@ use BrowserDetector\Loader\MappingfileLoaderInterface;
 use BrowserDetector\Parser\Header\UseragentDeviceCode;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\Attributes\DataProvider;
+use PHPUnit\Framework\Attributes\RunInSeparateProcess;
 use PHPUnit\Framework\Exception;
 use PHPUnit\Framework\TestCase;
 use Psr\Log\LoggerInterface;
 use UaNormalizer\Normalizer\NormalizerInterface;
 use UaParser\DeviceParserInterface;
 
+use function getrusage;
+use function ini_set;
 use function mb_strtolower;
+use function sprintf;
 use function str_repeat;
 
 #[CoversClass(className: UseragentDeviceCode::class)]
@@ -390,6 +394,10 @@ final class UseragentDeviceCodeTest extends TestCase
                 'Mozilla/5.0 (SAMSUNG; SAMSUNG-GT-I9500/1.0; U; Tizen/1.0 like Android; xx) AppleWebKit/535.7 (KHTML, like Gecko) SLP Browser/1.0 Mobile',
                 'samsung-gt-i9500',
             ],
+            'j2me opera' => [
+                'MAUI_WAP_Browser; Lava ARC One Opera/9.80 (J2ME/MIDP; Opera Mini/4.4.29476/28.2766; U; en) Presto/2.8.119 Version/11.10',
+                'lava arc one',
+            ],
         ];
     }
 
@@ -408,5 +416,84 @@ final class UseragentDeviceCodeTest extends TestCase
             'backtracking: syncml' => ['SAMSUNG A SyncML_DM Client' . str_repeat('a', 8000), 'a'],
             'backtracking: portalmmm' => ['portalmmm/1.0 a(' . str_repeat('a', 8000), 'a'],
         ];
+    }
+
+    /**
+     * CWE-1333 regression: without PCRE JIT the old j2me pattern needed seconds of CPU time for this input
+     * (quadratic backtracking), now the whole method takes milliseconds. JIT is switched off in a separate
+     * process, so the test also catches the old pattern where JIT is available; CPU time keeps it stable on busy
+     * CI runners.
+     *
+     * @throws Exception
+     */
+    #[RunInSeparateProcess]
+    public function testBacktrackingInputWithoutJit(): void
+    {
+        ini_set('pcre.jit', '0');
+
+        $value = 'devicecode operaj2me' . str_repeat('midp', 6000) . "\0";
+
+        $logger = $this->createMock(LoggerInterface::class);
+        $logger
+            ->expects(self::never())
+            ->method('info');
+        $logger
+            ->expects(self::never())
+            ->method('notice');
+        $logger
+            ->expects(self::never())
+            ->method('warning');
+        $logger
+            ->expects(self::never())
+            ->method('error');
+        $logger
+            ->expects(self::never())
+            ->method('critical');
+        $logger
+            ->expects(self::never())
+            ->method('alert');
+        $logger
+            ->expects(self::never())
+            ->method('emergency');
+
+        $deviceParser = $this->createMock(DeviceParserInterface::class);
+        $deviceParser
+            ->expects(self::once())
+            ->method('parse')
+            ->with($value)
+            ->willReturn('');
+
+        $mappingFileParser = $this->createMock(MappingfileLoaderInterface::class);
+        $mappingFileParser
+            ->expects(self::once())
+            ->method('init');
+        $mappingFileParser
+            ->expects(self::atLeastOnce())
+            ->method('getItem')
+            ->willReturn(null);
+
+        $normalizer = $this->createMock(NormalizerInterface::class);
+        $normalizer
+            ->expects(self::once())
+            ->method('normalize')
+            ->with($value)
+            ->willReturn($value);
+
+        $useragentDeviceCode = new UseragentDeviceCode(
+            deviceParser: $deviceParser,
+            normalizer: $normalizer,
+            mappingFileParser: $mappingFileParser,
+            logger: $logger,
+            autoUpdate: false,
+        );
+
+        $usage = getrusage();
+        $start = $usage['ru_utime.tv_sec'] + $usage['ru_utime.tv_usec'] / 1_000_000;
+        $code  = $useragentDeviceCode->getDeviceCode($value);
+        $usage = getrusage();
+        $took  = $usage['ru_utime.tv_sec'] + $usage['ru_utime.tv_usec'] / 1_000_000 - $start;
+
+        self::assertNull($code);
+        self::assertLessThan(0.5, $took, sprintf('getDeviceCode took %.3f s of CPU time', $took));
     }
 }
