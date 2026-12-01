@@ -160,7 +160,9 @@ final readonly class UseragentDeviceCode implements DeviceCodeInterface
             '/roku dynamic menu\/[\d.]+ \(roku [\d.]+; (?P<devicecode>[^;]+)\)/i',
             '/snapchat\/[\d.]+ \((?P<devicecode>[^;]+); andr[o0]id [\d.]+#/i',
             '/samsung-(?P<devicecode>[^();\/]+) opera\/[\d.]+ \(j2me\/midp; opera mini/i',
-            '/(?P<devicecode>[^();\/]+) opera\/[\d.]+ \(j2me\/midp; opera mini/i',
+            // only start at the beginning of a run, where the leftmost match always started; trying every position
+            // inside the run was quadratic (CWE-1333)
+            '/(?<![^();\/])(?P<devicecode>[^();\/]+) opera\/[\d.]+ \(j2me\/midp; opera mini/i',
             // Do not simplify the following patterns back to "(?P<devicecode>[^);\/]+)(?:.*)? X": the overlapping
             // quantifiers backtrack quadratically and hit the PCRE backtrack limit on long input (CWE-1333).
             // Same capture in two linear branches: the whole run if X follows it, else the run up to the last X

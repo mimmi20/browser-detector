@@ -149,7 +149,8 @@ final readonly class PlatformParser implements PlatformParserInterface
             '/smartisan[_ ]|(sm(?:70[15]|801|919)|yq60[1357]|dt2002c|de106|dt190[12]a|o[ce]106|oc105)[ \/;\)]/i' => Os::smartisanOS,
             '/baidu yi/i' => Os::yi,
             '/yunos/i' => Os::yunOs,
-            '/(?:harmonyos|hmos.+openharmony)[-\/ ]([56][.\d]+)/i' => Os::harmonyosNext,
+            // "hmos" is anchored per line and atomic so the tail is scanned once, not once per occurrence (CWE-1333)
+            '/harmonyos[-\/ ]([56][.\d]+)|^(?>.*?hmos).+openharmony[-\/ ]([56][.\d]+)/im' => Os::harmonyosNext,
             '/openharmony/i' => Os::openHarmony,
             '/harmonyos/i' => Os::harmonyos,
             '/(?<!t)aosp(?!i)/i' => Os::aosp,
@@ -188,7 +189,8 @@ final readonly class PlatformParser implements PlatformParserInterface
             '/fedora/i' => Os::fedoraLinux,
             '/red ?hat/i' => Os::redhatLinux,
             '/raspbian/i' => Os::raspbian,
-            '/centos|[0-9\.\-]+el(\d+(?:[_.]\d+)*)\.(?:centos|x86_64)/i' => Os::centos,
+            // one "[0-9.-]" before "el" matches whenever "[0-9.-]+" does; the "+" was quadratic on long runs (CWE-1333)
+            '/centos|[0-9\.\-]el(\d+(?:[_.]\d+)*)\.(?:centos|x86_64)/i' => Os::centos,
             '/openmandriva/i' => Os::openMandriva,
             '/mandriva/i' => Os::mandrivaLinux,
             '/opensuse/i' => Os::openSuse,

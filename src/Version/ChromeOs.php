@@ -36,7 +36,9 @@ final readonly class ChromeOs implements VersionFactoryInterface
     {
         if (
             preg_match(
-                '/(?:CrOS [a-z0-9_]+ |.*Build\/R\d+-)(?P<version>\d+[\d.]+)/',
+                // the unanchored ".*Build" rescanned the line from every position (CWE-1333); that branch now
+                // only starts at a line start, which gives the same match (last "Build/R" of the line) as before
+                '/(?|^(?:CrOS [a-z0-9_]+ |.*Build\/R\d+-)(?P<version>\d+[\d.]+)|CrOS [a-z0-9_]+ (?P<version>\d+[\d.]+))/m',
                 $useragent,
                 $secondMatches,
             )
