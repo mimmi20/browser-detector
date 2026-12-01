@@ -137,6 +137,8 @@ final class PlatformParserTest extends TestCase
                 Os::centos,
             ],
             'centos el6' => ['Wget/1.12 (linux-gnu) kernel 2.6.32-504.el6.x86_64', Os::centos],
+            'android tclwebkit' => ['20/tclwebkit1.0.2', Os::android],
+            'android fban' => ['Mozilla/5.0 [FBAN/FB4A;FBAV/580.0.0.51.74;FBSV/12;]', Os::android],
         ];
     }
 
@@ -211,6 +213,8 @@ final class PlatformParserTest extends TestCase
         return [
             'hmos' => ['x ' . str_repeat('hmos', 6000) . "\n"],
             'centos dashes' => ['x86' . str_repeat('-', 48000) . "\n"],
+            'android digits' => [str_repeat('1', 48000) . "\n"],
+            'android fban' => [str_repeat('fban/fb4a', 3556) . "\n"],
         ];
     }
 

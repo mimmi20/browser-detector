@@ -167,7 +167,10 @@ final readonly class PlatformParser implements PlatformParserInterface
             // "android N;"; "(?=\n?\z)" is the non-multiline "$", which the "m" flag would otherwise change
             '/^(?>.*?android (\d[\d.]*+);).+release(?:_sp)?\.go(?=\n?\z)/im' => Os::androidGo,
             '/Lineage_(\d+[.\d]*)|(?:Android (\d([\d.])*);? )?(?:lineage_\w+|Switch(?: Lite| OLED)?\))/i' => Os::lineageos,
-            '/(?<![o_])andr[0o]id|silk|juc ?\(linux;|adr |gingerbread|ucweb\/2\.0 \(linux;|vre;|beyondpod|htc_sensation_z710e|puffin\/[\d\.]+a[tp]|okhttp|fban\/fb4a.*fbsv\/|ddg[_-]android|omdroid|podkicker\/|podkicker pro\/|\d+\/tclwebkit(?:\d+[.\d]*)|server_android/i' => Os::android,
+            // "\d\/tclwebkit\d" matches exactly when "\d+\/tclwebkit(?:\d+[.\d]*)" does; "fban/fb4a" is anchored per
+            // line and atomic. Both old forms rescanned the input from every position (CWE-1333); only the match
+            // result is used
+            '/(?<![o_])andr[0o]id|silk|juc ?\(linux;|adr |gingerbread|ucweb\/2\.0 \(linux;|vre;|beyondpod|htc_sensation_z710e|puffin\/[\d\.]+a[tp]|okhttp|^(?>.*?fban\/fb4a).*fbsv\/|ddg[_-]android|omdroid|podkicker\/|podkicker pro\/|\d\/tclwebkit\d|server_android/im' => Os::android,
             '/watchos|apple watch|watch os/i' => Os::watchos,
             '/appletv/i' => Os::tvos,
             '/mobilesafari\/.*cfnetwork|(?<!like |t)iphone|cpu i?os|like mac os x|(?<!prcmnovel)[\/ \(\._\-]ios([ \);\/\.\-]|$)|airplay/i' => Os::ios,
