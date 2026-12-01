@@ -153,8 +153,8 @@ final class PlatformParserTest extends TestCase
 
     /**
      * CWE-1333 regression: with the old patterns these inputs cost seconds of CPU time (quadratic backtracking,
-     * 2-4 s with PCRE JIT, more without), now the whole parse takes well below 0.2 s with or without JIT. CPU time
-     * is measured instead of wall time to stay stable on busy CI runners.
+     * 2-4 s with PCRE JIT, more without), now the whole parse stays well below the 0.5 s limit with or without JIT.
+     * CPU time is measured instead of wall time to stay stable on busy CI runners.
      *
      * @throws ExpectationFailedException
      * @throws Exception
@@ -190,9 +190,6 @@ final class PlatformParserTest extends TestCase
     {
         return [
             'android go digits' => ['Mozilla/5.0 (Linux; Android ' . str_repeat('1', 65536) . '!', Os::android],
-            // the next two are only slow without PCRE JIT (seconds to minutes with the old patterns)
-            'android go repeated' => [str_repeat('android 1;', 6554), Os::android],
-            'fire os spaces' => ['andr' . str_repeat(' ', 65536) . "\0", Os::unknown],
             'horizon quest' => [str_repeat('quest', 25600) . "\n", Os::unknown],
         ];
     }
@@ -209,7 +206,7 @@ final class PlatformParserTest extends TestCase
      */
     #[DataProvider(methodName: 'providerBacktrackingInputsWithoutJit')]
     #[RunInSeparateProcess]
-    public function testBacktrackingInputsWithoutJit(string $useragent): void
+    public function testBacktrackingInputsWithoutJit(string $useragent, Os $expected): void
     {
         $limit = CpuTimeLimit::scaled(0.5);
 
@@ -221,7 +218,7 @@ final class PlatformParserTest extends TestCase
         $os    = $platformParser->parse($useragent);
         $took  = CpuTimeLimit::now() - $start;
 
-        self::assertSame(Os::unknown, $os);
+        self::assertSame($expected, $os);
 
         self::assertLessThan(
             $limit,
@@ -231,17 +228,21 @@ final class PlatformParserTest extends TestCase
     }
 
     /**
-     * @return array<string, array<int, string>>
+     * @return array<string, array{string, Os}>
      *
      * @throws void
      */
     public static function providerBacktrackingInputsWithoutJit(): array
     {
         return [
-            'hmos' => ['x ' . str_repeat('hmos', 6000) . "\n"],
-            'centos dashes' => ['x86' . str_repeat('-', 48000) . "\n"],
-            'android digits' => [str_repeat('1', 48000) . "\n"],
-            'android fban' => [str_repeat('fban/fb4a', 3556) . "\n"],
+            'hmos' => ['x ' . str_repeat('hmos', 6000) . "\n", Os::unknown],
+            // the long inputs are no longer than needed: every one of the ~200 patterns scans them once, which adds
+            // up close to the limit without JIT
+            'centos dashes' => ['x86' . str_repeat('-', 32000) . "\n", Os::unknown],
+            'android digits' => [str_repeat('1', 48000) . "\n", Os::unknown],
+            'android fban' => [str_repeat('fban/fb4a', 3556) . "\n", Os::unknown],
+            'android go repeated' => [str_repeat('android 1;', 6554), Os::android],
+            'fire os spaces' => ['andr' . str_repeat(' ', 32768) . "\0", Os::unknown],
         ];
     }
 }
