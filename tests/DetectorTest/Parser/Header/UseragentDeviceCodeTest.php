@@ -404,6 +404,10 @@ final class UseragentDeviceCodeTest extends TestCase
             'samsung- run over a line break' => ["SAMSUNG-a) SAMSUNG-GT-E2550\n Opera", 'gt-e2550'],
             // the first "samsung " on the line fails; the second matches through its run that spans a line break
             'syncml run over a line break' => ["SAMSUNG a) SAMSUNG SGH-E250\n SyncML_DM Client", 'sgh-e250'],
+            'aliexpress' => [
+                'M2003J15SC(Android/11) AliApp(AliExpress/8.5.1) Weex/0.26.4.9-ae vercode/307 1080x2110',
+                'm2003j15sc',
+            ],
             'j2me opera' => [
                 'MAUI_WAP_Browser; Lava ARC One Opera/9.80 (J2ME/MIDP; Opera Mini/4.4.29476/28.2766; U; en) Presto/2.8.119 Version/11.10',
                 'lava arc one',
@@ -525,6 +529,8 @@ final class UseragentDeviceCodeTest extends TestCase
             // every "samsung-" / "samsung " rescanned the rest of the input
             'samsung- prefix repeated' => [str_repeat('samsung- ', 4000)],
             'syncml prefix repeated' => [str_repeat('samsung ', 4000) . ";\n syncml_dm client"],
+            // every position inside the run rescanned it up to the ")"
+            'aliexpress run' => [str_repeat('a', 64000) . ')'],
         ];
     }
 }

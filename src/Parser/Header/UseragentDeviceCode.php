@@ -230,7 +230,9 @@ final readonly class UseragentDeviceCode implements DeviceCodeInterface
             '/mozilla\/[\d.]+ \(linux; kepler [\d.]+; (?P<devicecode>[^);\/]+) user\/[\d.]+; wv\)/i',
             '/(?:navermailapp|iheartradio|latina|chatgpt)\/[\d.]+ \(android [\d.]+; (?P<devicecode>[^);\/]+)\)/i',
             '/hulu\/[\d.]+ \(fire os [\d.]+ \([^)]+\);[^;]+; (?P<devicecode>[^);\/]+); build/i',
-            '/(?P<devicecode>[^();\/]+)\(android\/[\d.]+\) aliapp\(aliexpress\/[\d.]+\)/i',
+            // only start at the beginning of a run, like the j2me opera pattern above: trying every position inside
+            // the run was quadratic (CWE-1333)
+            '/(?<![^();\/])(?P<devicecode>[^();\/]+)\(android\/[\d.]+\) aliapp\(aliexpress\/[\d.]+\)/i',
             '/gm-android\/[\d.]+ \([\d.]+; m:(?P<devicecode>[^();\/]+); o:[\d.]+; d:/i',
             '/mozilla\/[\d.]+ \(cloud phone [\d.]+; (?P<devicecode>[^();\/]+);/i',
             '/device model: (?P<devicecode>[^);\/]+) firmware version:/i',
