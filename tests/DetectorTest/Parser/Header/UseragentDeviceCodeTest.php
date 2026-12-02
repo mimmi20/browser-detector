@@ -400,6 +400,10 @@ final class UseragentDeviceCodeTest extends TestCase
                 "Mozilla/5.0 (SAMSUNG; a) Mozilla/5.0 (SAMSUNG; GT-I9500\n Tizen/1.0 like Android; xx)",
                 'gt-i9500',
             ],
+            // the first "samsung-" on the line fails; the second matches through its run that spans a line break
+            'samsung- run over a line break' => ["SAMSUNG-a) SAMSUNG-GT-E2550\n Opera", 'gt-e2550'],
+            // the first "samsung " on the line fails; the second matches through its run that spans a line break
+            'syncml run over a line break' => ["SAMSUNG a) SAMSUNG SGH-E250\n SyncML_DM Client", 'sgh-e250'],
             'j2me opera' => [
                 'MAUI_WAP_Browser; Lava ARC One Opera/9.80 (J2ME/MIDP; Opera Mini/4.4.29476/28.2766; U; en) Presto/2.8.119 Version/11.10',
                 'lava arc one',
@@ -425,10 +429,10 @@ final class UseragentDeviceCodeTest extends TestCase
     }
 
     /**
-     * CWE-1333 regression: without PCRE JIT the old j2me and tizen patterns needed seconds of CPU time for these
-     * inputs (quadratic backtracking), now the whole method takes milliseconds. JIT is switched off in a separate
-     * process, so the test also catches the old patterns where JIT is available; CPU time keeps it stable on busy
-     * CI runners.
+     * CWE-1333 regression: without PCRE JIT the old j2me, tizen and samsung patterns needed seconds of CPU time for
+     * these inputs (quadratic backtracking), now the whole method takes milliseconds. JIT is switched off in a
+     * separate process, so the test also catches the old patterns where JIT is available; CPU time keeps it stable on
+     * busy CI runners.
      *
      * @throws Exception
      * @throws RuntimeException
@@ -518,6 +522,9 @@ final class UseragentDeviceCodeTest extends TestCase
         return [
             'j2me opera' => ['devicecode operaj2me' . str_repeat('midp', 6000) . "\0"],
             'tizen prefix repeated' => [str_repeat('mozilla/5.0 (samsung; ', 2182)],
+            // every "samsung-" / "samsung " rescanned the rest of the input
+            'samsung- prefix repeated' => [str_repeat('samsung- ', 4000)],
+            'syncml prefix repeated' => [str_repeat('samsung ', 4000) . ";\n syncml_dm client"],
         ];
     }
 }

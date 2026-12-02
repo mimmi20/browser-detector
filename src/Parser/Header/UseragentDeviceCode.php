@@ -49,6 +49,19 @@ final readonly class UseragentDeviceCode implements DeviceCodeInterface
     private const string TIZEN_DEVICECODE = '(?|(?P<devicecode>(?>[^);\/]+)).*' . self::TIZEN_MARKER
         . '|(?P<devicecode>(?>[^);\/][^);\/]*(?=' . self::TIZEN_MARKER . '))).*' . self::TIZEN_MARKER . ')';
 
+    // devicecode bodies of the "samsung-" and "samsung ... syncml_dm client" patterns in getDeviceCode(), each used
+    // twice there
+    private const string SAMSUNG_DASH_MARKER = ' (?:opera|netfront|build|syncml)';
+
+    private const string SAMSUNG_DASH_DEVICECODE = '(?|(?P<devicecode>(?>[^);\/]+)).*' . self::SAMSUNG_DASH_MARKER
+        . '|(?P<devicecode>(?>[^);\/][^);\/]*(?=' . self::SAMSUNG_DASH_MARKER . '))).*' . self::SAMSUNG_DASH_MARKER
+        . ')';
+
+    private const string SYNCML_MARKER = ' syncml_dm client';
+
+    private const string SYNCML_DEVICECODE = '(?|(?P<devicecode>(?>[^);\/]+)).*' . self::SYNCML_MARKER
+        . '|(?P<devicecode>(?>[^);\/][^);\/]*(?=' . self::SYNCML_MARKER . '))).*' . self::SYNCML_MARKER . ')';
+
     /** @throws void */
     public function __construct(
         private DeviceParserInterface $deviceParser,
@@ -175,7 +188,14 @@ final readonly class UseragentDeviceCode implements DeviceCodeInterface
             // quantifiers backtrack quadratically and hit the PCRE backtrack limit on long input (CWE-1333).
             // Same capture in two linear branches: the whole run if X follows it, else the run up to the last X
             // inside it (a plain character backtrack, which does not count against the limit).
-            '/samsung-(?|(?P<devicecode>(?>[^);\/]+)).* (?:opera|netfront|build|syncml)|(?P<devicecode>(?>[^);\/][^);\/]*(?= (?:opera|netfront|build|syncml)))).* (?:opera|netfront|build|syncml))/i',
+            // The prefix is also restricted to where it can give the leftmost match, as every "samsung-" rescanned
+            // the rest of the input (CWE-1333, quadratic without JIT). A later "samsung-" in the same [^);\/] run
+            // only matches if the first one does, and on a line the first prefix with a run that ends on that line
+            // covers every later prefix on the line except one whose run spans a line break. So the first branch
+            // takes that one prefix per line, the second only the first prefix of a run that spans a line break.
+            // Same matches and captures as before.
+            '/(?|^(?>.*?samsung-(?=[^);\/]))(?=[^);\/\n]*+(?!\n))' . self::SAMSUNG_DASH_DEVICECODE
+                . '|(?:\A|(?<=[);\/]))(?>[^);\/]*?samsung-)(?=[^);\/\n]*\n)' . self::SAMSUNG_DASH_DEVICECODE . ')/im',
             '/samsung-(?P<devicecode>[^);\/]+)(?:.*)?$/i',
             '/softbank\/[\d.]+\/(?P<devicecode>[^\/]+)\//i',
             '/mozilla\/[\d.]+ \(linux; os [\d.]+; (?P<devicecode>[^;\/]+) user\/(?:[^)]+)?\)/i',
@@ -193,8 +213,9 @@ final readonly class UseragentDeviceCode implements DeviceCodeInterface
             '/portalmmm\/[\d.]+ (?|(?P<devicecode>(?>[^);\/]+)).*\(|(?P<devicecode>(?>[^);\/][^);\/]*(?=\())).*\()/i',
             '/^0?(?P<devicecode>[^);\/]+)\/huawei\/[\d.]+\//i',
             '/huawei\/[\d.]+\/0?(?P<devicecode>[^);\/]+)\//i',
-            // two-branch form, see the CWE-1333 note on the "samsung-" pattern above
-            '/samsung (?|(?P<devicecode>(?>[^);\/]+)).* syncml_dm client|(?P<devicecode>(?>[^);\/][^);\/]*(?= syncml_dm client))).* syncml_dm client)/i',
+            // two-branch form and restricted prefix positions, see the CWE-1333 notes on the "samsung-" pattern above
+            '/(?|^(?>.*?samsung (?=[^);\/]))(?=[^);\/\n]*+(?!\n))' . self::SYNCML_DEVICECODE
+                . '|(?:\A|(?<=[);\/]))(?>[^);\/]*?samsung )(?=[^);\/\n]*\n)' . self::SYNCML_DEVICECODE . ')/im',
             // two-branch form for the devicecode (see the "samsung-" note above), plus: every "mozilla/... (samsung; "
             // rescanned the rest of the line for " tizen/... like android;" (CWE-1333). On a line, the first such
             // prefix with a non-empty run is the leftmost match if there is any, so it is taken once per line (outer
