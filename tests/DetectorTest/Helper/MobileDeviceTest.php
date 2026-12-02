@@ -22,7 +22,6 @@ use PHPUnit\Framework\Attributes\RunInSeparateProcess;
 use PHPUnit\Framework\ExpectationFailedException;
 use PHPUnit\Framework\TestCase;
 use RuntimeException;
-use UnexpectedValueException;
 
 use function ini_set;
 use function sprintf;
@@ -338,7 +337,6 @@ final class MobileDeviceTest extends TestCase
      *
      * @throws ExpectationFailedException
      * @throws RuntimeException
-     * @throws UnexpectedValueException
      */
     #[DataProvider(methodName: 'providerBacktrackingInputs')]
     #[RunInSeparateProcess]

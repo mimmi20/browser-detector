@@ -25,7 +25,6 @@ use Psr\Log\LoggerInterface;
 use RuntimeException;
 use UaNormalizer\Normalizer\NormalizerInterface;
 use UaParser\DeviceParserInterface;
-use UnexpectedValueException;
 
 use function ini_set;
 use function mb_strtolower;
@@ -433,7 +432,6 @@ final class UseragentDeviceCodeTest extends TestCase
      *
      * @throws Exception
      * @throws RuntimeException
-     * @throws UnexpectedValueException
      */
     #[DataProvider(methodName: 'providerBacktrackingInputsWithoutJit')]
     #[RunInSeparateProcess]

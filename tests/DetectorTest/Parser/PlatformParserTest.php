@@ -23,7 +23,6 @@ use PHPUnit\Framework\Exception;
 use PHPUnit\Framework\ExpectationFailedException;
 use PHPUnit\Framework\TestCase;
 use RuntimeException;
-use UnexpectedValueException;
 
 use function ini_set;
 use function sprintf;
@@ -159,7 +158,6 @@ final class PlatformParserTest extends TestCase
      * @throws ExpectationFailedException
      * @throws Exception
      * @throws RuntimeException
-     * @throws UnexpectedValueException
      */
     #[DataProvider(methodName: 'providerBacktrackingInputs')]
     public function testBacktrackingInputsAreParsedInLinearTime(string $useragent, Os $expected): void
@@ -205,7 +203,6 @@ final class PlatformParserTest extends TestCase
      * @throws ExpectationFailedException
      * @throws Exception
      * @throws RuntimeException
-     * @throws UnexpectedValueException
      */
     #[DataProvider(methodName: 'providerBacktrackingInputsWithoutJit')]
     #[RunInSeparateProcess]
