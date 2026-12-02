@@ -16,6 +16,7 @@ namespace BrowserDetectorTest;
 use RuntimeException;
 
 use function getrusage;
+use function is_int;
 
 /**
  * CPU-time measurement and limits for the CWE-1333 (ReDoS) regression tests.
@@ -23,6 +24,10 @@ use function getrusage;
  * Every limit is multiplied by FACTOR, so slow or heavily instrumented CI runners can relax all limits at once by
  * raising it. Keep the factor well below the slowdown the tests guard against (the old patterns needed 4-20 times
  * the default limit), or the tests stop catching regressions.
+ *
+ * Only the tests use this helper, which the unused-public rules count as unused.
+ *
+ * @api
  */
 final class CpuTimeLimit
 {
@@ -41,7 +46,14 @@ final class CpuTimeLimit
             throw new RuntimeException('getrusage() failed');
         }
 
-        return $usage['ru_utime.tv_sec'] + $usage['ru_utime.tv_usec'] / 1000000;
+        $seconds      = $usage['ru_utime.tv_sec'] ?? null;
+        $microseconds = $usage['ru_utime.tv_usec'] ?? null;
+
+        if (!is_int($seconds) || !is_int($microseconds)) {
+            throw new RuntimeException('getrusage() returned no user CPU time');
+        }
+
+        return $seconds + $microseconds / 1000000;
     }
 
     /**
