@@ -88,7 +88,9 @@ final class CpuTimeLimitTest extends TestCase
         putenv(CpuTimeLimit::FACTOR_ENV . '=' . $factor);
 
         $this->expectException(UnexpectedValueException::class);
-        $this->expectExceptionMessage(CpuTimeLimit::FACTOR_ENV . ' must be a positive number, got "' . $factor . '"');
+        $this->expectExceptionMessageIsOrContains(
+            CpuTimeLimit::FACTOR_ENV . ' must be a positive number, got "' . $factor . '"',
+        );
 
         CpuTimeLimit::scaled(0.5);
     }

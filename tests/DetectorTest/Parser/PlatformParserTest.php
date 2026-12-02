@@ -189,7 +189,10 @@ final class PlatformParserTest extends TestCase
     public static function providerBacktrackingInputs(): array
     {
         return [
-            'android go digits' => ['Mozilla/5.0 (Linux; Android ' . str_repeat('1', 65536) . '!', Os::android],
+            'android go digits' => [
+                'Mozilla/5.0 (Linux; Android ' . str_repeat('1', 65536) . '!',
+                Os::android,
+            ],
             'horizon quest' => [str_repeat('quest', 25600) . "\n", Os::unknown],
         ];
     }

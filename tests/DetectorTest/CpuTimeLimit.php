@@ -46,7 +46,7 @@ final class CpuTimeLimit
             throw new RuntimeException('getrusage() failed');
         }
 
-        return $usage['ru_utime.tv_sec'] + $usage['ru_utime.tv_usec'] / 1_000_000;
+        return $usage['ru_utime.tv_sec'] + $usage['ru_utime.tv_usec'] / 1000000;
     }
 
     /**
