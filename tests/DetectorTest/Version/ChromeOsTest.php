@@ -20,14 +20,20 @@ use BrowserDetector\Version\VersionBuilder;
 use BrowserDetector\Version\VersionBuilderInterface;
 use BrowserDetector\Version\VersionFactoryInterface;
 use BrowserDetector\Version\VersionInterface;
+use BrowserDetectorTest\CpuTimeLimit;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\Attributes\DataProvider;
+use PHPUnit\Framework\Attributes\RunInSeparateProcess;
 use PHPUnit\Framework\Exception;
 use PHPUnit\Framework\ExpectationFailedException;
 use PHPUnit\Framework\TestCase;
+use RuntimeException;
 use UnexpectedValueException;
 
 use function assert;
+use function ini_set;
+use function sprintf;
+use function str_repeat;
 
 #[CoversClass(className: ChromeOs::class)]
 final class ChromeOsTest extends TestCase
@@ -75,6 +81,19 @@ final class ChromeOsTest extends TestCase
             [
                 'Mozilla/5.0 (Linux; Android 13; jacuzzi Build/R135-16209.50.0; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/135.0.7049.111 Mobile Safari/537.36',
                 '16209.50.0',
+            ],
+            // the last "Build/R" of a line wins, also over an earlier "CrOS" on the same line
+            [
+                'Mozilla/5.0 (Linux; Android 13; jacuzzi Build/R135-16209.50.0; wv) AppleWebKit/537.36 Build/R136-16300.1.0',
+                '16300.1.0',
+            ],
+            [
+                'Mozilla/5.0 (X11; CrOS x86_64 14.4.0) AppleWebKit/537.36 jacuzzi Build/R135-16209.50.0',
+                '16209.50.0',
+            ],
+            [
+                "Mozilla/5.0 (X11; CrOS x86_64 14.4.0) AppleWebKit/537.36\njacuzzi Build/R135-16209.50.0",
+                '14.4.0',
             ],
         ];
     }
@@ -124,5 +143,50 @@ final class ChromeOsTest extends TestCase
         self::assertInstanceOf(VersionInterface::class, $detectedVersion);
         self::assertInstanceOf(NullVersion::class, $detectedVersion);
         self::assertNull($detectedVersion->getVersion());
+    }
+
+    /**
+     * CWE-1333 regression: without PCRE JIT the old pattern needed seconds of CPU time for these inputs
+     * (quadratic backtracking), now it takes milliseconds. JIT is switched off in a separate process, so the test
+     * also catches the old pattern where JIT is available; CPU time keeps it stable on busy CI runners.
+     *
+     * @throws ExpectationFailedException
+     * @throws UnexpectedValueException
+     * @throws RuntimeException
+     */
+    #[DataProvider(methodName: 'providerBacktrackingInputs')]
+    #[RunInSeparateProcess]
+    public function testBacktrackingInputsWithoutJit(string $useragent): void
+    {
+        $limit = CpuTimeLimit::scaled(0.5);
+
+        ini_set('pcre.jit', '0');
+
+        $chromeOs = new ChromeOs(new VersionBuilder());
+
+        $start           = CpuTimeLimit::now();
+        $detectedVersion = $chromeOs->detectVersion($useragent);
+        $took            = CpuTimeLimit::now() - $start;
+
+        self::assertNull($detectedVersion->getVersion());
+
+        self::assertLessThan(
+            $limit,
+            $took,
+            sprintf('detectVersion took %.3f s of CPU time, limit %.3f s', $took, $limit),
+        );
+    }
+
+    /**
+     * @return array<string, array<int, string>>
+     *
+     * @throws void
+     */
+    public static function providerBacktrackingInputs(): array
+    {
+        return [
+            'colons' => [str_repeat(':', 16000)],
+            'build/r' => [str_repeat('Build/R1-', 1778)],
+        ];
     }
 }

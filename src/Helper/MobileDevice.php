@@ -51,7 +51,9 @@ final class MobileDevice implements MobileDeviceInterface
 
         if (
             preg_match(
-                '/windows nt.*(mobile safari|opera mobi|iphone|openwave)|fbid\/desktop|debian|windowswechat|macwechat|tv safari|andr[o0]id ?tv|g[o0][o0]gle ?tv|gsmart ?tv|iptv pro|prcmnovel_ios/i',
+                // "windows nt" is anchored per line and atomic, so the tail is scanned once, not once per
+                // occurrence (CWE-1333)
+                '/^(?>.*?windows nt).*(mobile safari|opera mobi|iphone|openwave)|fbid\/desktop|debian|windowswechat|macwechat|tv safari|andr[o0]id ?tv|g[o0][o0]gle ?tv|gsmart ?tv|iptv pro|prcmnovel_ios/im',
                 $useragent,
             )
         ) {
@@ -60,7 +62,9 @@ final class MobileDevice implements MobileDeviceInterface
 
         if (
             preg_match(
-                '/Puffin\/[\d.]+[MW]D|(?:CrOS [a-z0-9_]+ |.*Build\/R\d+-)\d{4,5}\.\d+\.\d+[^)]*\) .* Chrome\/\d+[\d.]+|(?:CrOS [a-z0-9_]+ |.*Build\/R\d+-)\d+[\d.]+|MiTV-|VIDAA_TV|AppleTV/',
+                // the CrOS\/Build part is simplified like in Desktop::isDesktopDevice() (same result, no quadratic
+                // backtracking, CWE-1333)
+                '/Puffin\/[\d.]+[MW]D|(?:CrOS [a-z0-9_]+ |Build\/R\d+-)\d+[\d.]+|MiTV-|VIDAA_TV|AppleTV/',
                 $useragent,
             )
         ) {

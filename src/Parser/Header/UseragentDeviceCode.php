@@ -41,6 +41,27 @@ final readonly class UseragentDeviceCode implements DeviceCodeInterface
 {
     use AutoUpdateDeviceDataTrait;
 
+    // parts of the tizen device-code pattern in getDeviceCode(), which uses the devicecode body twice
+    private const string TIZEN_PREFIX = 'mozilla\/[\d.]+ \(samsung; ';
+
+    private const string TIZEN_MARKER = ' tizen\/[\d.]+ like android;';
+
+    private const string TIZEN_DEVICECODE = '(?|(?P<devicecode>(?>[^);\/]+)).*' . self::TIZEN_MARKER
+        . '|(?P<devicecode>(?>[^);\/][^);\/]*(?=' . self::TIZEN_MARKER . '))).*' . self::TIZEN_MARKER . ')';
+
+    // devicecode bodies of the "samsung-" and "samsung ... syncml_dm client" patterns in getDeviceCode(), each used
+    // twice there
+    private const string SAMSUNG_DASH_MARKER = ' (?:opera|netfront|build|syncml)';
+
+    private const string SAMSUNG_DASH_DEVICECODE = '(?|(?P<devicecode>(?>[^);\/]+)).*' . self::SAMSUNG_DASH_MARKER
+        . '|(?P<devicecode>(?>[^);\/][^);\/]*(?=' . self::SAMSUNG_DASH_MARKER . '))).*' . self::SAMSUNG_DASH_MARKER
+        . ')';
+
+    private const string SYNCML_MARKER = ' syncml_dm client';
+
+    private const string SYNCML_DEVICECODE = '(?|(?P<devicecode>(?>[^);\/]+)).*' . self::SYNCML_MARKER
+        . '|(?P<devicecode>(?>[^);\/][^);\/]*(?=' . self::SYNCML_MARKER . '))).*' . self::SYNCML_MARKER . ')';
+
     /** @throws void */
     public function __construct(
         private DeviceParserInterface $deviceParser,
@@ -160,8 +181,21 @@ final readonly class UseragentDeviceCode implements DeviceCodeInterface
             '/roku dynamic menu\/[\d.]+ \(roku [\d.]+; (?P<devicecode>[^;]+)\)/i',
             '/snapchat\/[\d.]+ \((?P<devicecode>[^;]+); andr[o0]id [\d.]+#/i',
             '/samsung-(?P<devicecode>[^();\/]+) opera\/[\d.]+ \(j2me\/midp; opera mini/i',
-            '/(?P<devicecode>[^();\/]+) opera\/[\d.]+ \(j2me\/midp; opera mini/i',
-            '/samsung-(?P<devicecode>[^);\/]+)(?:.*)? (?:opera|netfront|build|syncml)/i',
+            // only start at the beginning of a run, where the leftmost match always started; trying every position
+            // inside the run was quadratic (CWE-1333)
+            '/(?<![^();\/])(?P<devicecode>[^();\/]+) opera\/[\d.]+ \(j2me\/midp; opera mini/i',
+            // Do not simplify the following patterns back to "(?P<devicecode>[^);\/]+)(?:.*)? X": the overlapping
+            // quantifiers backtrack quadratically and hit the PCRE backtrack limit on long input (CWE-1333).
+            // Same capture in two linear branches: the whole run if X follows it, else the run up to the last X
+            // inside it (a plain character backtrack, which does not count against the limit).
+            // The prefix is also restricted to where it can give the leftmost match, as every "samsung-" rescanned
+            // the rest of the input (CWE-1333, quadratic without JIT). A later "samsung-" in the same [^);\/] run
+            // only matches if the first one does, and on a line the first prefix with a run that ends on that line
+            // covers every later prefix on the line except one whose run spans a line break. So the first branch
+            // takes that one prefix per line, the second only the first prefix of a run that spans a line break.
+            // Same matches and captures as before.
+            '/(?|^(?>.*?samsung-(?=[^);\/]))(?=[^);\/\n]*+(?!\n))' . self::SAMSUNG_DASH_DEVICECODE
+                . '|(?:\A|(?<=[);\/]))(?>[^);\/]*?samsung-)(?=[^);\/\n]*\n)' . self::SAMSUNG_DASH_DEVICECODE . ')/im',
             '/samsung-(?P<devicecode>[^);\/]+)(?:.*)?$/i',
             '/softbank\/[\d.]+\/(?P<devicecode>[^\/]+)\//i',
             '/mozilla\/[\d.]+ \(linux; os [\d.]+; (?P<devicecode>[^;\/]+) user\/(?:[^)]+)?\)/i',
@@ -170,15 +204,25 @@ final readonly class UseragentDeviceCode implements DeviceCodeInterface
             '/mozilla\/[\d.]+ \(jig browser(?: web;|9i?| core)?(?: [\d.]+)?; (?P<devicecode>[^);]+)/i',
             '/^amazon;(?P<devicecode>[^);\/]+);/i',
             '/^smarttv_(?P<devicecode>[^);\/_]+)_build/i',
-            '/^(?P<devicecode>[^);\/]+)(?:.*)? build\//i',
+            // two-branch form, see the CWE-1333 note on the "samsung-" pattern above
+            '/^(?|(?P<devicecode>(?>[^);\/]+)).* build\/|(?P<devicecode>(?>[^);\/][^);\/]*(?= build\/))).* build\/)/i',
             '/mozilla\/[\d.]+ \(qtembedded; linux; c\) applewebkit\/[\d.]+ \(khtml, like gecko\) (?P<devicecode>[^);\/]+) stbapp ver:/i',
             '/com\.amazon\.sics\/[\d.]+ \((?P<devicecode>[^;]+); android [\d.]+;/i',
             '/bookshelf-android\/[\d.]+ \(android os\/[\d.]+; (?P<devicecode>[^);\/]+)\)/i',
-            '/portalmmm\/[\d.]+ (?P<devicecode>[^);\/]+)(?:.*)?\(/i',
+            // two-branch form, see the CWE-1333 note on the "samsung-" pattern above
+            '/portalmmm\/[\d.]+ (?|(?P<devicecode>(?>[^);\/]+)).*\(|(?P<devicecode>(?>[^);\/][^);\/]*(?=\())).*\()/i',
             '/^0?(?P<devicecode>[^);\/]+)\/huawei\/[\d.]+\//i',
             '/huawei\/[\d.]+\/0?(?P<devicecode>[^);\/]+)\//i',
-            '/samsung (?P<devicecode>[^);\/]+)(?:.*)? syncml_dm client/i',
-            '/mozilla\/[\d.]+ \(samsung; (?P<devicecode>[^);\/]+)(?:.*)? tizen\/[\d.]+ like android;/i',
+            // two-branch form and restricted prefix positions, see the CWE-1333 notes on the "samsung-" pattern above
+            '/(?|^(?>.*?samsung (?=[^);\/]))(?=[^);\/\n]*+(?!\n))' . self::SYNCML_DEVICECODE
+                . '|(?:\A|(?<=[);\/]))(?>[^);\/]*?samsung )(?=[^);\/\n]*\n)' . self::SYNCML_DEVICECODE . ')/im',
+            // two-branch form for the devicecode (see the "samsung-" note above), plus: every "mozilla/... (samsung; "
+            // rescanned the rest of the line for " tizen/... like android;" (CWE-1333). On a line, the first such
+            // prefix with a non-empty run is the leftmost match if there is any, so it is taken once per line (outer
+            // first branch); a prefix whose run spans a line break, the only other case that can match, is tried
+            // on its own (outer second branch). Same matches and captures as before.
+            '/(?|^(?>.*?' . self::TIZEN_PREFIX . '(?=[^);\/]))' . self::TIZEN_DEVICECODE
+                . '|' . self::TIZEN_PREFIX . '(?=[^);\/\n]*\n)' . self::TIZEN_DEVICECODE . ')/im',
             '/goeuroandroid\/[\d.]+ \((?P<devicecode>[^);\/]+); android [\d.]+; okhttp\/[\d.]+\) webview/i',
             '/bitwarden_mobile\/[\d.]+ \(android [\d.]+; sdk [\d.]+; model (?P<devicecode>[^);\/]+)/i',
             '/amazon (?P<devicecode>[^);\/]+) kepler\/[\d.]+/i',
@@ -186,7 +230,9 @@ final readonly class UseragentDeviceCode implements DeviceCodeInterface
             '/mozilla\/[\d.]+ \(linux; kepler [\d.]+; (?P<devicecode>[^);\/]+) user\/[\d.]+; wv\)/i',
             '/(?:navermailapp|iheartradio|latina|chatgpt)\/[\d.]+ \(android [\d.]+; (?P<devicecode>[^);\/]+)\)/i',
             '/hulu\/[\d.]+ \(fire os [\d.]+ \([^)]+\);[^;]+; (?P<devicecode>[^);\/]+); build/i',
-            '/(?P<devicecode>[^();\/]+)\(android\/[\d.]+\) aliapp\(aliexpress\/[\d.]+\)/i',
+            // only start at the beginning of a run, like the j2me opera pattern above: trying every position inside
+            // the run was quadratic (CWE-1333)
+            '/(?<![^();\/])(?P<devicecode>[^();\/]+)\(android\/[\d.]+\) aliapp\(aliexpress\/[\d.]+\)/i',
             '/gm-android\/[\d.]+ \([\d.]+; m:(?P<devicecode>[^();\/]+); o:[\d.]+; d:/i',
             '/mozilla\/[\d.]+ \(cloud phone [\d.]+; (?P<devicecode>[^();\/]+);/i',
             '/device model: (?P<devicecode>[^);\/]+) firmware version:/i',

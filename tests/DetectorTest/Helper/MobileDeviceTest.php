@@ -14,13 +14,18 @@ declare(strict_types = 1);
 namespace BrowserDetectorTest\Helper;
 
 use BrowserDetector\Helper\MobileDevice;
+use BrowserDetectorTest\CpuTimeLimit;
 use Override;
 use PHPUnit\Framework\Attributes\CoversClass;
 use PHPUnit\Framework\Attributes\DataProvider;
+use PHPUnit\Framework\Attributes\RunInSeparateProcess;
 use PHPUnit\Framework\ExpectationFailedException;
 use PHPUnit\Framework\TestCase;
+use RuntimeException;
 
+use function ini_set;
 use function sprintf;
+use function str_repeat;
 
 #[CoversClass(className: MobileDevice::class)]
 final class MobileDeviceTest extends TestCase
@@ -207,6 +212,7 @@ final class MobileDeviceTest extends TestCase
             ['Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36 (Ecosia android@148.0.0.0)'],
             ['Mozilla/5.0 (Linux; de_DE) AppleWebKit/534.34 PocketBook/622 (screen 600x800; FW D622.4.0.373)'],
             ['Mozilla/5.0 (Linux; Tizen 2.2.1.3; SM-R750) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/34.0.1847.76 efl-webengine/0.1.1.1 Mobile Safari/537.36'],
+            ['Dalvik/2.1.0 (U; Android 13; Pixel 7 Build/TQ3A.230805.001)'],
         ];
     }
 
@@ -319,6 +325,50 @@ final class MobileDeviceTest extends TestCase
             ['Apple AppleTV6,2 tvOS/17.1.0 Lifetime-tvOS/5.14.0 CFNetwork/1485'],
             ['H443NM7F8H.CBSSportsApp/1.0 iOS/9.0 model/AppleTV5,3 build/13T393'],
             ['ddg_win/0.176.2.0'],
+            ['Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36'],
+            ['Dalvik/2.1.0 (U; Android 13; jacuzzi Build/R135-16209.50.0)'],
+        ];
+    }
+
+    /**
+     * CWE-1333 regression: without PCRE JIT the old pattern needed seconds of CPU time for these inputs
+     * (quadratic backtracking), now it takes milliseconds. JIT is switched off in a separate process, so the test
+     * also catches the old pattern where JIT is available; CPU time keeps it stable on busy CI runners.
+     *
+     * @throws ExpectationFailedException
+     * @throws RuntimeException
+     */
+    #[DataProvider(methodName: 'providerBacktrackingInputs')]
+    #[RunInSeparateProcess]
+    public function testBacktrackingInputsWithoutJit(string $agent): void
+    {
+        $limit = CpuTimeLimit::scaled(0.5);
+
+        ini_set('pcre.jit', '0');
+
+        $start  = CpuTimeLimit::now();
+        $result = $this->mobileDevice->isMobile($agent);
+        $took   = CpuTimeLimit::now() - $start;
+
+        self::assertFalse($result);
+
+        self::assertLessThan(
+            $limit,
+            $took,
+            sprintf('isMobile took %.3f s of CPU time, limit %.3f s', $took, $limit),
+        );
+    }
+
+    /**
+     * @return array<string, array<int, string>>
+     *
+     * @throws void
+     */
+    public static function providerBacktrackingInputs(): array
+    {
+        return [
+            'windows nt' => [str_repeat('windows nt', 1600) . "\0"],
+            'build/r' => [str_repeat('Build/R1-', 1778)],
         ];
     }
 }

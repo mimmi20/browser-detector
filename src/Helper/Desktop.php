@@ -51,7 +51,10 @@ final class Desktop implements DesktopInterface
         }
 
         return (bool) preg_match(
-            '/(?:CrOS [a-z0-9_]+ |.*Build\/R\d+-)\d{4,5}\.\d+\.\d+[^)]*\) .* Chrome\/\d+[\d.]+|(?:CrOS [a-z0-9_]+ |.*Build\/R\d+-)\d+[\d.]+/',
+            // was "(?:CrOS ...|.*Build\/R\d+-)\d{4,5}\.\d+\.\d+[^)]*\) .* Chrome\/...|(?:CrOS ...|.*Build\/R\d+-)\d+[\d.]+";
+            // same result: the first alternative implies the second, and a leading ".*" does not change whether
+            // it matches. The unanchored ".*" rescanned the line from every position (CWE-1333).
+            '/(?:CrOS [a-z0-9_]+ |Build\/R\d+-)\d+[\d.]+/',
             $useragent,
         );
     }

@@ -1009,21 +1009,21 @@
       },
       "device": {
         "architecture": "",
-        "deviceName": "general Mobile device",
-        "marketingName": "general Mobile device",
-        "manufacturer": "unknown",
-        "brand": "unknown",
+        "deviceName": "SM-S918B",
+        "marketingName": "Galaxy S23 Ultra (International)",
+        "manufacturer": "samsung",
+        "brand": "samsung",
         "display": {
-          "width": null,
-          "height": null,
-          "touch": false,
-          "size": null
+          "width": 3088,
+          "height": 1440,
+          "touch": true,
+          "size": 6.8
         },
-        "type": "mobile-device",
+        "type": "smartphone",
         "ismobile": true,
         "istv": false,
-        "dualOrientation": null,
-        "simCount": 0,
+        "dualOrientation": true,
+        "simCount": 1,
         "bits": 0
       },
       "client": {

@@ -39,7 +39,9 @@ final readonly class PlatformParser implements PlatformParserInterface
     public function parse(string $useragent): OsInterface
     {
         $regexes = [
-            '/(?:pacific|(?<!like )quest).+oculusbrowser|standalone hmd|portalgo/i' => Os::horizon,
+            // anchored + atomic so the tail is scanned once, not once per "quest"/"pacific" (CWE-1333);
+            // the "m" flag keeps it equivalent to the unanchored form on multi-line input
+            '/^(?>.*?(?:pacific|(?<!like )quest)).+oculusbrowser|standalone hmd|portalgo/im' => Os::horizon,
             '/leafos/i' => Os::leafOs,
             '/cloud phone/i' => Os::puffinOs,
             '/risingos/i' => Os::risingos,
@@ -138,14 +140,17 @@ final readonly class PlatformParser implements PlatformParserInterface
             '/unix/i' => Os::unix,
             '/fydeos/i' => Os::fydeOS,
             '/kukui|(?<!i)cros(?!s)|build\/r\d+-\d+[.\d]+|(?<!for)chromebook/i' => Os::chromeos,
-            '/fire os|(?:andr[o0]id (\d([\d.])*);? |amazon;|smarttv_)aft|aeo[acbhkt]|[ (]kf[adfgjkmorstq]|.+firetvstick2018|cordova-amazon-fireos/i' => Os::fireos,
+            // "(?<=.)firetvstick2018" matches exactly when ".+firetvstick2018" does, without scanning to the end
+            // of the line from every start position (CWE-1333); only the match result is used
+            '/fire os|(?:andr[o0]id (\d([\d.])*);? |amazon;|smarttv_)aft|aeo[acbhkt]|[ (]kf[adfgjkmorstq]|(?<=.)firetvstick2018|cordova-amazon-fireos/i' => Os::fireos,
             '/(?<!bq )kepler[\\/ ]/i' => Os::vegaOS,
             '/kaios/i' => Os::kaios,
             '/spreadtrum/i' => Os::mocorOS,
             '/smartisan[_ ]|(sm(?:70[15]|801|919)|yq60[1357]|dt2002c|de106|dt190[12]a|o[ce]106|oc105)[ \/;\)]/i' => Os::smartisanOS,
             '/baidu yi/i' => Os::yi,
             '/yunos/i' => Os::yunOs,
-            '/(?:harmonyos|hmos.+openharmony)[-\/ ]([56][.\d]+)/i' => Os::harmonyosNext,
+            // "hmos" is anchored per line and atomic so the tail is scanned once, not once per occurrence (CWE-1333)
+            '/harmonyos[-\/ ]([56][.\d]+)|^(?>.*?hmos).+openharmony[-\/ ]([56][.\d]+)/im' => Os::harmonyosNext,
             '/openharmony/i' => Os::openHarmony,
             '/harmonyos/i' => Os::harmonyos,
             '/(?<!t)aosp(?!i)/i' => Os::aosp,
@@ -157,9 +162,15 @@ final readonly class PlatformParser implements PlatformParserInterface
             '/linux like android/i' => Os::linux,
             '/andr0id|android[ _]?tv|g[o0][o0]gle[ _]tv|smarttv 4k|smart[ _]?tv|bravia ([248]k|bf1|vu3|tl2?)|android[ _]?uhd[ _]?tv/i' => Os::androidtv,
             '/sm-r[0-9]{3}/i' => Os::wearos,
-            '/android (\d+[.\d]*);.+release(?:_sp)?\.go$/i' => Os::androidGo,
+            // "\d[\d.]*+", not "\d+[.\d]*": overlapping digit quantifiers backtrack quadratically (CWE-1333);
+            // anchored + atomic like the horizon pattern so the tail is scanned once per line, not once per
+            // "android N;"; "(?=\n?\z)" is the non-multiline "$", which the "m" flag would otherwise change
+            '/^(?>.*?android (\d[\d.]*+);).+release(?:_sp)?\.go(?=\n?\z)/im' => Os::androidGo,
             '/Lineage_(\d+[.\d]*)|(?:Android (\d([\d.])*);? )?(?:lineage_\w+|Switch(?: Lite| OLED)?\))/i' => Os::lineageos,
-            '/(?<![o_])andr[0o]id|silk|juc ?\(linux;|adr |gingerbread|ucweb\/2\.0 \(linux;|vre;|beyondpod|htc_sensation_z710e|puffin\/[\d\.]+a[tp]|okhttp|fban\/fb4a.*fbsv\/|ddg[_-]android|omdroid|podkicker\/|podkicker pro\/|\d+\/tclwebkit(?:\d+[.\d]*)|server_android/i' => Os::android,
+            // "\d\/tclwebkit\d" matches exactly when "\d+\/tclwebkit(?:\d+[.\d]*)" does; "fban/fb4a" is anchored per
+            // line and atomic. Both old forms rescanned the input from every position (CWE-1333); only the match
+            // result is used
+            '/(?<![o_])andr[0o]id|silk|juc ?\(linux;|adr |gingerbread|ucweb\/2\.0 \(linux;|vre;|beyondpod|htc_sensation_z710e|puffin\/[\d\.]+a[tp]|okhttp|^(?>.*?fban\/fb4a).*fbsv\/|ddg[_-]android|omdroid|podkicker\/|podkicker pro\/|\d\/tclwebkit\d|server_android/im' => Os::android,
             '/watchos|apple watch|watch os/i' => Os::watchos,
             '/appletv/i' => Os::tvos,
             '/mobilesafari\/.*cfnetwork|(?<!like |t)iphone|cpu i?os|like mac os x|(?<!prcmnovel)[\/ \(\._\-]ios([ \);\/\.\-]|$)|airplay/i' => Os::ios,
@@ -181,7 +192,8 @@ final readonly class PlatformParser implements PlatformParserInterface
             '/fedora/i' => Os::fedoraLinux,
             '/red ?hat/i' => Os::redhatLinux,
             '/raspbian/i' => Os::raspbian,
-            '/centos|[0-9\.\-]+el(\d+(?:[_.]\d+)*)\.(?:centos|x86_64)/i' => Os::centos,
+            // one "[0-9.-]" before "el" matches whenever "[0-9.-]+" does; the "+" was quadratic on long runs (CWE-1333)
+            '/centos|[0-9\.\-]el(\d+(?:[_.]\d+)*)\.(?:centos|x86_64)/i' => Os::centos,
             '/openmandriva/i' => Os::openMandriva,
             '/mandriva/i' => Os::mandrivaLinux,
             '/opensuse/i' => Os::openSuse,
