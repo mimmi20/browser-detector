@@ -19,6 +19,8 @@ use Override;
 use UaParser\ClientVersionInterface;
 
 use function array_first;
+use function array_key_first;
+use function mb_strtolower;
 
 final class SecChUaClientVersion implements ClientVersionInterface
 {
@@ -51,9 +53,13 @@ final class SecChUaClientVersion implements ClientVersionInterface
     {
         $list = $this->sort($value);
 
+        if ($list === []) {
+            return new ForcedNullVersion();
+        }
+
         $version = array_first($list);
-        $key  = array_key_first($list);
-        $code = mb_strtolower($key);
+        $key     = array_key_first($list);
+        $code    = mb_strtolower($key);
 
         if ($version === null || $code === 'none') {
             return new ForcedNullVersion();
