@@ -29,7 +29,16 @@ final class SecChUaClientVersion implements ClientVersionInterface
     #[Override]
     public function hasClientVersion(string $value): bool
     {
-        return $this->sort($value) !== [];
+        $list = $this->sort($value);
+
+        if ($list === []) {
+            return false;
+        }
+
+        $key  = array_key_first($list);
+        $code = mb_strtolower($key);
+
+        return $code !== 'none';
     }
 
     /**
@@ -43,8 +52,10 @@ final class SecChUaClientVersion implements ClientVersionInterface
         $list = $this->sort($value);
 
         $version = array_first($list);
+        $key  = array_key_first($list);
+        $code = mb_strtolower($key);
 
-        if ($version === null) {
+        if ($version === null || $code === 'none') {
             return new ForcedNullVersion();
         }
 

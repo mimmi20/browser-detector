@@ -5112,7 +5112,7 @@ kimi-bot:
       - KimiBot
   engine: unknown
 google-gemini-notebook:
-  name: Google-GeminiNotebook
+  name: 'Gemini Notebook'
   manufacturer: google
   type: crawler
   version:
@@ -17365,4 +17365,40 @@ nametech-devcheck:
     factory: \BrowserDetector\Version\VersionBuilderFactory
     search:
       - nametech-devcheck
+  engine: unknown
+term-scope-bot:
+  name: TermScopeBot
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - TermScopeBot
+  engine: unknown
+swarm-census:
+  name: swarm-census
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - swarm-census
+  engine: unknown
+last-bot-capture:
+  name: LastBotCapture
+  manufacturer: last-bot-europe
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - LastBotCapture
+  engine: unknown
+functionize:
+  name: Functionize
+  manufacturer: functionize
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Functionize
   engine: unknown
