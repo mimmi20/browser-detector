@@ -17411,3 +17411,12 @@ bazargan-bot:
     search:
       - BazarganBot
   engine: unknown
+librarian-bot:
+  name: LibrarianBot
+  manufacturer: genio-fab
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - LibrarianBot
+  engine: unknown
