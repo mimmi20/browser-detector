@@ -588,6 +588,7 @@ final readonly class Headers
                         case 'chatgpt-user-bot':
                         case 'sender-bot':
                         case 'reconx-l2s':
+                        case 'opera':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 

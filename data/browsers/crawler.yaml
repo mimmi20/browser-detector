@@ -17402,3 +17402,12 @@ functionize:
     search:
       - Functionize
   engine: unknown
+bazargan-bot:
+  name: BazarganBot
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - BazarganBot
+  engine: unknown
