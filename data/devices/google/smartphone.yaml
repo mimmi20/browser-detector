@@ -1790,3 +1790,59 @@
     size: 6.8
   type: smartphone
   platform: android
+'google sdk_gphone64_arm64':
+  deviceName: sdk_gphone64_arm64
+  marketingName: 'emulated Google Phone (ARM 64Bit)'
+  manufacturer: google
+  brand: google
+  dualOrientation: true
+  simCount: null
+  display:
+    width: null
+    height: null
+    touch: true
+    size: null
+  type: smartphone
+  platform: android
+'google sdk_gphone_x86_64':
+  deviceName: sdk_gphone_x86_64
+  marketingName: 'emulated Google Phone (X86 64Bit)'
+  manufacturer: google
+  brand: google
+  dualOrientation: true
+  simCount: null
+  display:
+    width: null
+    height: null
+    touch: true
+    size: null
+  type: smartphone
+  platform: android
+'google sdk_gphone16k_arm64':
+  deviceName: sdk_gphone16k_arm64
+  marketingName: 'emulated Google Phone (ARM 64Bit)'
+  manufacturer: google
+  brand: google
+  dualOrientation: true
+  simCount: null
+  display:
+    width: null
+    height: null
+    touch: true
+    size: null
+  type: smartphone
+  platform: android
+'google sdk_gphone_x86':
+  deviceName: sdk_gphone_x86
+  marketingName: 'emulated Google Phone (X86 32Bit)'
+  manufacturer: google
+  brand: google
+  dualOrientation: true
+  simCount: null
+  display:
+    width: null
+    height: null
+    touch: true
+    size: null
+  type: smartphone
+  platform: android

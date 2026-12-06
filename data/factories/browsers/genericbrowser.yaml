@@ -1419,6 +1419,7 @@ rules:
   /bugbountyresearcher\//i: hacker-one-bug-bounty-researcher
   /retrodocumentresearch/i: retro-document-research
   /barrierefreifinderbot/i: barrierefrei-finder-bot
+  /google-gemininotebook/i: google-gemini-notebook
   # @todo
   /adsbot-google-mobile/i: adsbot-google-mobile
   /smarttech-imageproxy/i: smarttech-image-proxy
@@ -1824,6 +1825,7 @@ rules:
   /metacrawlerbot/i: meta-crawler-bot
   /epochal-search/i: epochal-search
   /amle-sitecheck/i: amle-site-check
+  /lastbotcapture/i: last-bot-capture
   # @todo
   /censysinspect/i: censysinspect
   /t3versionsbot/i: t3-versions-bot
@@ -2039,6 +2041,9 @@ rules:
   /domain-radar/i: domain-radar
   /northstarbot/i: north-star-bot
   /leadoceanbot/i: lead-ocean-bot
+  /termscopebot/i: term-scope-bot
+  /swarm-census/i: swarm-census
+  /librarianbot/i: librarian-bot
   # @todo
   /bitsightbot/i: bitsightbot
   /surdotlybot/i: surdotlybot
@@ -2165,6 +2170,7 @@ rules:
   /rmagedonbot/i: rmagedon-bot
   '/crm hunter/i': crm-hunter
   /weberknecht/i: weberknecht
+  /bazarganbot/i: bazargan-bot
   # @todo
   /domainscan/i: domainscan-server-monitoring
   /jobroboter/i: jobroboter
