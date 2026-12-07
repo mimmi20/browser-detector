@@ -17420,3 +17420,12 @@ librarian-bot:
     search:
       - LibrarianBot
   engine: unknown
+hybrid-bot:
+  name: HybridBot
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - HybridBot
+  engine: unknown
