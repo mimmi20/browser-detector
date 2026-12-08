@@ -27,7 +27,16 @@ final class SecChUaClientCode implements ClientCodeInterface
     #[Override]
     public function hasClientCode(string $value): bool
     {
-        return $this->sort($value) !== [];
+        $list = $this->sort($value);
+
+        if ($list === []) {
+            return false;
+        }
+
+        $key  = array_key_first($list);
+        $code = mb_strtolower($key);
+
+        return $code !== 'none';
     }
 
     /**
@@ -48,6 +57,7 @@ final class SecChUaClientCode implements ClientCodeInterface
         $code = mb_strtolower($key);
 
         return match ($code) {
+            'none' => null,
             'operamobile' => 'opera-mobile',
             'huaweibrowser' => 'huawei-browser',
             'yandex' => 'yabrowser',

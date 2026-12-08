@@ -495,6 +495,7 @@ final readonly class Headers
                         case 'wechat-app':
                         case 'google-news':
                         case '360-speed-browser':
+                        case 'functionize':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 
@@ -533,6 +534,7 @@ final readonly class Headers
                         case 'kagi-fetcher':
                         case 'agent-hunt-research':
                         case 'minaki-bot':
+                        case 'term-scope-bot':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 
@@ -585,6 +587,8 @@ final readonly class Headers
                     switch ($lastClientCodename) {
                         case 'chatgpt-user-bot':
                         case 'sender-bot':
+                        case 'reconx-l2s':
+                        case 'opera':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 
@@ -602,6 +606,23 @@ final readonly class Headers
                 if (is_string($lastClientCodename)) {
                     switch ($lastClientCodename) {
                         case 'lightpanda-test-crawler':
+                            $clientCodename = $lastClientCodename;
+                            $clientHeader   = array_last($headersWithClientCode);
+
+                            break;
+                        default:
+                            // do nothing
+                    }
+                }
+
+                break;
+            case 'opera':
+                $lastClientCodename = array_last($clientCodes);
+                $clientHeader       = array_first($headersWithClientCode);
+
+                if (is_string($lastClientCodename)) {
+                    switch ($lastClientCodename) {
+                        case 'facebook-app':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 

@@ -18,7 +18,7 @@ rules:
   /khtml|konqueror/i: khtml
   '/maemo browser/i': gecko
   '/opera[ \/][3-6]/i': elektra
-  /opera/i: presto
+  /opera(?![a-z])/i: presto
   '/(?<!not )msie|outlook|kkman/i': trident
   /clecko|classilla/i: clecko
   /servo/i: servo

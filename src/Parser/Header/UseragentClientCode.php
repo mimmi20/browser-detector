@@ -56,7 +56,7 @@ final readonly class UseragentClientCode implements ClientCodeInterface
     {
         if (
             preg_match('/Android \d+; [A-Za-z0-9]{10}; U; [^;)]*\) AppleWebKit\/.+Chrome\//', $value)
-            && !preg_match('/tenta/i', $value)
+            && !preg_match('/tenta|avastsecurebrowser/i', $value)
         ) {
             return 'avast-secure-browser';
         }
