@@ -403,6 +403,7 @@ final readonly class Headers
                         case 'sender-bot':
                         case 'chatgpt-user-bot':
                         case 'applebot':
+                        case 'meta-webindexer':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 
