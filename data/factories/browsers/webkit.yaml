@@ -241,6 +241,7 @@ rules:
   /ntentbrowser/i: ntentbrowser
   /chatgpt-user/i: chatgpt-user-bot
   /siteauditbot/i: siteauditbot
+  /historyhound/i: history-hound
   /^radio\.com/i: audacy-app
   /webpositive/i: webpositive
   /img2dataset/i: img2dataset
@@ -262,6 +263,7 @@ rules:
   /^client\//i: client-app
   /history\//i: history-tv
   /gemini-ai/i: gemini-ai
+  /yandexbot/i: yandexbot
   /snowshoe/i: snowshoe
   /kindle\//i: kindle
   /daumapps/i: daum-app
@@ -506,7 +508,6 @@ rules:
   /oupeng|com\.oupeng\.browser/i: 'oupeng browser'
   /amazonmusic|^harley/i: amazon-music
   /rcappmobile/i: ring-central-app
-  /yandexbot/i: yandexbot
   /pulse\//i: pulse
   /focusios/i: 'firefox focus ios'
   /himalaya/i: himalaya

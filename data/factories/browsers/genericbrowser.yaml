@@ -212,6 +212,7 @@ rules:
   /gaisbot/i: gais-bot
   /thinkchaos/i: think-chaos
   /robotstxtfetcher/i: robots-txt-fetcher
+  /polon/i: polon
   '/(?<![\/\(])robots(?![\._\-]txt)|testcrawler/i': testcrawler
   /mediumbot-metatagfetcher/i: mediumbot-metatag-fetcher
   /mediumbot-proxyfetcher/i: mediumbot-proxy-fetcher
@@ -1644,6 +1645,7 @@ rules:
   /loti-commoncrawl/i: loti-common-crawl
   /probe-image-size/i: probe-image-size
   /registercheckbot/i: register-check-bot
+  /scrappingproject/i: scrapping-project
   # @todo
   /copyviodetector/i: copyvio-detector
   /statistikhessen/i: statistik-hessen
@@ -1915,6 +1917,8 @@ rules:
   /whogetsmydata/i: who-gets-my-data
   /audiencecheck/i: audience-check
   /safemailproxy/i: safe-mail-proxy
+  /myra-accounts/i: myra-accounts
+  /leadmoderadar/i: lead-mode-radar
   # @todo
   /researchscan/i: rwth-aachen-researchscan
   /dataprovider/i: dataprovider-spider
@@ -2171,6 +2175,7 @@ rules:
   '/crm hunter/i': crm-hunter
   /weberknecht/i: weberknecht
   /bazarganbot/i: bazargan-bot
+  /overturebot/i: overture-bot
   # @todo
   /domainscan/i: domainscan-server-monitoring
   /jobroboter/i: jobroboter

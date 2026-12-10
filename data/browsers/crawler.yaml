@@ -17429,3 +17429,48 @@ hybrid-bot:
     search:
       - HybridBot
   engine: unknown
+scrapping-project:
+  name: ScrappingProject
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - ScrappingProject
+  engine: unknown
+myra-accounts:
+  name: myra-accounts
+  manufacturer: myra-security
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - myra-accounts
+  engine: unknown
+polon:
+  name: Polon
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Polon
+  engine: unknown
+lead-mode-radar:
+  name: LeadmodeRadar
+  manufacturer: dr-krey
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - LeadmodeRadar
+  engine: unknown
+overture-bot:
+  name: OvertureBot
+  manufacturer: overture
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - OvertureBot
+  engine: unknown
