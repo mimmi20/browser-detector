@@ -1637,15 +1637,6 @@ qwantbot:
     search:
       - Qwantbot
   engine: unknown
-oai-searchbot:
-  name: OAI-SearchBot
-  manufacturer: openai
-  type: search-bot
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - OAI-SearchBot
-  engine: null
 amzn-search-bot:
   name: Amzn-SearchBot
   manufacturer: amazon
@@ -1691,15 +1682,6 @@ mistral-ai-index:
     search:
       - MistralAI-Index
   engine: unknown
-go-guides-crawler:
-  name: GoGuidesCrawler
-  manufacturer: go-guides
-  type: search-bot
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - GoGuidesCrawler
-  engine: unknown
 goguides-discovery-bot:
   name: GoGuidesDiscoveryBot
   manufacturer: go-guides
@@ -1709,15 +1691,6 @@ goguides-discovery-bot:
     search:
       - GoGuidesDiscoveryBot
   engine: unknown
-amazon-bot:
-  name: 'Amazon Bot'
-  manufacturer: amazon
-  type: search-bot
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - Amazonbot
-  engine: unknown
 claude-searchbot:
   name: Claude-SearchBot
   manufacturer: anthropic
@@ -1726,49 +1699,4 @@ claude-searchbot:
     factory: \BrowserDetector\Version\VersionBuilderFactory
     search:
       - Claude-SearchBot
-  engine: unknown
-applebot:
-  name: Applebot
-  manufacturer: apple
-  type: search-bot
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - Applebot
-  engine: webkit
-perplexity-bot:
-  name: PerplexityBot
-  manufacturer: perplexity
-  type: search-bot
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - PerplexityBot
-  engine: unknown
-ibou-bot:
-  name: IbouBot
-  manufacturer: ibou
-  type: search-bot
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - IbouBot
-  engine: unknown
-claude-web:
-  name: Claude-Web
-  manufacturer: anthropic
-  type: search-bot
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - Claude-Web
-  engine: unknown
-you-bot:
-  name: YouBot
-  manufacturer: su-sea
-  type: search-bot
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - YouBot
   engine: unknown

@@ -1,0 +1,136 @@
+applebot:
+  name: Applebot
+  manufacturer: apple
+  type: 'ai search crawler'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Applebot
+  engine: webkit
+perplexity-bot:
+  name: PerplexityBot
+  manufacturer: perplexity
+  type: 'ai search crawler'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - PerplexityBot
+  engine: unknown
+oai-searchbot:
+  name: OAI-SearchBot
+  manufacturer: openai
+  type: 'ai search crawler'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - OAI-SearchBot
+  engine: null
+claude-web:
+  name: Claude-Web
+  manufacturer: anthropic
+  type: 'ai search crawler'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Claude-Web
+  engine: unknown
+amazon-bot:
+  name: 'Amazon Bot'
+  manufacturer: amazon
+  type: 'ai search crawler'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Amazonbot
+  engine: unknown
+ibou-bot:
+  name: IbouBot
+  manufacturer: ibou
+  type: 'ai search crawler'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - IbouBot
+  engine: unknown
+yandex-additional-bot:
+  name: YandexAdditionalBot
+  manufacturer: yandex
+  type: 'ai search crawler'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - YandexAdditionalBot
+      - YandexAdditional
+  engine: unknown
+webzio:
+  name: webzio
+  manufacturer: webz.io
+  type: 'ai search crawler'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - webzio-extended
+  engine: unknown
+andibot:
+  name: Andibot
+  manufacturer: lazyweb
+  type: 'ai search crawler'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Andibot
+  engine: unknown
+bard-ai:
+  name: Bard-AI
+  manufacturer: google
+  type: 'ai search crawler'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Bard-AI
+  engine: unknown
+gemini-ai:
+  name: Gemini-AI
+  manufacturer: google
+  type: 'ai search crawler'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Gemini-AI
+  engine: unknown
+zanista-bot:
+  name: ZanistaBot
+  manufacturer: zanista-ai
+  type: 'ai search crawler'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - ZanistaBot
+  engine: unknown
+pro-rata:
+  name: ProRata
+  manufacturer: pro-rata-ai
+  type: 'ai search crawler'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - ProRata
+  engine: unknown
+you-bot:
+  name: YouBot
+  manufacturer: su-sea
+  type: 'ai search crawler'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - YouBot
+  engine: unknown
+go-guides-crawler:
+  name: GoGuidesCrawler
+  manufacturer: go-guides
+  type: 'ai search crawler'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - GoGuidesCrawler
+  engine: unknown
