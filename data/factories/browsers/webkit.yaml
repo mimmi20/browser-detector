@@ -118,6 +118,8 @@ rules:
   /com\.douban\.group/i: douban-app
   /com\.apple\.notes/i: apple-notes-app
   '/avast secure browser|(?<!o)safer(?!surf)/i': avast-secure-browser
+  /postman\//i: postman
+  /electron\//i: electron
   /networkingextension|com\.apple\.webkit.networking/i: safari
   /com\.apple\.webkit/i: apple-webkit-service
   /safarifetcherd/i: apple-safari-fetcher-daemon

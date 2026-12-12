@@ -1595,6 +1595,7 @@ rules:
   /ecommercedetector/i: ecommerce-detector
   /actes-activecheck/i: actes-active-check
   /nametech-devcheck/i: nametech-devcheck
+  /was\.tenable\.com/i: tenable-asm
   # @todo
   /uphonewebbrowser/i: uphone-browser
   /accessiblewebbot/i: accessible-web-bot
@@ -1774,6 +1775,7 @@ rules:
   /publisherfinder/i: publisher-finder
   /mira-onboarding/i: mira-onboarding
   /domainextractor/i: domain-extractor
+  /tenable_wasscan/i: tenable-asm
   # @todo
   /vexelsearchbot/i: vexel-search-bot
   /awariosmartbot/i: awario-smart-bot

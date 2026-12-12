@@ -485,3 +485,12 @@ autofill-system-component:
     search:
       - Autofill
   engine: unknown
+postman:
+  name: Postman
+  manufacturer: postman
+  type: service-agent
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Postman
+  engine: unknown

@@ -1,0 +1,9 @@
+manus-user:
+  name: Manus-User
+  manufacturer: butterfly-effect
+  type: 'ai assistant'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Manus-User
+  engine: unknown
