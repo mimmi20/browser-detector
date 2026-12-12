@@ -193,24 +193,6 @@ google-docs:
     search:
       - GoogleDocs
   engine: null
-amazon-buy-for-me:
-  name: AmazonBuyForMe
-  manufacturer: amazon
-  type: service-agent
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - AmazonBuyForMe
-  engine: null
-nova-act:
-  name: NovaAct
-  manufacturer: amazon
-  type: service-agent
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - NovaAct
-  engine: null
 data-xu:
   name: DataXu
   manufacturer: roku
@@ -484,4 +466,13 @@ autofill-system-component:
     factory: \BrowserDetector\Version\VersionBuilderFactory
     search:
       - Autofill
+  engine: unknown
+postman:
+  name: Postman
+  manufacturer: postman
+  type: service-agent
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Postman
   engine: unknown

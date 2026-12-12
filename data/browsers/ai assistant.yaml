@@ -1,0 +1,199 @@
+manus-user:
+  name: Manus-User
+  manufacturer: butterfly-effect
+  type: 'ai assistant'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Manus-User
+  engine: unknown
+chatgpt-user-bot:
+  name: 'ChatGPT User Bot'
+  manufacturer: openai
+  type: 'ai assistant'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - ChatGPT-User
+  engine: null
+github-copilot-chat:
+  name: GitHubCopilotChat
+  manufacturer: github
+  type: 'ai assistant'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - GitHubCopilotChat
+  engine: unknown
+duck-assist-bot:
+  name: DuckAssistBot
+  manufacturer: duck-duck-go
+  type: 'ai assistant'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - DuckAssistBot
+  engine: unknown
+meta-external-agent:
+  name: 'Meta ExternalAgent'
+  manufacturer: meta
+  type: 'ai assistant'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - meta-externalagent
+  engine: unknown
+gemini-deep-research:
+  name: 'Gemini Deep Research'
+  manufacturer: google
+  type: 'ai assistant'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Gemini-Deep-Research
+  engine: unknown
+mistral-ai-user:
+  name: 'MistralAI User'
+  manufacturer: mistral-ai
+  type: 'ai assistant'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - MistralAI-User
+  engine: unknown
+google-notebook-lm:
+  name: 'Google NotebookLM'
+  manufacturer: google
+  type: 'ai assistant'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Google-NotebookLM
+  engine: unknown
+big-sur-ai-bot:
+  name: 'Big Sur AI Bot'
+  manufacturer: big-sur-ai
+  type: 'ai assistant'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - bigsur\.ai
+  engine: unknown
+claudebot:
+  name: ClaudeBot
+  manufacturer: anthropic
+  type: 'ai assistant'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - ClaudeBot
+  engine: unknown
+amzn-user:
+  name: Amzn-User
+  manufacturer: amazon
+  type: 'ai assistant'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Amzn-User
+  engine: unknown
+character-ai:
+  name: Character-AI
+  manufacturer: character-technologies
+  type: 'ai assistant'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Character-AI
+  engine: unknown
+devin:
+  name: Devin
+  manufacturer: cognition-ai
+  type: 'ai assistant'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Devin
+  engine: unknown
+google-pinpoint:
+  name: Google-Pinpoint
+  manufacturer: google
+  type: 'ai assistant'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Google-Pinpoint
+  engine: unknown
+google-agent-search:
+  name: GoogleAgent-Search
+  manufacturer: google
+  type: 'ai assistant'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - GoogleAgent-Search
+  engine: unknown
+chatgpt-browser:
+  name: ChatGPT-Browser
+  manufacturer: openai
+  type: 'ai assistant'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - ChatGPT-Browser
+  engine: unknown
+liner-bot:
+  name: LinerBot
+  manufacturer: liner
+  type: 'ai assistant'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - LinerBot
+  engine: unknown
+ai2bot-deepresearch-eval:
+  name: Ai2Bot-DeepResearchEval
+  manufacturer: allen-institute
+  type: 'ai assistant'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Ai2Bot-DeepResearchEval
+  engine: unknown
+poggio-citations:
+  name: Poggio-Citations
+  manufacturer: poggio-labs
+  type: 'ai assistant'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - 'Poggio-Citations '
+      - Poggio-Citations
+  engine: unknown
+qualified-bot:
+  name: QualifiedBot
+  manufacturer: qualified
+  type: 'ai assistant'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - QualifiedBot
+  engine: unknown
+claude-code:
+  name: 'Claude Code'
+  manufacturer: anthropic
+  type: 'ai assistant'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - claude-code
+  engine: unknown
+google-gemini-notebook:
+  name: 'Gemini Notebook'
+  manufacturer: google
+  type: 'ai assistant'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Google-GeminiNotebook
+  engine: unknown

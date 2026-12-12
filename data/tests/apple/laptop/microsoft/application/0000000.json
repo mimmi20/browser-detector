@@ -1801,6 +1801,51 @@
   },
   {
     "headers": {
+      "user-agent": "Microsoft Office Word/16.78.1008 (Mac OS/14.0; Desktop; en-US; NonAppStore; Apple/Mac14,5)"
+    },
+    "device": {
+      "architecture": "",
+      "deviceName": "Mac 14,5",
+      "marketingName": "MacBook Pro M2 Max 14\" (2023)",
+      "manufacturer": "apple",
+      "brand": "apple",
+      "display": {
+        "width": 3024,
+        "height": 1964,
+        "touch": false,
+        "size": 14.2
+      },
+      "type": "laptop",
+      "ismobile": false,
+      "istv": false,
+      "dualOrientation": false,
+      "simCount": 0,
+      "bits": 0
+    },
+    "client": {
+      "name": "Word",
+      "modus": null,
+      "version": "16.78.1008",
+      "manufacturer": "microsoft",
+      "type": "application",
+      "isbot": false,
+      "bits": 0
+    },
+    "os": {
+      "name": "macOS",
+      "marketingName": "macOS",
+      "version": "14.0.0",
+      "manufacturer": "apple",
+      "bits": 0
+    },
+    "engine": {
+      "name": null,
+      "version": null,
+      "manufacturer": "unknown"
+    }
+  },
+  {
+    "headers": {
       "user-agent": "Microsoft Office Excel/16.98.608 (Mac OS/26.5.2; Desktop; en-US; AppStore; Apple/Mac15,13)"
     },
     "device": {

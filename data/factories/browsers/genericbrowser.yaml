@@ -212,6 +212,7 @@ rules:
   /gaisbot/i: gais-bot
   /thinkchaos/i: think-chaos
   /robotstxtfetcher/i: robots-txt-fetcher
+  /polon/i: polon
   '/(?<![\/\(])robots(?![\._\-]txt)|testcrawler/i': testcrawler
   /mediumbot-metatagfetcher/i: mediumbot-metatag-fetcher
   /mediumbot-proxyfetcher/i: mediumbot-proxy-fetcher
@@ -1375,6 +1376,7 @@ rules:
   /fraunhofersit-domainintel/i: fraunhofer-sit-domain-intel
   /hrw-hubspot-company-check/i: hrw-hubspot-company-check
   /homepagemetadatacollector/i: homepage-metadata-collector
+  /trainingdatafoundationbot/i: training-data-foundation-bot
   # @todo
   /eyeworld-python-research/i: eyeworld-python-research
   /artiwireevidenceverifier/i: artiwire-evidence-verifier
@@ -1511,6 +1513,7 @@ rules:
   /ilaromarketscanbot/i: ilaro-market-scan-bot
   /mapdbwebsitereview/i: map-db-website-review
   /globaldirectorybot/i: global-directory-bot
+  /realcyber-enricher/i: real-cyber-enricher
   # @todo
   /digitalshadowsbot/i: digital-shadows-bot
   /netpeakcheckerbot/i: netpeak-checker-bot
@@ -1594,6 +1597,7 @@ rules:
   /ecommercedetector/i: ecommerce-detector
   /actes-activecheck/i: actes-active-check
   /nametech-devcheck/i: nametech-devcheck
+  /was\.tenable\.com/i: tenable-asm
   # @todo
   /uphonewebbrowser/i: uphone-browser
   /accessiblewebbot/i: accessible-web-bot
@@ -1644,6 +1648,7 @@ rules:
   /loti-commoncrawl/i: loti-common-crawl
   /probe-image-size/i: probe-image-size
   /registercheckbot/i: register-check-bot
+  /scrappingproject/i: scrapping-project
   # @todo
   /copyviodetector/i: copyvio-detector
   /statistikhessen/i: statistik-hessen
@@ -1772,6 +1777,7 @@ rules:
   /publisherfinder/i: publisher-finder
   /mira-onboarding/i: mira-onboarding
   /domainextractor/i: domain-extractor
+  /tenable_wasscan/i: tenable-asm
   # @todo
   /vexelsearchbot/i: vexel-search-bot
   /awariosmartbot/i: awario-smart-bot
@@ -1826,6 +1832,7 @@ rules:
   /epochal-search/i: epochal-search
   /amle-sitecheck/i: amle-site-check
   /lastbotcapture/i: last-bot-capture
+  /cookierocksbot/i: cookie-rocks-bot
   # @todo
   /censysinspect/i: censysinspect
   /t3versionsbot/i: t3-versions-bot
@@ -1915,6 +1922,8 @@ rules:
   /whogetsmydata/i: who-gets-my-data
   /audiencecheck/i: audience-check
   /safemailproxy/i: safe-mail-proxy
+  /myra-accounts/i: myra-accounts
+  /leadmoderadar/i: lead-mode-radar
   # @todo
   /researchscan/i: rwth-aachen-researchscan
   /dataprovider/i: dataprovider-spider
@@ -2171,6 +2180,7 @@ rules:
   '/crm hunter/i': crm-hunter
   /weberknecht/i: weberknecht
   /bazarganbot/i: bazargan-bot
+  /overturebot/i: overture-bot
   # @todo
   /domainscan/i: domainscan-server-monitoring
   /jobroboter/i: jobroboter
@@ -2780,7 +2790,7 @@ rules:
   # @todo
   /nmap/i: nmap
   /itms/i: itms
-  /(?<![nr])ning/i: ning
+  /(?<![inr])ning/i: ning
   /nbot/i: nbot
   /helm/i: helm
   '/(?<![\.\b])php\b/i': php

@@ -306,15 +306,6 @@ umbot:
       - um\-FC
       - um\-ANS
   engine: unknown
-chatgpt-user-bot:
-  name: 'ChatGPT User Bot'
-  manufacturer: openai
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - ChatGPT-User
-  engine: null
 gpt-bot:
   name: 'GPT Bot'
   manufacturer: openai
@@ -1017,24 +1008,6 @@ shap-bot:
     search:
       - ShapBot
   engine: unknown
-google-notebook-lm:
-  name: 'Google NotebookLM'
-  manufacturer: google
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - Google-NotebookLM
-  engine: unknown
-mistral-ai-user:
-  name: 'MistralAI User'
-  manufacturer: mistral-ai
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - MistralAI-User
-  engine: unknown
 perplexity-user:
   name: 'Perplexity User'
   manufacturer: perplexity
@@ -1052,15 +1025,6 @@ wpmu-dev:
     factory: \BrowserDetector\Version\VersionBuilderFactory
     search:
       - 'WPMU DEV'
-  engine: unknown
-meta-external-agent:
-  name: 'Meta ExternalAgent'
-  manufacturer: meta
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - meta-externalagent
   engine: unknown
 pandalytics:
   name: Pandalytics
@@ -1088,15 +1052,6 @@ website-info-bot:
     factory: \BrowserDetector\Version\VersionBuilderFactory
     search:
       - Website-info.net-Robot
-  engine: unknown
-claudebot:
-  name: ClaudeBot
-  manufacturer: anthropic
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - ClaudeBot
   engine: unknown
 swisscows-favicons:
   name: 'Swisscows Favicons'
@@ -1169,15 +1124,6 @@ lume-web-scan:
     search:
       - LumeWebScan
   engine: unknown
-duck-assist-bot:
-  name: DuckAssistBot
-  manufacturer: duck-duck-go
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - DuckAssistBot
-  engine: unknown
 spiderling:
   name: SpiderLing
   manufacturer: nlpc
@@ -1204,15 +1150,6 @@ timpi-bot:
     factory: \BrowserDetector\Version\VersionBuilderFactory
     search:
       - Timpibot
-  engine: unknown
-gemini-deep-research:
-  name: 'Gemini Deep Research'
-  manufacturer: google
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - Gemini-Deep-Research
   engine: unknown
 archivebot:
   name: ArchiveBot
@@ -2025,25 +1962,6 @@ add-search-bot:
     search:
       - AddSearchBot
   engine: unknown
-yandex-additional-bot:
-  name: YandexAdditionalBot
-  manufacturer: yandex
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - YandexAdditionalBot
-      - YandexAdditional
-  engine: unknown
-pro-rata:
-  name: ProRata
-  manufacturer: pro-rata-ai
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - ProRata
-  engine: unknown
 hubspot-content-search-bot:
   name: HubSpotContentSearchBot
   manufacturer: hubspot-inc
@@ -2089,97 +2007,6 @@ sider-bot:
     search:
       - gochitchat\.ai
   engine: unknown
-zanista-bot:
-  name: ZanistaBot
-  manufacturer: zanista-ai
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - ZanistaBot
-  engine: unknown
-qualified-bot:
-  name: QualifiedBot
-  manufacturer: qualified
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - QualifiedBot
-  engine: unknown
-poggio-citations:
-  name: Poggio-Citations
-  manufacturer: poggio-labs
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - 'Poggio-Citations '
-      - Poggio-Citations
-  engine: unknown
-ai2bot-deepresearch-eval:
-  name: Ai2Bot-DeepResearchEval
-  manufacturer: allen-institute
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - Ai2Bot-DeepResearchEval
-  engine: unknown
-liner-bot:
-  name: LinerBot
-  manufacturer: liner
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - LinerBot
-  engine: unknown
-gemini-ai:
-  name: Gemini-AI
-  manufacturer: google
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - Gemini-AI
-  engine: unknown
-bard-ai:
-  name: Bard-AI
-  manufacturer: google
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - Bard-AI
-  engine: unknown
-claude-bot:
-  name: ClaudeBot
-  manufacturer: anthropic
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - Anthropic-Claude
-  engine: unknown
-chatgpt-browser:
-  name: ChatGPT-Browser
-  manufacturer: openai
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - ChatGPT-Browser
-  engine: unknown
-google-agent-search:
-  name: GoogleAgent-Search
-  manufacturer: google
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - GoogleAgent-Search
-  engine: unknown
 hugging-face-bot:
   name: HuggingFaceBot
   manufacturer: hugging-face
@@ -2216,33 +2043,6 @@ hypestat-bot:
     search:
       - hypestat
   engine: unknown
-andibot:
-  name: Andibot
-  manufacturer: lazyweb
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - Andibot
-  engine: unknown
-google-pinpoint:
-  name: Google-Pinpoint
-  manufacturer: google
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - Google-Pinpoint
-  engine: unknown
-devin:
-  name: Devin
-  manufacturer: cognition-ai
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - Devin
-  engine: unknown
 crawlspace:
   name: Crawlspace
   manufacturer: crawlspace
@@ -2261,26 +2061,8 @@ deepseek-bot:
     search:
       - DeepseekBot
   engine: unknown
-character-ai:
-  name: Character-AI
-  manufacturer: character-technologies
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - Character-AI
-  engine: unknown
 webzio-extended:
   name: webzio-extended
-  manufacturer: webz.io
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - webzio-extended
-  engine: unknown
-webzio:
-  name: webzio
   manufacturer: webz.io
   type: crawler
   version:
@@ -2305,15 +2087,6 @@ ai2bot:
     factory: \BrowserDetector\Version\VersionBuilderFactory
     search:
       - Ai2Bot
-  engine: unknown
-amzn-user:
-  name: Amzn-User
-  manufacturer: amazon
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - Amzn-User
   engine: unknown
 claude-user:
   name: Claude-User
@@ -2505,15 +2278,6 @@ cohere-ai:
     factory: \BrowserDetector\Version\VersionBuilderFactory
     search:
       - cohere-ai
-  engine: unknown
-big-sur-ai-bot:
-  name: 'Big Sur AI Bot'
-  manufacturer: big-sur-ai
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - bigsur\.ai
   engine: unknown
 groq-bot:
   name: Groq-Bot
@@ -3251,15 +3015,6 @@ steve-bot:
       - Shareaholicbot
       - Shareaholic
   engine: unknown
-github-copilot-chat:
-  name: GitHubCopilotChat
-  manufacturer: github
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - GitHubCopilotChat
-  engine: unknown
 mariadb-mysql-knowledge-base:
   name: 'MariaDB/MySQL Knowledge Base'
   manufacturer: wdes
@@ -3851,15 +3606,6 @@ backlink-check-bot:
   version:
     factory: null
     search: null
-  engine: unknown
-claude-code:
-  name: 'Claude Code'
-  manufacturer: anthropic
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - claude-code
   engine: unknown
 seznam-email-proxy:
   name: 'Seznam Email Proxy'
@@ -5110,15 +4856,6 @@ kimi-bot:
     factory: \BrowserDetector\Version\VersionBuilderFactory
     search:
       - KimiBot
-  engine: unknown
-google-gemini-notebook:
-  name: 'Gemini Notebook'
-  manufacturer: google
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - Google-GeminiNotebook
   engine: unknown
 social-push-bot:
   name: SocialPushBot
@@ -17428,4 +17165,76 @@ hybrid-bot:
     factory: \BrowserDetector\Version\VersionBuilderFactory
     search:
       - HybridBot
+  engine: unknown
+scrapping-project:
+  name: ScrappingProject
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - ScrappingProject
+  engine: unknown
+myra-accounts:
+  name: myra-accounts
+  manufacturer: myra-security
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - myra-accounts
+  engine: unknown
+polon:
+  name: Polon
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Polon
+  engine: unknown
+lead-mode-radar:
+  name: LeadmodeRadar
+  manufacturer: dr-krey
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - LeadmodeRadar
+  engine: unknown
+overture-bot:
+  name: OvertureBot
+  manufacturer: overture
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - OvertureBot
+  engine: unknown
+training-data-foundation-bot:
+  name: TrainingDataFoundationBot
+  manufacturer: hugging-face
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - TrainingDataFoundationBot
+  engine: unknown
+real-cyber-enricher:
+  name: RealCyber-enricher
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - RealCyber-enricher
+  engine: unknown
+cookie-rocks-bot:
+  name: CookieRocksBot
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - CookieRocksBot
   engine: unknown

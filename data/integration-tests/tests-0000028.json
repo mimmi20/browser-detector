@@ -1647,156 +1647,6 @@
   },
   {
     "headers": {
-      "user-agent": "../../../../../../../../../../windows/win.ini"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "../../../../../../../../../../windows/win.ini"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": "Windows Desktop",
-        "marketingName": "Windows Desktop",
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": false,
-          "size": null
-        },
-        "type": "desktop",
-        "ismobile": false,
-        "istv": false,
-        "dualOrientation": false,
-        "simCount": 0,
-        "bits": 0
-      },
-      "client": {
-        "name": null,
-        "modus": null,
-        "version": null,
-        "manufacturer": "unknown",
-        "type": "unknown",
-        "isbot": false,
-        "bits": 0
-      },
-      "os": {
-        "name": "Windows",
-        "marketingName": "Windows",
-        "version": null,
-        "manufacturer": "microsoft",
-        "bits": 0
-      },
-      "engine": {
-        "name": null,
-        "version": null,
-        "manufacturer": "unknown"
-      }
-    }
-  },
-  {
-    "headers": {
-      "user-agent": "url:file://../../../../../../../../Windows\\\\win.ini"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "url:file://../../../../../../../../Windows\\\\win.ini"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": "Windows Desktop",
-        "marketingName": "Windows Desktop",
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": false,
-          "size": null
-        },
-        "type": "desktop",
-        "ismobile": false,
-        "istv": false,
-        "dualOrientation": false,
-        "simCount": 0,
-        "bits": 0
-      },
-      "client": {
-        "name": null,
-        "modus": null,
-        "version": null,
-        "manufacturer": "unknown",
-        "type": "unknown",
-        "isbot": false,
-        "bits": 0
-      },
-      "os": {
-        "name": "Windows",
-        "marketingName": "Windows",
-        "version": null,
-        "manufacturer": "microsoft",
-        "bits": 0
-      },
-      "engine": {
-        "name": null,
-        "version": null,
-        "manufacturer": "unknown"
-      }
-    }
-  },
-  {
-    "headers": {
-      "user-agent": "url:file://C:\\\\Windows\\\\win.ini"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "url:file://C:\\\\Windows\\\\win.ini"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": "Windows Desktop",
-        "marketingName": "Windows Desktop",
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": false,
-          "size": null
-        },
-        "type": "desktop",
-        "ismobile": false,
-        "istv": false,
-        "dualOrientation": false,
-        "simCount": 0,
-        "bits": 0
-      },
-      "client": {
-        "name": null,
-        "modus": null,
-        "version": null,
-        "manufacturer": "unknown",
-        "type": "unknown",
-        "isbot": false,
-        "bits": 0
-      },
-      "os": {
-        "name": "Windows",
-        "marketingName": "Windows",
-        "version": null,
-        "manufacturer": "microsoft",
-        "bits": 0
-      },
-      "engine": {
-        "name": null,
-        "version": null,
-        "manufacturer": "unknown"
-      }
-    }
-  },
-  {
-    "headers": {
       "user-agent": "|type C:\\\\Windows\\\\win.ini"
     },
     "expected": {
@@ -1952,206 +1802,6 @@
     "expected": {
       "headers": {
         "user-agent": "type C:\\\\Windows\\\\win.ini"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": "Windows Desktop",
-        "marketingName": "Windows Desktop",
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": false,
-          "size": null
-        },
-        "type": "desktop",
-        "ismobile": false,
-        "istv": false,
-        "dualOrientation": false,
-        "simCount": 0,
-        "bits": 0
-      },
-      "client": {
-        "name": null,
-        "modus": null,
-        "version": null,
-        "manufacturer": "unknown",
-        "type": "unknown",
-        "isbot": false,
-        "bits": 0
-      },
-      "os": {
-        "name": "Windows",
-        "marketingName": "Windows",
-        "version": null,
-        "manufacturer": "microsoft",
-        "bits": 0
-      },
-      "engine": {
-        "name": null,
-        "version": null,
-        "manufacturer": "unknown"
-      }
-    }
-  },
-  {
-    "headers": {
-      "user-agent": "netdoc://../../../../../../../../Windows\\\\win.ini"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "netdoc://../../../../../../../../Windows\\\\win.ini"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": "Windows Desktop",
-        "marketingName": "Windows Desktop",
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": false,
-          "size": null
-        },
-        "type": "desktop",
-        "ismobile": false,
-        "istv": false,
-        "dualOrientation": false,
-        "simCount": 0,
-        "bits": 0
-      },
-      "client": {
-        "name": null,
-        "modus": null,
-        "version": null,
-        "manufacturer": "unknown",
-        "type": "unknown",
-        "isbot": false,
-        "bits": 0
-      },
-      "os": {
-        "name": "Windows",
-        "marketingName": "Windows",
-        "version": null,
-        "manufacturer": "microsoft",
-        "bits": 0
-      },
-      "engine": {
-        "name": null,
-        "version": null,
-        "manufacturer": "unknown"
-      }
-    }
-  },
-  {
-    "headers": {
-      "user-agent": "netdoc://C:\\\\Windows\\\\win.ini"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "netdoc://C:\\\\Windows\\\\win.ini"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": "Windows Desktop",
-        "marketingName": "Windows Desktop",
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": false,
-          "size": null
-        },
-        "type": "desktop",
-        "ismobile": false,
-        "istv": false,
-        "dualOrientation": false,
-        "simCount": 0,
-        "bits": 0
-      },
-      "client": {
-        "name": null,
-        "modus": null,
-        "version": null,
-        "manufacturer": "unknown",
-        "type": "unknown",
-        "isbot": false,
-        "bits": 0
-      },
-      "os": {
-        "name": "Windows",
-        "marketingName": "Windows",
-        "version": null,
-        "manufacturer": "microsoft",
-        "bits": 0
-      },
-      "engine": {
-        "name": null,
-        "version": null,
-        "manufacturer": "unknown"
-      }
-    }
-  },
-  {
-    "headers": {
-      "user-agent": "file://../../../../../../../../Windows\\\\win.ini"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "file://../../../../../../../../Windows\\\\win.ini"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": "Windows Desktop",
-        "marketingName": "Windows Desktop",
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": false,
-          "size": null
-        },
-        "type": "desktop",
-        "ismobile": false,
-        "istv": false,
-        "dualOrientation": false,
-        "simCount": 0,
-        "bits": 0
-      },
-      "client": {
-        "name": null,
-        "modus": null,
-        "version": null,
-        "manufacturer": "unknown",
-        "type": "unknown",
-        "isbot": false,
-        "bits": 0
-      },
-      "os": {
-        "name": "Windows",
-        "marketingName": "Windows",
-        "version": null,
-        "manufacturer": "microsoft",
-        "bits": 0
-      },
-      "engine": {
-        "name": null,
-        "version": null,
-        "manufacturer": "unknown"
-      }
-    }
-  },
-  {
-    "headers": {
-      "user-agent": "file://C:\\\\Windows\\\\win.ini"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "file://C:\\\\Windows\\\\win.ini"
       },
       "device": {
         "architecture": "",
@@ -5074,6 +4724,356 @@
         "name": "Trident",
         "version": "3.0.0",
         "manufacturer": "microsoft"
+      }
+    }
+  },
+  {
+    "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; MSIE 8.0; Windows CE; Trident/5.1)"
+    },
+    "expected": {
+      "headers": {
+        "user-agent": "Mozilla/5.0 (compatible; MSIE 8.0; Windows CE; Trident/5.1)"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": "general Mobile device",
+        "marketingName": "general Mobile device",
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": false,
+          "size": null
+        },
+        "type": "mobile-device",
+        "ismobile": true,
+        "istv": false,
+        "dualOrientation": null,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "Internet Explorer",
+        "modus": null,
+        "version": "9.0.0",
+        "manufacturer": "microsoft",
+        "type": "browser",
+        "isbot": false,
+        "bits": 0
+      },
+      "os": {
+        "name": "Windows CE",
+        "marketingName": "Windows CE",
+        "version": null,
+        "manufacturer": "microsoft",
+        "bits": 0
+      },
+      "engine": {
+        "name": "Trident",
+        "version": "5.1.0",
+        "manufacturer": "microsoft"
+      }
+    }
+  },
+  {
+    "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; MSIE 5.0; Windows CE; Trident/4.0)"
+    },
+    "expected": {
+      "headers": {
+        "user-agent": "Mozilla/5.0 (compatible; MSIE 5.0; Windows CE; Trident/4.0)"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": "general Mobile device",
+        "marketingName": "general Mobile device",
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": false,
+          "size": null
+        },
+        "type": "mobile-device",
+        "ismobile": true,
+        "istv": false,
+        "dualOrientation": null,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "Internet Explorer",
+        "modus": null,
+        "version": "8.0.0",
+        "manufacturer": "microsoft",
+        "type": "browser",
+        "isbot": false,
+        "bits": 0
+      },
+      "os": {
+        "name": "Windows CE",
+        "marketingName": "Windows CE",
+        "version": null,
+        "manufacturer": "microsoft",
+        "bits": 0
+      },
+      "engine": {
+        "name": "Trident",
+        "version": "4.0.0",
+        "manufacturer": "microsoft"
+      }
+    }
+  },
+  {
+    "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; MSIE 7.0; Windows CE; Trident/5.1)"
+    },
+    "expected": {
+      "headers": {
+        "user-agent": "Mozilla/5.0 (compatible; MSIE 7.0; Windows CE; Trident/5.1)"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": "general Mobile device",
+        "marketingName": "general Mobile device",
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": false,
+          "size": null
+        },
+        "type": "mobile-device",
+        "ismobile": true,
+        "istv": false,
+        "dualOrientation": null,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "Internet Explorer",
+        "modus": null,
+        "version": "9.0.0",
+        "manufacturer": "microsoft",
+        "type": "browser",
+        "isbot": false,
+        "bits": 0
+      },
+      "os": {
+        "name": "Windows CE",
+        "marketingName": "Windows CE",
+        "version": null,
+        "manufacturer": "microsoft",
+        "bits": 0
+      },
+      "engine": {
+        "name": "Trident",
+        "version": "5.1.0",
+        "manufacturer": "microsoft"
+      }
+    }
+  },
+  {
+    "headers": {
+      "user-agent": "Mozilla/5.0 (Mobile; OPENC2; rv:34.0) Gecko/34.0 Firefox/34.0"
+    },
+    "expected": {
+      "headers": {
+        "user-agent": "Mozilla/5.0 (Mobile; OPENC2; rv:34.0) Gecko/34.0 Firefox/34.0"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": "general Mobile device",
+        "marketingName": "general Mobile device",
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": false,
+          "size": null
+        },
+        "type": "mobile-device",
+        "ismobile": true,
+        "istv": false,
+        "dualOrientation": null,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "Firefox",
+        "modus": null,
+        "version": "34.0.0",
+        "manufacturer": "mozilla-foundation",
+        "type": "browser",
+        "isbot": false,
+        "bits": 0
+      },
+      "os": {
+        "name": "Firefox OS",
+        "marketingName": "Firefox OS",
+        "version": "2.1.0",
+        "manufacturer": "mozilla",
+        "bits": 0
+      },
+      "engine": {
+        "name": "Gecko",
+        "version": "34.0.0",
+        "manufacturer": "mozilla"
+      }
+    }
+  },
+  {
+    "headers": {
+      "user-agent": "Opera/8.59.(Windows CE; mg-MG) Presto/2.9.178 Version/10.00"
+    },
+    "expected": {
+      "headers": {
+        "user-agent": "Opera/8.59.(Windows CE; mg-MG) Presto/2.9.178 Version/10.00"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": "general Mobile device",
+        "marketingName": "general Mobile device",
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": false,
+          "size": null
+        },
+        "type": "mobile-device",
+        "ismobile": true,
+        "istv": false,
+        "dualOrientation": null,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "Opera Mobile",
+        "modus": null,
+        "version": "8.59.0",
+        "manufacturer": "opera",
+        "type": "browser",
+        "isbot": false,
+        "bits": 0
+      },
+      "os": {
+        "name": "Windows CE",
+        "marketingName": "Windows CE",
+        "version": null,
+        "manufacturer": "microsoft",
+        "bits": 0
+      },
+      "engine": {
+        "name": "Presto",
+        "version": "2.9.178",
+        "manufacturer": "opera"
+      }
+    }
+  },
+  {
+    "headers": {
+      "user-agent": "Opera/8.38.(Windows CE; zu-ZA) Presto/2.9.181 Version/10.00"
+    },
+    "expected": {
+      "headers": {
+        "user-agent": "Opera/8.38.(Windows CE; zu-ZA) Presto/2.9.181 Version/10.00"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": "general Mobile device",
+        "marketingName": "general Mobile device",
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": false,
+          "size": null
+        },
+        "type": "mobile-device",
+        "ismobile": true,
+        "istv": false,
+        "dualOrientation": null,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "Opera Mobile",
+        "modus": null,
+        "version": "8.38.0",
+        "manufacturer": "opera",
+        "type": "browser",
+        "isbot": false,
+        "bits": 0
+      },
+      "os": {
+        "name": "Windows CE",
+        "marketingName": "Windows CE",
+        "version": null,
+        "manufacturer": "microsoft",
+        "bits": 0
+      },
+      "engine": {
+        "name": "Presto",
+        "version": "2.9.181",
+        "manufacturer": "opera"
+      }
+    }
+  },
+  {
+    "headers": {
+      "user-agent": "Opera/8.83.(Windows CE; nb-NO) Presto/2.9.190 Version/12.00"
+    },
+    "expected": {
+      "headers": {
+        "user-agent": "Opera/8.83.(Windows CE; nb-NO) Presto/2.9.190 Version/12.00"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": "general Mobile device",
+        "marketingName": "general Mobile device",
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": false,
+          "size": null
+        },
+        "type": "mobile-device",
+        "ismobile": true,
+        "istv": false,
+        "dualOrientation": null,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "Opera Mobile",
+        "modus": null,
+        "version": "8.83.0",
+        "manufacturer": "opera",
+        "type": "browser",
+        "isbot": false,
+        "bits": 0
+      },
+      "os": {
+        "name": "Windows CE",
+        "marketingName": "Windows CE",
+        "version": null,
+        "manufacturer": "microsoft",
+        "bits": 0
+      },
+      "engine": {
+        "name": "Presto",
+        "version": "2.9.190",
+        "manufacturer": "opera"
       }
     }
   }

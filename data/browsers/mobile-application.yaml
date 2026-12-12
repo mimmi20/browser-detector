@@ -4823,3 +4823,12 @@ ring-central-app:
     search:
       - RCAppMobile
   engine: null
+history-hound:
+  name: HistoryHound
+  manufacturer: unknown
+  type: mobile-application
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - HistoryHound
+  engine: null

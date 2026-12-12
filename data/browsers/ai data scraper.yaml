@@ -1,0 +1,9 @@
+claude-bot:
+  name: ClaudeBot
+  manufacturer: anthropic
+  type: 'ai data scraper'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Anthropic-Claude
+  engine: unknown
