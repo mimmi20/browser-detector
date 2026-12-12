@@ -1376,6 +1376,7 @@ rules:
   /fraunhofersit-domainintel/i: fraunhofer-sit-domain-intel
   /hrw-hubspot-company-check/i: hrw-hubspot-company-check
   /homepagemetadatacollector/i: homepage-metadata-collector
+  /trainingdatafoundationbot/i: training-data-foundation-bot
   # @todo
   /eyeworld-python-research/i: eyeworld-python-research
   /artiwireevidenceverifier/i: artiwire-evidence-verifier
@@ -1512,6 +1513,7 @@ rules:
   /ilaromarketscanbot/i: ilaro-market-scan-bot
   /mapdbwebsitereview/i: map-db-website-review
   /globaldirectorybot/i: global-directory-bot
+  /realcyber-enricher/i: real-cyber-enricher
   # @todo
   /digitalshadowsbot/i: digital-shadows-bot
   /netpeakcheckerbot/i: netpeak-checker-bot
@@ -1830,6 +1832,7 @@ rules:
   /epochal-search/i: epochal-search
   /amle-sitecheck/i: amle-site-check
   /lastbotcapture/i: last-bot-capture
+  /cookierocksbot/i: cookie-rocks-bot
   # @todo
   /censysinspect/i: censysinspect
   /t3versionsbot/i: t3-versions-bot
@@ -2787,7 +2790,7 @@ rules:
   # @todo
   /nmap/i: nmap
   /itms/i: itms
-  /(?<![nr])ning/i: ning
+  /(?<![inr])ning/i: ning
   /nbot/i: nbot
   /helm/i: helm
   '/(?<![\.\b])php\b/i': php

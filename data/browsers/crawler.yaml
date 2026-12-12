@@ -2007,15 +2007,6 @@ sider-bot:
     search:
       - gochitchat\.ai
   engine: unknown
-claude-bot:
-  name: ClaudeBot
-  manufacturer: anthropic
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - Anthropic-Claude
-  engine: unknown
 hugging-face-bot:
   name: HuggingFaceBot
   manufacturer: hugging-face
@@ -3616,15 +3607,6 @@ backlink-check-bot:
     factory: null
     search: null
   engine: unknown
-claude-code:
-  name: 'Claude Code'
-  manufacturer: anthropic
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - claude-code
-  engine: unknown
 seznam-email-proxy:
   name: 'Seznam Email Proxy'
   manufacturer: seznam
@@ -4874,15 +4856,6 @@ kimi-bot:
     factory: \BrowserDetector\Version\VersionBuilderFactory
     search:
       - KimiBot
-  engine: unknown
-google-gemini-notebook:
-  name: 'Gemini Notebook'
-  manufacturer: google
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - Google-GeminiNotebook
   engine: unknown
 social-push-bot:
   name: SocialPushBot
@@ -17237,4 +17210,31 @@ overture-bot:
     factory: \BrowserDetector\Version\VersionBuilderFactory
     search:
       - OvertureBot
+  engine: unknown
+training-data-foundation-bot:
+  name: TrainingDataFoundationBot
+  manufacturer: hugging-face
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - TrainingDataFoundationBot
+  engine: unknown
+real-cyber-enricher:
+  name: RealCyber-enricher
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - RealCyber-enricher
+  engine: unknown
+cookie-rocks-bot:
+  name: CookieRocksBot
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - CookieRocksBot
   engine: unknown

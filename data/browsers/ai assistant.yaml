@@ -179,3 +179,21 @@ qualified-bot:
     search:
       - QualifiedBot
   engine: unknown
+claude-code:
+  name: 'Claude Code'
+  manufacturer: anthropic
+  type: 'ai assistant'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - claude-code
+  engine: unknown
+google-gemini-notebook:
+  name: 'Gemini Notebook'
+  manufacturer: google
+  type: 'ai assistant'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Google-GeminiNotebook
+  engine: unknown

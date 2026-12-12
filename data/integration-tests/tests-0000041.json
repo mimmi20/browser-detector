@@ -1,368 +1,6 @@
 [
   {
     "headers": {
-      "user-agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ChatGPT-User/1.0; +https://openai.com/bot"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ChatGPT-User/1.0; +https://openai.com/bot"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": null,
-        "marketingName": null,
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": false,
-          "size": null
-        },
-        "type": "unknown",
-        "ismobile": false,
-        "istv": false,
-        "dualOrientation": null,
-        "simCount": 0,
-        "bits": 0
-      },
-      "client": {
-        "name": "ChatGPT User Bot",
-        "modus": null,
-        "version": "1.0.0",
-        "manufacturer": "openai",
-        "type": "crawler",
-        "isbot": true,
-        "bits": 0
-      },
-      "os": {
-        "name": null,
-        "marketingName": null,
-        "version": null,
-        "manufacturer": "unknown",
-        "bits": 0
-      },
-      "engine": {
-        "name": "WebKit",
-        "version": "537.36.0",
-        "manufacturer": "apple"
-      }
-    }
-  },
-  {
-    "headers": {
-      "user-agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; OAI-SearchBot/1.0; +https://openai.com/searchbot"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; OAI-SearchBot/1.0; +https://openai.com/searchbot"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": null,
-        "marketingName": null,
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": false,
-          "size": null
-        },
-        "type": "unknown",
-        "ismobile": false,
-        "istv": false,
-        "dualOrientation": null,
-        "simCount": 0,
-        "bits": 0
-      },
-      "client": {
-        "name": "OAI-SearchBot",
-        "modus": null,
-        "version": "1.0.0",
-        "manufacturer": "openai",
-        "type": "search-bot",
-        "isbot": true,
-        "bits": 0
-      },
-      "os": {
-        "name": null,
-        "marketingName": null,
-        "version": null,
-        "manufacturer": "unknown",
-        "bits": 0
-      },
-      "engine": {
-        "name": "WebKit",
-        "version": "537.36.0",
-        "manufacturer": "apple"
-      }
-    }
-  },
-  {
-    "headers": {
-      "user-agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.2; +https://openai.com/gptbot)"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.2; +https://openai.com/gptbot)"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": null,
-        "marketingName": null,
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": false,
-          "size": null
-        },
-        "type": "unknown",
-        "ismobile": false,
-        "istv": false,
-        "dualOrientation": null,
-        "simCount": 0,
-        "bits": 0
-      },
-      "client": {
-        "name": "GPT Bot",
-        "modus": null,
-        "version": "1.2.0",
-        "manufacturer": "openai",
-        "type": "crawler",
-        "isbot": true,
-        "bits": 0
-      },
-      "os": {
-        "name": null,
-        "marketingName": null,
-        "version": null,
-        "manufacturer": "unknown",
-        "bits": 0
-      },
-      "engine": {
-        "name": "WebKit",
-        "version": "537.36.0",
-        "manufacturer": "apple"
-      }
-    }
-  },
-  {
-    "headers": {
-      "user-agent": "Mozilla/5.0 (compatible; OAI-SearchBot/1.3; +https://openai.com/searchbot)"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "Mozilla/5.0 (compatible; OAI-SearchBot/1.3; +https://openai.com/searchbot)"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": null,
-        "marketingName": null,
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": false,
-          "size": null
-        },
-        "type": "unknown",
-        "ismobile": false,
-        "istv": false,
-        "dualOrientation": null,
-        "simCount": 0,
-        "bits": 0
-      },
-      "client": {
-        "name": "OAI-SearchBot",
-        "modus": null,
-        "version": "1.3.0",
-        "manufacturer": "openai",
-        "type": "search-bot",
-        "isbot": true,
-        "bits": 0
-      },
-      "os": {
-        "name": null,
-        "marketingName": null,
-        "version": null,
-        "manufacturer": "unknown",
-        "bits": 0
-      },
-      "engine": {
-        "name": null,
-        "version": null,
-        "manufacturer": "unknown"
-      }
-    }
-  },
-  {
-    "headers": {
-      "sec-ch-ua-platform": "\"macOS\"",
-      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"Google Chrome\";v=\"145\", \"Chromium\";v=\"145\"",
-      "sec-ch-ua-mobile": "?0",
-      "user-agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ChatGPT-User/1.0; +https://openai.com/bot)"
-    },
-    "expected": {
-      "headers": {
-        "sec-ch-ua-platform": "\"macOS\"",
-        "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"Google Chrome\";v=\"145\", \"Chromium\";v=\"145\"",
-        "sec-ch-ua-mobile": "?0",
-        "user-agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ChatGPT-User/1.0; +https://openai.com/bot)"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": null,
-        "marketingName": null,
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": false,
-          "size": null
-        },
-        "type": "unknown",
-        "ismobile": false,
-        "istv": false,
-        "dualOrientation": null,
-        "simCount": 0,
-        "bits": 0
-      },
-      "client": {
-        "name": "ChatGPT User Bot",
-        "modus": null,
-        "version": "1.0.0",
-        "manufacturer": "openai",
-        "type": "crawler",
-        "isbot": true,
-        "bits": 0
-      },
-      "os": {
-        "name": "Mac OS X",
-        "marketingName": "Mac OS X",
-        "version": null,
-        "manufacturer": "apple",
-        "bits": 0
-      },
-      "engine": {
-        "name": "Blink",
-        "version": "145.0.0",
-        "manufacturer": "google"
-      }
-    }
-  },
-  {
-    "headers": {
-      "sec-ch-ua-platform": "\"Windows\"",
-      "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"Google Chrome\";v=\"145\", \"Chromium\";v=\"145\"",
-      "sec-ch-ua-mobile": "?0",
-      "user-agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ChatGPT-User/1.0; +https://openai.com/bot)"
-    },
-    "expected": {
-      "headers": {
-        "sec-ch-ua-platform": "\"Windows\"",
-        "sec-ch-ua": "\"Not:A-Brand\";v=\"99\", \"Google Chrome\";v=\"145\", \"Chromium\";v=\"145\"",
-        "sec-ch-ua-mobile": "?0",
-        "user-agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ChatGPT-User/1.0; +https://openai.com/bot)"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": null,
-        "marketingName": null,
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": false,
-          "size": null
-        },
-        "type": "unknown",
-        "ismobile": false,
-        "istv": false,
-        "dualOrientation": null,
-        "simCount": 0,
-        "bits": 0
-      },
-      "client": {
-        "name": "ChatGPT User Bot",
-        "modus": null,
-        "version": "1.0.0",
-        "manufacturer": "openai",
-        "type": "crawler",
-        "isbot": true,
-        "bits": 0
-      },
-      "os": {
-        "name": "Windows",
-        "marketingName": "Windows",
-        "version": null,
-        "manufacturer": "microsoft",
-        "bits": 0
-      },
-      "engine": {
-        "name": "Blink",
-        "version": "145.0.0",
-        "manufacturer": "google"
-      }
-    }
-  },
-  {
-    "headers": {
-      "user-agent": "Mozilla/5.0 (compatible; ChatGPT-User/1.0; +https://openai.com/bot)"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "Mozilla/5.0 (compatible; ChatGPT-User/1.0; +https://openai.com/bot)"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": null,
-        "marketingName": null,
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": false,
-          "size": null
-        },
-        "type": "unknown",
-        "ismobile": false,
-        "istv": false,
-        "dualOrientation": null,
-        "simCount": 0,
-        "bits": 0
-      },
-      "client": {
-        "name": "ChatGPT User Bot",
-        "modus": null,
-        "version": "1.0.0",
-        "manufacturer": "openai",
-        "type": "crawler",
-        "isbot": true,
-        "bits": 0
-      },
-      "os": {
-        "name": null,
-        "marketingName": null,
-        "version": null,
-        "manufacturer": "unknown",
-        "bits": 0
-      },
-      "engine": {
-        "name": null,
-        "version": null,
-        "manufacturer": "unknown"
-      }
-    }
-  },
-  {
-    "headers": {
       "user-agent": "Mozilla/5.0 (compatible; GPTBot/1.2; +https://openai.com/gptbot)"
     },
     "expected": {
@@ -492,56 +130,6 @@
         "name": "Java Standard Library",
         "modus": null,
         "version": "17.0.19",
-        "manufacturer": "oracle",
-        "type": "library",
-        "isbot": false,
-        "bits": 0
-      },
-      "os": {
-        "name": "JavaOS",
-        "marketingName": "JavaOS",
-        "version": null,
-        "manufacturer": "sun",
-        "bits": 0
-      },
-      "engine": {
-        "name": null,
-        "version": null,
-        "manufacturer": "unknown"
-      }
-    }
-  },
-  {
-    "headers": {
-      "user-agent": "${T(java.lang.System).properties}"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "${T(java.lang.System).properties}"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": null,
-        "marketingName": null,
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": false,
-          "size": null
-        },
-        "type": "unknown",
-        "ismobile": false,
-        "istv": false,
-        "dualOrientation": null,
-        "simCount": 0,
-        "bits": 0
-      },
-      "client": {
-        "name": "Java Standard Library",
-        "modus": null,
-        "version": null,
         "manufacturer": "oracle",
         "type": "library",
         "isbot": false,
@@ -1461,7 +1049,7 @@
         "modus": null,
         "version": "1.0.0",
         "manufacturer": "perplexity",
-        "type": "search-bot",
+        "type": "AI Search Crawler",
         "isbot": true,
         "bits": 0
       },
@@ -1561,7 +1149,7 @@
         "modus": null,
         "version": "1.0.0",
         "manufacturer": "perplexity",
-        "type": "search-bot",
+        "type": "AI Search Crawler",
         "isbot": true,
         "bits": 0
       },
@@ -1667,7 +1255,7 @@
         "modus": null,
         "version": "1.0.0",
         "manufacturer": "perplexity",
-        "type": "search-bot",
+        "type": "AI Search Crawler",
         "isbot": true,
         "bits": 0
       },
@@ -1917,7 +1505,7 @@
         "modus": null,
         "version": "1.0.0",
         "manufacturer": "poggio-labs",
-        "type": "crawler",
+        "type": "AI Assistant",
         "isbot": true,
         "bits": 0
       },
@@ -4733,7 +4321,7 @@
         "modus": null,
         "version": "1.0.0",
         "manufacturer": "su-sea",
-        "type": "search-bot",
+        "type": "AI Search Crawler",
         "isbot": true,
         "bits": 0
       },
@@ -4783,7 +4371,7 @@
         "modus": null,
         "version": "1.0.0",
         "manufacturer": "su-sea",
-        "type": "search-bot",
+        "type": "AI Search Crawler",
         "isbot": true,
         "bits": 0
       },
@@ -5083,6 +4671,406 @@
         "modus": null,
         "version": "0.8.0",
         "manufacturer": "timpi",
+        "type": "crawler",
+        "isbot": true,
+        "bits": 0
+      },
+      "os": {
+        "name": null,
+        "marketingName": null,
+        "version": null,
+        "manufacturer": "unknown",
+        "bits": 0
+      },
+      "engine": {
+        "name": null,
+        "version": null,
+        "manufacturer": "unknown"
+      }
+    }
+  },
+  {
+    "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; t3versionsBot/1.2; +https://www.t3versions.com/bot)"
+    },
+    "expected": {
+      "headers": {
+        "user-agent": "Mozilla/5.0 (compatible; t3versionsBot/1.2; +https://www.t3versions.com/bot)"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": null,
+        "marketingName": null,
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": false,
+          "size": null
+        },
+        "type": "unknown",
+        "ismobile": false,
+        "istv": false,
+        "dualOrientation": null,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "t3versionsBot",
+        "modus": null,
+        "version": "1.2.0",
+        "manufacturer": "torben hansen",
+        "type": "crawler",
+        "isbot": true,
+        "bits": 0
+      },
+      "os": {
+        "name": null,
+        "marketingName": null,
+        "version": null,
+        "manufacturer": "unknown",
+        "bits": 0
+      },
+      "engine": {
+        "name": null,
+        "version": null,
+        "manufacturer": "unknown"
+      }
+    }
+  },
+  {
+    "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; SEOkicks; +https://www.seokicks.de/robot.html)"
+    },
+    "expected": {
+      "headers": {
+        "user-agent": "Mozilla/5.0 (compatible; SEOkicks; +https://www.seokicks.de/robot.html)"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": null,
+        "marketingName": null,
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": false,
+          "size": null
+        },
+        "type": "unknown",
+        "ismobile": false,
+        "istv": false,
+        "dualOrientation": null,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "SEOkicks Robot",
+        "modus": null,
+        "version": null,
+        "manufacturer": "torsten-rueckert",
+        "type": "crawler",
+        "isbot": true,
+        "bits": 0
+      },
+      "os": {
+        "name": null,
+        "marketingName": null,
+        "version": null,
+        "manufacturer": "unknown",
+        "bits": 0
+      },
+      "engine": {
+        "name": null,
+        "version": null,
+        "manufacturer": "unknown"
+      }
+    }
+  },
+  {
+    "headers": {
+      "user-agent": "Twitterbot/1.0"
+    },
+    "expected": {
+      "headers": {
+        "user-agent": "Twitterbot/1.0"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": null,
+        "marketingName": null,
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": false,
+          "size": null
+        },
+        "type": "unknown",
+        "ismobile": false,
+        "istv": false,
+        "dualOrientation": null,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "Twitterbot",
+        "modus": null,
+        "version": "1.0.0",
+        "manufacturer": "twitter",
+        "type": "social-media-agent",
+        "isbot": true,
+        "bits": 0
+      },
+      "os": {
+        "name": null,
+        "marketingName": null,
+        "version": null,
+        "manufacturer": "unknown",
+        "bits": 0
+      },
+      "engine": {
+        "name": null,
+        "version": null,
+        "manufacturer": "unknown"
+      }
+    }
+  },
+  {
+    "headers": {
+      "user-agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Twitterbot/1.0)"
+    },
+    "expected": {
+      "headers": {
+        "user-agent": "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Twitterbot/1.0)"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": null,
+        "marketingName": null,
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": false,
+          "size": null
+        },
+        "type": "unknown",
+        "ismobile": false,
+        "istv": false,
+        "dualOrientation": null,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "Twitterbot",
+        "modus": null,
+        "version": "1.0.0",
+        "manufacturer": "twitter",
+        "type": "social-media-agent",
+        "isbot": true,
+        "bits": 0
+      },
+      "os": {
+        "name": null,
+        "marketingName": null,
+        "version": null,
+        "manufacturer": "unknown",
+        "bits": 0
+      },
+      "engine": {
+        "name": "WebKit",
+        "version": "537.36.0",
+        "manufacturer": "apple"
+      }
+    }
+  },
+  {
+    "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; RecruitflowImpressumBot/1.0; +reference-only)"
+    },
+    "expected": {
+      "headers": {
+        "user-agent": "Mozilla/5.0 (compatible; RecruitflowImpressumBot/1.0; +reference-only)"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": null,
+        "marketingName": null,
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": false,
+          "size": null
+        },
+        "type": "unknown",
+        "ismobile": false,
+        "istv": false,
+        "dualOrientation": null,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "uMBot",
+        "modus": null,
+        "version": null,
+        "manufacturer": "ubermetrics-technologies",
+        "type": "crawler",
+        "isbot": true,
+        "bits": 0
+      },
+      "os": {
+        "name": null,
+        "marketingName": null,
+        "version": null,
+        "manufacturer": "unknown",
+        "bits": 0
+      },
+      "engine": {
+        "name": null,
+        "version": null,
+        "manufacturer": "unknown"
+      }
+    }
+  },
+  {
+    "headers": {
+      "user-agent": "git/2.34.1"
+    },
+    "expected": {
+      "headers": {
+        "user-agent": "git/2.34.1"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": null,
+        "marketingName": null,
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": false,
+          "size": null
+        },
+        "type": "unknown",
+        "ismobile": false,
+        "istv": false,
+        "dualOrientation": null,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "Git",
+        "modus": null,
+        "version": "2.34.1",
+        "manufacturer": "unknown",
+        "type": "application",
+        "isbot": false,
+        "bits": 0
+      },
+      "os": {
+        "name": null,
+        "marketingName": null,
+        "version": null,
+        "manufacturer": "unknown",
+        "bits": 0
+      },
+      "engine": {
+        "name": null,
+        "version": null,
+        "manufacturer": "unknown"
+      }
+    }
+  },
+  {
+    "headers": {
+      "user-agent": "git/2.53.0"
+    },
+    "expected": {
+      "headers": {
+        "user-agent": "git/2.53.0"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": null,
+        "marketingName": null,
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": false,
+          "size": null
+        },
+        "type": "unknown",
+        "ismobile": false,
+        "istv": false,
+        "dualOrientation": null,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "Git",
+        "modus": null,
+        "version": "2.53.0",
+        "manufacturer": "unknown",
+        "type": "application",
+        "isbot": false,
+        "bits": 0
+      },
+      "os": {
+        "name": null,
+        "marketingName": null,
+        "version": null,
+        "manufacturer": "unknown",
+        "bits": 0
+      },
+      "engine": {
+        "name": null,
+        "version": null,
+        "manufacturer": "unknown"
+      }
+    }
+  },
+  {
+    "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; ResearchBot/0.7)"
+    },
+    "expected": {
+      "headers": {
+        "user-agent": "Mozilla/5.0 (compatible; ResearchBot/0.7)"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": null,
+        "marketingName": null,
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": false,
+          "size": null
+        },
+        "type": "unknown",
+        "ismobile": false,
+        "istv": false,
+        "dualOrientation": null,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "ResearchBot",
+        "modus": null,
+        "version": "0.7.0",
+        "manufacturer": "unknown",
         "type": "crawler",
         "isbot": true,
         "bits": 0
