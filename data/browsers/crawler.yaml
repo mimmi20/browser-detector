@@ -1008,15 +1008,6 @@ shap-bot:
     search:
       - ShapBot
   engine: unknown
-perplexity-user:
-  name: 'Perplexity User'
-  manufacturer: perplexity
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - Perplexity-User
-  engine: unknown
 wpmu-dev:
   name: 'WPMU DEV'
   manufacturer: incsub
@@ -5254,15 +5245,6 @@ dieanalysten-adresspruefung:
     factory: \BrowserDetector\Version\VersionBuilderFactory
     search:
       - 9bot
-  engine: unknown
-isonai-user:
-  name: 'IsonAI-User'
-  manufacturer: epithre
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - 'IsonAI-User'
   engine: unknown
 sender-bot:
   name: SenderBot
@@ -17237,4 +17219,13 @@ cookie-rocks-bot:
     factory: \BrowserDetector\Version\VersionBuilderFactory
     search:
       - CookieRocksBot
+  engine: unknown
+web-index-bot:
+  name: WebIndexBot
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - WebIndexBot
   engine: unknown

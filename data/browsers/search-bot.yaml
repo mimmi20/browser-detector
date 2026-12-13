@@ -1691,12 +1691,3 @@ goguides-discovery-bot:
     search:
       - GoGuidesDiscoveryBot
   engine: unknown
-claude-searchbot:
-  name: Claude-SearchBot
-  manufacturer: anthropic
-  type: search-bot
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - Claude-SearchBot
-  engine: unknown

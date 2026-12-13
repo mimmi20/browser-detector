@@ -197,3 +197,21 @@ google-gemini-notebook:
     search:
       - Google-GeminiNotebook
   engine: unknown
+perplexity-user:
+  name: 'Perplexity User'
+  manufacturer: perplexity
+  type: 'ai assistant'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Perplexity-User
+  engine: unknown
+isonai-user:
+  name: 'IsonAI-User'
+  manufacturer: epithre
+  type: 'ai assistant'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - 'IsonAI-User'
+  engine: unknown

@@ -147,6 +147,7 @@ final class PlatformParserTest extends TestCase
                 Os::android,
             ],
             'android fban split over lines' => ["Mozilla/5.0 [FBAN/FB4A;FBAV/1.0;]\n[FBSV/12;]", Os::unknown],
+            'ios:' => ["com.zimride.instant:iOS:26.5.2:2025.52.3.27469958", Os::ios],
         ];
     }
 

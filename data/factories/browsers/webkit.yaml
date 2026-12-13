@@ -508,6 +508,8 @@ rules:
   /oupenghd/i: 'oupeng hd browser'
   '/citrix(?:receiver| workspace| viewer)|cwawebview|cwa\//i': citrix-workspace
   /oupeng|com\.oupeng\.browser/i: 'oupeng browser'
+  '/uc ?browser|ucmobile/i': ucbrowser
+  /com\.zimride\.instant/i: lyft-app
   /amazonmusic|^harley/i: amazon-music
   /rcappmobile/i: ring-central-app
   /dogtorance/i: dogtorance-app

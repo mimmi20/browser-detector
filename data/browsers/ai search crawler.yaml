@@ -134,3 +134,12 @@ go-guides-crawler:
     search:
       - GoGuidesCrawler
   engine: unknown
+claude-searchbot:
+  name: Claude-SearchBot
+  manufacturer: anthropic
+  type: 'ai search crawler'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Claude-SearchBot
+  engine: unknown

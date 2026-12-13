@@ -406,6 +406,7 @@ final readonly class Headers
                         case 'meta-webindexer':
                         case 'safari':
                         case 'oai-searchbot':
+                        case 'barrierefrei-finder-bot':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 

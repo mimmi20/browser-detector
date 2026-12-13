@@ -255,7 +255,7 @@ final readonly class PlatformParser implements PlatformParserInterface
             '/nuttx/i' => Os::nuttX,
             '/darwin[;\/\.\- ]/i' => Os::macintosh,
             '/tvOS[;\/\.\- ]/' => Os::tvos,
-            '/(?<![a-z])ios[;\/\.\- ]/i' => Os::ios,
+            '/(?<![a-z])ios[:;\/\.\- ]/i' => Os::ios,
         ];
 
         foreach ($regexes as $regex => $os) {
