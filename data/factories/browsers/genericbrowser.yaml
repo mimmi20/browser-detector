@@ -1060,8 +1060,9 @@ rules:
   /samsung-agent/i: 'samsung agent'
   /tenfourfox/i: tenfourfox
   '/(?<![_p])aol(?!tv)/i': 'aol explorer'
+  /wannabot/i: wanna-bot
+  /abrowse(?!r)/i: abrowse
   '/pale ?moon/i': palemoon
-  /abrowse/i: abrowse
   /oregano/i: oregano
   /charon/i: charon
   /antfresco/i: 'ant fresco'
@@ -1778,6 +1779,7 @@ rules:
   /mira-onboarding/i: mira-onboarding
   /domainextractor/i: domain-extractor
   /tenable_wasscan/i: tenable-asm
+  /thumbshots-?bot/i: thumbshotsbot
   # @todo
   /vexelsearchbot/i: vexel-search-bot
   /awariosmartbot/i: awario-smart-bot
@@ -2312,7 +2314,7 @@ rules:
   /konturbot/i: konturbot
   /entferbot/i: entfer-bot
   /gowikibot/i: gowiki-bot
-  /claudebot/i: claudebot
+  /claudebot/i: claude-bot
   /wevikabot/i: wevika-bot
   /builtwith/i: built-with-crawler
   /gitfinder/i: git-finder

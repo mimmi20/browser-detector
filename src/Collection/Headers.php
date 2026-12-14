@@ -522,7 +522,7 @@ final readonly class Headers
                         case 'headline bot':
                         case 'hanalei-bot':
                         case 'statistik-hessen':
-                        case 'claudebot':
+                        case 'claude-bot':
                         case 'meta-external-agent':
                         case 'abeval-bot':
                         case 'petalbot':

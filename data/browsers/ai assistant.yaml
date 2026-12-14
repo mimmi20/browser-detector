@@ -79,15 +79,6 @@ big-sur-ai-bot:
     search:
       - bigsur\.ai
   engine: unknown
-claudebot:
-  name: ClaudeBot
-  manufacturer: anthropic
-  type: 'ai assistant'
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - ClaudeBot
-  engine: unknown
 amzn-user:
   name: Amzn-User
   manufacturer: amazon

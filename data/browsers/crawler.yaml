@@ -8080,8 +8080,9 @@ thumbshotsbot:
   manufacturer: unknown
   type: crawler
   version:
-    class: null
-    search: null
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Thumbshots-Bot
   engine: unknown
 httpclient:
   name: httpclient
@@ -17228,4 +17229,13 @@ web-index-bot:
     factory: \BrowserDetector\Version\VersionBuilderFactory
     search:
       - WebIndexBot
+  engine: unknown
+wanna-bot:
+  name: WannaBot
+  manufacturer: web-arbyte
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - WannaBot
   engine: unknown
