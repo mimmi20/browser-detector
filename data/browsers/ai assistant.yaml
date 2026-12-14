@@ -206,3 +206,12 @@ isonai-user:
     search:
       - 'IsonAI-User'
   engine: unknown
+claude-user:
+  name: Claude-User
+  manufacturer: anthropic
+  type: 'ai assistant'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Claude-User
+  engine: unknown

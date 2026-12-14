@@ -6,4 +6,5 @@ claude-bot:
     factory: \BrowserDetector\Version\VersionBuilderFactory
     search:
       - Anthropic-Claude
+      - ClaudeBot
   engine: unknown

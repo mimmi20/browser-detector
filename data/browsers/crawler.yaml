@@ -2079,15 +2079,6 @@ ai2bot:
     search:
       - Ai2Bot
   engine: unknown
-claude-user:
-  name: Claude-User
-  manufacturer: anthropic
-  type: crawler
-  version:
-    factory: \BrowserDetector\Version\VersionBuilderFactory
-    search:
-      - Claude-User
-  engine: unknown
 seranking-backlinks-bot:
   name: SERankingBacklinksBot
   manufacturer: ser-acquisition
