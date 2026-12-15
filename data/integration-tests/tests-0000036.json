@@ -1,356 +1,6 @@
 [
   {
     "headers": {
-      "user-agent": "Apache-HttpClient/4.5.12 (Java/1.8.0_472)"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "Apache-HttpClient/4.5.12 (Java/1.8.0_472)"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": null,
-        "marketingName": null,
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": false,
-          "size": null
-        },
-        "type": "unknown",
-        "ismobile": false,
-        "istv": false,
-        "dualOrientation": null,
-        "simCount": 0,
-        "bits": 0
-      },
-      "client": {
-        "name": "Apache HTTP Client",
-        "modus": null,
-        "version": "4.5.12",
-        "manufacturer": "apache",
-        "type": "library",
-        "isbot": false,
-        "bits": 0
-      },
-      "os": {
-        "name": "JavaOS",
-        "marketingName": "JavaOS",
-        "version": null,
-        "manufacturer": "sun",
-        "bits": 0
-      },
-      "engine": {
-        "name": null,
-        "version": null,
-        "manufacturer": "unknown"
-      }
-    }
-  },
-  {
-    "headers": {
-      "user-agent": "Apache-HttpClient/5.3.1 (Java/25.0.3)"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "Apache-HttpClient/5.3.1 (Java/25.0.3)"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": null,
-        "marketingName": null,
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": false,
-          "size": null
-        },
-        "type": "unknown",
-        "ismobile": false,
-        "istv": false,
-        "dualOrientation": null,
-        "simCount": 0,
-        "bits": 0
-      },
-      "client": {
-        "name": "Apache HTTP Client",
-        "modus": null,
-        "version": "5.3.1",
-        "manufacturer": "apache",
-        "type": "library",
-        "isbot": false,
-        "bits": 0
-      },
-      "os": {
-        "name": "JavaOS",
-        "marketingName": "JavaOS",
-        "version": null,
-        "manufacturer": "sun",
-        "bits": 0
-      },
-      "engine": {
-        "name": null,
-        "version": null,
-        "manufacturer": "unknown"
-      }
-    }
-  },
-  {
-    "headers": {
-      "user-agent": "Apache-HttpClient/4.5.9 (Java/1.8.0_502)"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "Apache-HttpClient/4.5.9 (Java/1.8.0_502)"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": null,
-        "marketingName": null,
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": false,
-          "size": null
-        },
-        "type": "unknown",
-        "ismobile": false,
-        "istv": false,
-        "dualOrientation": null,
-        "simCount": 0,
-        "bits": 0
-      },
-      "client": {
-        "name": "Apache HTTP Client",
-        "modus": null,
-        "version": "4.5.9",
-        "manufacturer": "apache",
-        "type": "library",
-        "isbot": false,
-        "bits": 0
-      },
-      "os": {
-        "name": "JavaOS",
-        "marketingName": "JavaOS",
-        "version": null,
-        "manufacturer": "sun",
-        "bits": 0
-      },
-      "engine": {
-        "name": null,
-        "version": null,
-        "manufacturer": "unknown"
-      }
-    }
-  },
-  {
-    "headers": {
-      "user-agent": "Apache-HttpClient/5.4.3 (Java/21.0.11)"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "Apache-HttpClient/5.4.3 (Java/21.0.11)"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": null,
-        "marketingName": null,
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": false,
-          "size": null
-        },
-        "type": "unknown",
-        "ismobile": false,
-        "istv": false,
-        "dualOrientation": null,
-        "simCount": 0,
-        "bits": 0
-      },
-      "client": {
-        "name": "Apache HTTP Client",
-        "modus": null,
-        "version": "5.4.3",
-        "manufacturer": "apache",
-        "type": "library",
-        "isbot": false,
-        "bits": 0
-      },
-      "os": {
-        "name": "JavaOS",
-        "marketingName": "JavaOS",
-        "version": null,
-        "manufacturer": "sun",
-        "bits": 0
-      },
-      "engine": {
-        "name": null,
-        "version": null,
-        "manufacturer": "unknown"
-      }
-    }
-  },
-  {
-    "headers": {
-      "user-agent": "Apache-HttpClient/4.5.14 (Java/25.0.4)"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "Apache-HttpClient/4.5.14 (Java/25.0.4)"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": null,
-        "marketingName": null,
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": false,
-          "size": null
-        },
-        "type": "unknown",
-        "ismobile": false,
-        "istv": false,
-        "dualOrientation": null,
-        "simCount": 0,
-        "bits": 0
-      },
-      "client": {
-        "name": "Apache HTTP Client",
-        "modus": null,
-        "version": "4.5.14",
-        "manufacturer": "apache",
-        "type": "library",
-        "isbot": false,
-        "bits": 0
-      },
-      "os": {
-        "name": "JavaOS",
-        "marketingName": "JavaOS",
-        "version": null,
-        "manufacturer": "sun",
-        "bits": 0
-      },
-      "engine": {
-        "name": null,
-        "version": null,
-        "manufacturer": "unknown"
-      }
-    }
-  },
-  {
-    "headers": {
-      "user-agent": "Apache-HttpClient/4.5.9 (Java/1.8.0_504)"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "Apache-HttpClient/4.5.9 (Java/1.8.0_504)"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": null,
-        "marketingName": null,
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": false,
-          "size": null
-        },
-        "type": "unknown",
-        "ismobile": false,
-        "istv": false,
-        "dualOrientation": null,
-        "simCount": 0,
-        "bits": 0
-      },
-      "client": {
-        "name": "Apache HTTP Client",
-        "modus": null,
-        "version": "4.5.9",
-        "manufacturer": "apache",
-        "type": "library",
-        "isbot": false,
-        "bits": 0
-      },
-      "os": {
-        "name": "JavaOS",
-        "marketingName": "JavaOS",
-        "version": null,
-        "manufacturer": "sun",
-        "bits": 0
-      },
-      "engine": {
-        "name": null,
-        "version": null,
-        "manufacturer": "unknown"
-      }
-    }
-  },
-  {
-    "headers": {
-      "user-agent": "Apache-HttpClient/5.3.1 (Java/25.0.4)"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "Apache-HttpClient/5.3.1 (Java/25.0.4)"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": null,
-        "marketingName": null,
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": false,
-          "size": null
-        },
-        "type": "unknown",
-        "ismobile": false,
-        "istv": false,
-        "dualOrientation": null,
-        "simCount": 0,
-        "bits": 0
-      },
-      "client": {
-        "name": "Apache HTTP Client",
-        "modus": null,
-        "version": "5.3.1",
-        "manufacturer": "apache",
-        "type": "library",
-        "isbot": false,
-        "bits": 0
-      },
-      "os": {
-        "name": "JavaOS",
-        "marketingName": "JavaOS",
-        "version": null,
-        "manufacturer": "sun",
-        "bits": 0
-      },
-      "engine": {
-        "name": null,
-        "version": null,
-        "manufacturer": "unknown"
-      }
-    }
-  },
-  {
-    "headers": {
       "user-agent": "Apache-HttpClient/4.5.13 (Java/11.0.32)"
     },
     "expected": {
@@ -931,7 +581,7 @@
         "modus": null,
         "version": "0.1.0",
         "manufacturer": "apple",
-        "type": "search-bot",
+        "type": "AI Search Crawler",
         "isbot": true,
         "bits": 0
       },
@@ -3131,7 +2781,7 @@
         "modus": null,
         "version": "1.2.0",
         "manufacturer": "duck-duck-go",
-        "type": "crawler",
+        "type": "AI Assistant",
         "isbot": true,
         "bits": 0
       },
@@ -3187,7 +2837,7 @@
         "modus": null,
         "version": "1.2.0",
         "manufacturer": "duck-duck-go",
-        "type": "crawler",
+        "type": "AI Assistant",
         "isbot": true,
         "bits": 0
       },
@@ -5085,6 +4735,386 @@
       "engine": {
         "name": "Blink",
         "version": "145.0.0",
+        "manufacturer": "google"
+      }
+    }
+  },
+  {
+    "headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "sec-ch-ua": "\"Not(A:Brand\";v=\"8\", \"Chromium\";v=\"144\", \"Google Chrome\";v=\"144\"",
+      "sec-ch-ua-mobile": "?0",
+      "user-agent": "Mozilla/5.0 (compatible; SenderBot/1.0; Sender Online Marketing GmbH; +https://sender-marketing.de/bot)"
+    },
+    "expected": {
+      "headers": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "sec-ch-ua": "\"Not(A:Brand\";v=\"8\", \"Chromium\";v=\"144\", \"Google Chrome\";v=\"144\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (compatible; SenderBot/1.0; Sender Online Marketing GmbH; +https://sender-marketing.de/bot)"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": null,
+        "marketingName": null,
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": false,
+          "size": null
+        },
+        "type": "unknown",
+        "ismobile": false,
+        "istv": false,
+        "dualOrientation": null,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "SenderBot",
+        "modus": null,
+        "version": "1.0.0",
+        "manufacturer": "sender-online-marketing",
+        "type": "crawler",
+        "isbot": true,
+        "bits": 0
+      },
+      "os": {
+        "name": "Windows",
+        "marketingName": "Windows",
+        "version": null,
+        "manufacturer": "microsoft",
+        "bits": 0
+      },
+      "engine": {
+        "name": "Blink",
+        "version": "144.0.0",
+        "manufacturer": "google"
+      }
+    }
+  },
+  {
+    "headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "sec-ch-ua": "\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"",
+      "sec-ch-ua-mobile": "?0",
+      "user-agent": "Mozilla/5.0 (compatible; SenderBot/1.0; Sender Online Marketing GmbH; +https://sender-marketing.de/bot)"
+    },
+    "expected": {
+      "headers": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "sec-ch-ua": "\"Chromium\";v=\"146\", \"Not-A.Brand\";v=\"24\", \"Google Chrome\";v=\"146\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (compatible; SenderBot/1.0; Sender Online Marketing GmbH; +https://sender-marketing.de/bot)"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": null,
+        "marketingName": null,
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": false,
+          "size": null
+        },
+        "type": "unknown",
+        "ismobile": false,
+        "istv": false,
+        "dualOrientation": null,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "SenderBot",
+        "modus": null,
+        "version": "1.0.0",
+        "manufacturer": "sender-online-marketing",
+        "type": "crawler",
+        "isbot": true,
+        "bits": 0
+      },
+      "os": {
+        "name": "Windows",
+        "marketingName": "Windows",
+        "version": null,
+        "manufacturer": "microsoft",
+        "bits": 0
+      },
+      "engine": {
+        "name": "Blink",
+        "version": "146.0.0",
+        "manufacturer": "google"
+      }
+    }
+  },
+  {
+    "headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "sec-ch-ua": "\"Chromium\";v=\"148\", \"HeadlessChrome\";v=\"148\", \"Not/A)Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "user-agent": "SaferPageCrawler/0.3 (+https://saferpage.de/bot; schedules passive German-content website checks; report examples: https://saferpage.de/tests; kostenloser Report: https://saferpage.de/geld.de)"
+    },
+    "expected": {
+      "headers": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "sec-ch-ua": "\"Chromium\";v=\"148\", \"HeadlessChrome\";v=\"148\", \"Not/A)Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "SaferPageCrawler/0.3 (+https://saferpage.de/bot; schedules passive German-content website checks; report examples: https://saferpage.de/tests; kostenloser Report: https://saferpage.de/geld.de)"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": null,
+        "marketingName": null,
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": false,
+          "size": null
+        },
+        "type": "unknown",
+        "ismobile": false,
+        "istv": false,
+        "dualOrientation": null,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "Headless Chrome",
+        "modus": null,
+        "version": "148.0.0",
+        "manufacturer": "google",
+        "type": "browser",
+        "isbot": false,
+        "bits": 0
+      },
+      "os": {
+        "name": "Windows",
+        "marketingName": "Windows",
+        "version": null,
+        "manufacturer": "microsoft",
+        "bits": 0
+      },
+      "engine": {
+        "name": "Blink",
+        "version": "148.0.0",
+        "manufacturer": "google"
+      }
+    }
+  },
+  {
+    "headers": {
+      "sec-ch-ua-platform": "\"Windows\"",
+      "sec-ch-ua": "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"",
+      "sec-ch-ua-mobile": "?0",
+      "user-agent": "Mozilla/5.0 (compatible; SenderBot/1.0; Sender Online Marketing GmbH; +https://sender-marketing.de/bot)"
+    },
+    "expected": {
+      "headers": {
+        "sec-ch-ua-platform": "\"Windows\"",
+        "sec-ch-ua": "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (compatible; SenderBot/1.0; Sender Online Marketing GmbH; +https://sender-marketing.de/bot)"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": null,
+        "marketingName": null,
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": false,
+          "size": null
+        },
+        "type": "unknown",
+        "ismobile": false,
+        "istv": false,
+        "dualOrientation": null,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "SenderBot",
+        "modus": null,
+        "version": "1.0.0",
+        "manufacturer": "sender-online-marketing",
+        "type": "crawler",
+        "isbot": true,
+        "bits": 0
+      },
+      "os": {
+        "name": "Windows",
+        "marketingName": "Windows",
+        "version": null,
+        "manufacturer": "microsoft",
+        "bits": 0
+      },
+      "engine": {
+        "name": "Blink",
+        "version": "143.0.0",
+        "manufacturer": "google"
+      }
+    }
+  },
+  {
+    "headers": {
+      "sec-ch-ua-platform": "\"macOS\"",
+      "sec-ch-ua": "\"Not(A:Brand\";v=\"8\", \"Chromium\";v=\"144\", \"Google Chrome\";v=\"144\"",
+      "sec-ch-ua-mobile": "?0",
+      "user-agent": "Mozilla/5.0 (compatible; SenderBot/1.0; Sender Online Marketing GmbH; +https://sender-marketing.de/bot)"
+    },
+    "expected": {
+      "headers": {
+        "sec-ch-ua-platform": "\"macOS\"",
+        "sec-ch-ua": "\"Not(A:Brand\";v=\"8\", \"Chromium\";v=\"144\", \"Google Chrome\";v=\"144\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (compatible; SenderBot/1.0; Sender Online Marketing GmbH; +https://sender-marketing.de/bot)"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": null,
+        "marketingName": null,
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": false,
+          "size": null
+        },
+        "type": "unknown",
+        "ismobile": false,
+        "istv": false,
+        "dualOrientation": null,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "SenderBot",
+        "modus": null,
+        "version": "1.0.0",
+        "manufacturer": "sender-online-marketing",
+        "type": "crawler",
+        "isbot": true,
+        "bits": 0
+      },
+      "os": {
+        "name": "Mac OS X",
+        "marketingName": "Mac OS X",
+        "version": null,
+        "manufacturer": "apple",
+        "bits": 0
+      },
+      "engine": {
+        "name": "Blink",
+        "version": "144.0.0",
+        "manufacturer": "google"
+      }
+    }
+  },
+  {
+    "headers": {
+      "user-agent": "Mozilla/5.0 AppleWebKit/537.36 Chrome/137 Safari/537.36"
+    },
+    "expected": {
+      "headers": {
+        "user-agent": "Mozilla/5.0 AppleWebKit/537.36 Chrome/137 Safari/537.36"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": null,
+        "marketingName": null,
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": false,
+          "size": null
+        },
+        "type": "unknown",
+        "ismobile": false,
+        "istv": false,
+        "dualOrientation": null,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "Chrome",
+        "modus": null,
+        "version": "137.0.0",
+        "manufacturer": "google",
+        "type": "browser",
+        "isbot": false,
+        "bits": 0
+      },
+      "os": {
+        "name": null,
+        "marketingName": null,
+        "version": null,
+        "manufacturer": "unknown",
+        "bits": 0
+      },
+      "engine": {
+        "name": "Blink",
+        "version": "137.0.0",
+        "manufacturer": "google"
+      }
+    }
+  },
+  {
+    "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; SectorBot/1.0; +https://serdartorun.dev/bot) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
+    },
+    "expected": {
+      "headers": {
+        "user-agent": "Mozilla/5.0 (compatible; SectorBot/1.0; +https://serdartorun.dev/bot) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": null,
+        "marketingName": null,
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": false,
+          "size": null
+        },
+        "type": "unknown",
+        "ismobile": false,
+        "istv": false,
+        "dualOrientation": null,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "SectorBot",
+        "modus": null,
+        "version": "1.0.0",
+        "manufacturer": "serdartorun",
+        "type": "crawler",
+        "isbot": true,
+        "bits": 0
+      },
+      "os": {
+        "name": null,
+        "marketingName": null,
+        "version": null,
+        "manufacturer": "unknown",
+        "bits": 0
+      },
+      "engine": {
+        "name": "Blink",
+        "version": "124.0.0",
         "manufacturer": "google"
       }
     }

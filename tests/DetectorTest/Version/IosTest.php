@@ -283,6 +283,10 @@ final class IosTest extends TestCase
                 'com.apple.WebKit.Networking/8616.2.9.10.11 CFNetwork/1485 Darwin/27.0.0',
                 '27.0.0',
             ],
+            [
+                'com.zimride.instant:iOS:26.5.2:2025.52.3.27469958',
+                '26.5.2',
+            ],
         ];
     }
 

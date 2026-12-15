@@ -1,356 +1,6 @@
 [
   {
     "headers": {
-      "user-agent": "Mozilla/5.0 (Android 17; Mobile; rv:133.0) Gecko/133.0 Firefox/133.0"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "Mozilla/5.0 (Android 17; Mobile; rv:133.0) Gecko/133.0 Firefox/133.0"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": "general Mobile Phone",
-        "marketingName": "general Mobile Phone",
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": true,
-          "size": null
-        },
-        "type": "smartphone",
-        "ismobile": true,
-        "istv": false,
-        "dualOrientation": true,
-        "simCount": 1,
-        "bits": 0
-      },
-      "client": {
-        "name": "Firefox",
-        "modus": null,
-        "version": "133.0.0",
-        "manufacturer": "mozilla-foundation",
-        "type": "browser",
-        "isbot": false,
-        "bits": 0
-      },
-      "os": {
-        "name": "Android",
-        "marketingName": "Android",
-        "version": "17.0.0",
-        "manufacturer": "google",
-        "bits": 0
-      },
-      "engine": {
-        "name": "Gecko",
-        "version": "133.0.0",
-        "manufacturer": "mozilla"
-      }
-    }
-  },
-  {
-    "headers": {
-      "user-agent": "Mozilla/5.0 (Android 12.1; Mobile; rv:33.0) Gecko/33.0 Firefox/33.0"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "Mozilla/5.0 (Android 12.1; Mobile; rv:33.0) Gecko/33.0 Firefox/33.0"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": "general Mobile Phone",
-        "marketingName": "general Mobile Phone",
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": true,
-          "size": null
-        },
-        "type": "smartphone",
-        "ismobile": true,
-        "istv": false,
-        "dualOrientation": true,
-        "simCount": 1,
-        "bits": 0
-      },
-      "client": {
-        "name": "Firefox",
-        "modus": null,
-        "version": "33.0.0",
-        "manufacturer": "mozilla-foundation",
-        "type": "browser",
-        "isbot": false,
-        "bits": 0
-      },
-      "os": {
-        "name": "Android",
-        "marketingName": "Android",
-        "version": "12.1.0",
-        "manufacturer": "google",
-        "bits": 0
-      },
-      "engine": {
-        "name": "Gecko",
-        "version": "33.0.0",
-        "manufacturer": "mozilla"
-      }
-    }
-  },
-  {
-    "headers": {
-      "user-agent": "Mozilla/5.0 (Android 13; Mobile; rv:154.0) Gecko/154.0 Firefox/154.0"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "Mozilla/5.0 (Android 13; Mobile; rv:154.0) Gecko/154.0 Firefox/154.0"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": "general Mobile Phone",
-        "marketingName": "general Mobile Phone",
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": true,
-          "size": null
-        },
-        "type": "smartphone",
-        "ismobile": true,
-        "istv": false,
-        "dualOrientation": true,
-        "simCount": 1,
-        "bits": 0
-      },
-      "client": {
-        "name": "Firefox",
-        "modus": null,
-        "version": "154.0.0",
-        "manufacturer": "mozilla-foundation",
-        "type": "browser",
-        "isbot": false,
-        "bits": 0
-      },
-      "os": {
-        "name": "Android",
-        "marketingName": "Android",
-        "version": "13.0.0",
-        "manufacturer": "google",
-        "bits": 0
-      },
-      "engine": {
-        "name": "Gecko",
-        "version": "154.0.0",
-        "manufacturer": "mozilla"
-      }
-    }
-  },
-  {
-    "headers": {
-      "user-agent": "Mozilla/5.0 (Android 15; Mobile; rv:154.0) Gecko/154.0 Firefox/154.0"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "Mozilla/5.0 (Android 15; Mobile; rv:154.0) Gecko/154.0 Firefox/154.0"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": "general Mobile Phone",
-        "marketingName": "general Mobile Phone",
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": true,
-          "size": null
-        },
-        "type": "smartphone",
-        "ismobile": true,
-        "istv": false,
-        "dualOrientation": true,
-        "simCount": 1,
-        "bits": 0
-      },
-      "client": {
-        "name": "Firefox",
-        "modus": null,
-        "version": "154.0.0",
-        "manufacturer": "mozilla-foundation",
-        "type": "browser",
-        "isbot": false,
-        "bits": 0
-      },
-      "os": {
-        "name": "Android",
-        "marketingName": "Android",
-        "version": "15.0.0",
-        "manufacturer": "google",
-        "bits": 0
-      },
-      "engine": {
-        "name": "Gecko",
-        "version": "154.0.0",
-        "manufacturer": "mozilla"
-      }
-    }
-  },
-  {
-    "headers": {
-      "user-agent": "Mozilla/5.0 (Android 15; Mobile; rv:156.0) Gecko/156.0 Firefox/156.0"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "Mozilla/5.0 (Android 15; Mobile; rv:156.0) Gecko/156.0 Firefox/156.0"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": "general Mobile Phone",
-        "marketingName": "general Mobile Phone",
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": true,
-          "size": null
-        },
-        "type": "smartphone",
-        "ismobile": true,
-        "istv": false,
-        "dualOrientation": true,
-        "simCount": 1,
-        "bits": 0
-      },
-      "client": {
-        "name": "Firefox",
-        "modus": null,
-        "version": "156.0.0",
-        "manufacturer": "mozilla-foundation",
-        "type": "browser",
-        "isbot": false,
-        "bits": 0
-      },
-      "os": {
-        "name": "Android",
-        "marketingName": "Android",
-        "version": "15.0.0",
-        "manufacturer": "google",
-        "bits": 0
-      },
-      "engine": {
-        "name": "Gecko",
-        "version": "156.0.0",
-        "manufacturer": "mozilla"
-      }
-    }
-  },
-  {
-    "headers": {
-      "user-agent": "Mozilla/5.0 (Android 10; Mobile; rv:154.0) Gecko/154.0 Firefox/154.0"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "Mozilla/5.0 (Android 10; Mobile; rv:154.0) Gecko/154.0 Firefox/154.0"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": "general Mobile Phone",
-        "marketingName": "general Mobile Phone",
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": true,
-          "size": null
-        },
-        "type": "smartphone",
-        "ismobile": true,
-        "istv": false,
-        "dualOrientation": true,
-        "simCount": 1,
-        "bits": 0
-      },
-      "client": {
-        "name": "Firefox",
-        "modus": null,
-        "version": "154.0.0",
-        "manufacturer": "mozilla-foundation",
-        "type": "browser",
-        "isbot": false,
-        "bits": 0
-      },
-      "os": {
-        "name": "Android",
-        "marketingName": "Android",
-        "version": "10.0.0",
-        "manufacturer": "google",
-        "bits": 0
-      },
-      "engine": {
-        "name": "Gecko",
-        "version": "154.0.0",
-        "manufacturer": "mozilla"
-      }
-    }
-  },
-  {
-    "headers": {
-      "user-agent": "Mozilla/5.0 (Android 10; Mobile; rv:155.0) Gecko/155.0 Firefox/155.0"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "Mozilla/5.0 (Android 10; Mobile; rv:155.0) Gecko/155.0 Firefox/155.0"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": "general Mobile Phone",
-        "marketingName": "general Mobile Phone",
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": true,
-          "size": null
-        },
-        "type": "smartphone",
-        "ismobile": true,
-        "istv": false,
-        "dualOrientation": true,
-        "simCount": 1,
-        "bits": 0
-      },
-      "client": {
-        "name": "Firefox",
-        "modus": null,
-        "version": "155.0.0",
-        "manufacturer": "mozilla-foundation",
-        "type": "browser",
-        "isbot": false,
-        "bits": 0
-      },
-      "os": {
-        "name": "Android",
-        "marketingName": "Android",
-        "version": "10.0.0",
-        "manufacturer": "google",
-        "bits": 0
-      },
-      "engine": {
-        "name": "Gecko",
-        "version": "155.0.0",
-        "manufacturer": "mozilla"
-      }
-    }
-  },
-  {
-    "headers": {
       "user-agent": "Mozilla/5.0 (Android 13; Mobile; rv:40.0) Gecko/40.0 Firefox/40.0"
     },
     "expected": {
@@ -5269,6 +4919,380 @@
       "engine": {
         "name": "Blink",
         "version": "132.0.0.0",
+        "manufacturer": "google"
+      }
+    }
+  },
+  {
+    "headers": {
+      "sec-ch-ua-platform": "\"Android\"",
+      "sec-ch-ua": "\"Chromium\";v=\"133\", \"Not(A:Brand\";v=\"99\"",
+      "sec-ch-ua-mobile": "?0",
+      "user-agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+    },
+    "expected": {
+      "headers": {
+        "sec-ch-ua-platform": "\"Android\"",
+        "sec-ch-ua": "\"Chromium\";v=\"133\", \"Not(A:Brand\";v=\"99\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": "general Tablet",
+        "marketingName": "general Tablet",
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": true,
+          "size": null
+        },
+        "type": "tablet",
+        "ismobile": false,
+        "istv": false,
+        "dualOrientation": true,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "Chromium",
+        "modus": null,
+        "version": "133.0.0",
+        "manufacturer": "google",
+        "type": "browser",
+        "isbot": false,
+        "bits": 0
+      },
+      "os": {
+        "name": "Android",
+        "marketingName": "Android",
+        "version": "10.0.0",
+        "manufacturer": "google",
+        "bits": 0
+      },
+      "engine": {
+        "name": "Blink",
+        "version": "133.0.0",
+        "manufacturer": "google"
+      }
+    }
+  },
+  {
+    "headers": {
+      "user-agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+    },
+    "expected": {
+      "headers": {
+        "user-agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": "general Tablet",
+        "marketingName": "general Tablet",
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": true,
+          "size": null
+        },
+        "type": "tablet",
+        "ismobile": true,
+        "istv": false,
+        "dualOrientation": true,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "Chrome",
+        "modus": null,
+        "version": "133.0.0.0",
+        "manufacturer": "google",
+        "type": "browser",
+        "isbot": false,
+        "bits": 0
+      },
+      "os": {
+        "name": "Android",
+        "marketingName": "Android",
+        "version": "10.0.0",
+        "manufacturer": "google",
+        "bits": 0
+      },
+      "engine": {
+        "name": "Blink",
+        "version": "133.0.0.0",
+        "manufacturer": "google"
+      }
+    }
+  },
+  {
+    "headers": {
+      "user-agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+    },
+    "expected": {
+      "headers": {
+        "user-agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": "general Tablet",
+        "marketingName": "general Tablet",
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": true,
+          "size": null
+        },
+        "type": "tablet",
+        "ismobile": true,
+        "istv": false,
+        "dualOrientation": true,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "Chrome",
+        "modus": null,
+        "version": "138.0.0.0",
+        "manufacturer": "google",
+        "type": "browser",
+        "isbot": false,
+        "bits": 0
+      },
+      "os": {
+        "name": "Android",
+        "marketingName": "Android",
+        "version": "10.0.0",
+        "manufacturer": "google",
+        "bits": 0
+      },
+      "engine": {
+        "name": "Blink",
+        "version": "138.0.0.0",
+        "manufacturer": "google"
+      }
+    }
+  },
+  {
+    "headers": {
+      "sec-ch-ua-platform": "\"Android\"",
+      "sec-ch-ua": "\"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\"",
+      "sec-ch-ua-mobile": "?0",
+      "user-agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+    },
+    "expected": {
+      "headers": {
+        "sec-ch-ua-platform": "\"Android\"",
+        "sec-ch-ua": "\"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": "general Tablet",
+        "marketingName": "general Tablet",
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": true,
+          "size": null
+        },
+        "type": "tablet",
+        "ismobile": false,
+        "istv": false,
+        "dualOrientation": true,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "Chrome",
+        "modus": null,
+        "version": "138.0.0",
+        "manufacturer": "google",
+        "type": "browser",
+        "isbot": false,
+        "bits": 0
+      },
+      "os": {
+        "name": "Android",
+        "marketingName": "Android",
+        "version": "10.0.0",
+        "manufacturer": "google",
+        "bits": 0
+      },
+      "engine": {
+        "name": "Blink",
+        "version": "138.0.0",
+        "manufacturer": "google"
+      }
+    }
+  },
+  {
+    "headers": {
+      "sec-ch-ua-platform": "\"Android\"",
+      "sec-ch-ua": "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"",
+      "sec-ch-ua-mobile": "?0",
+      "user-agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+    },
+    "expected": {
+      "headers": {
+        "sec-ch-ua-platform": "\"Android\"",
+        "sec-ch-ua": "\"Google Chrome\";v=\"143\", \"Chromium\";v=\"143\", \"Not A(Brand\";v=\"24\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": "general Tablet",
+        "marketingName": "general Tablet",
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": true,
+          "size": null
+        },
+        "type": "tablet",
+        "ismobile": false,
+        "istv": false,
+        "dualOrientation": true,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "Chrome",
+        "modus": null,
+        "version": "143.0.0",
+        "manufacturer": "google",
+        "type": "browser",
+        "isbot": false,
+        "bits": 0
+      },
+      "os": {
+        "name": "Android",
+        "marketingName": "Android",
+        "version": "10.0.0",
+        "manufacturer": "google",
+        "bits": 0
+      },
+      "engine": {
+        "name": "Blink",
+        "version": "143.0.0",
+        "manufacturer": "google"
+      }
+    }
+  },
+  {
+    "headers": {
+      "sec-ch-ua-platform": "\"Android\"",
+      "sec-ch-ua": "\"Not;A=Brand\";v=\"8\", \"Chromium\";v=\"150\", \"Google Chrome\";v=\"150\"",
+      "sec-ch-ua-mobile": "?0",
+      "user-agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
+    },
+    "expected": {
+      "headers": {
+        "sec-ch-ua-platform": "\"Android\"",
+        "sec-ch-ua": "\"Not;A=Brand\";v=\"8\", \"Chromium\";v=\"150\", \"Google Chrome\";v=\"150\"",
+        "sec-ch-ua-mobile": "?0",
+        "user-agent": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": "general Tablet",
+        "marketingName": "general Tablet",
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": true,
+          "size": null
+        },
+        "type": "tablet",
+        "ismobile": false,
+        "istv": false,
+        "dualOrientation": true,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "Chrome",
+        "modus": null,
+        "version": "150.0.0",
+        "manufacturer": "google",
+        "type": "browser",
+        "isbot": false,
+        "bits": 0
+      },
+      "os": {
+        "name": "Android",
+        "marketingName": "Android",
+        "version": "10.0.0",
+        "manufacturer": "google",
+        "bits": 0
+      },
+      "engine": {
+        "name": "Blink",
+        "version": "150.0.0",
+        "manufacturer": "google"
+      }
+    }
+  },
+  {
+    "headers": {
+      "user-agent": "Mozilla/5.0 (Linux; Android 12.1) AppleWebKit/535.2 (KHTML, like Gecko) Chrome/48.0.841.0 Safari/535.2"
+    },
+    "expected": {
+      "headers": {
+        "user-agent": "Mozilla/5.0 (Linux; Android 12.1) AppleWebKit/535.2 (KHTML, like Gecko) Chrome/48.0.841.0 Safari/535.2"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": "general Tablet",
+        "marketingName": "general Tablet",
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": true,
+          "size": null
+        },
+        "type": "tablet",
+        "ismobile": true,
+        "istv": false,
+        "dualOrientation": true,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "Chrome",
+        "modus": null,
+        "version": "48.0.841.0",
+        "manufacturer": "google",
+        "type": "browser",
+        "isbot": false,
+        "bits": 0
+      },
+      "os": {
+        "name": "Android",
+        "marketingName": "Android",
+        "version": "12.1.0",
+        "manufacturer": "google",
+        "bits": 0
+      },
+      "engine": {
+        "name": "Blink",
+        "version": "48.0.841.0",
         "manufacturer": "google"
       }
     }

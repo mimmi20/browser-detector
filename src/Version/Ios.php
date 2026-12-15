@@ -56,6 +56,7 @@ final readonly class Ios implements VersionFactoryInterface
         '(?<!Reddit\/|app_)Version',
         'watch os,',
         'Watch\d+,\d+',
+        ':iOS:',
     ];
 
     private const array DARWIN_MAP = [

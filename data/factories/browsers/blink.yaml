@@ -318,6 +318,7 @@ rules:
   /headlessedg/i: headless-edge
   /headlesschrome/i: headless-chrome
   '/sogou web spider/i': sogou-web-spider
+  /oai-searchbot/i: oai-searchbot
   '/chromium gost/i': 'chromium gost'
   /chromium/i: chromium
   '/(?<!ri)viera/i': smartviera
@@ -413,7 +414,7 @@ rules:
   /tweakstyle/i: tweak-style
   /edisonmail/i: edison-mail
   /multimail/i: multi-mail
-  /claudebot/i: claudebot
+  /claudebot/i: claude-bot
   /workybara/i: workybara-crawler
   /chatall/i: chatall
   /slack\//i: slack-app
@@ -461,6 +462,7 @@ rules:
   /millionroundsbot/i: million-rounds-bot
   /ahrefssiteaudit/i: ahrefs-site-audit
   /psfinanzappdemo/i: ps-finanzapp
+  /tenable_wasscan/i: tenable-asm
   /ruxitsynthetic/i: ruxit-synthetic
   '/google favicon/i': google-favicon
   /amzn-searchbot/i: amzn-search-bot
@@ -468,7 +470,7 @@ rules:
   /google-amphtml/i: google-amphtml
   /readerservices/i: adobe-acrobat-reader
   /amle-sitecheck/i: amle-site-check
-  /oai-searchbot/i: oai-searchbot
+  /epochal-search/i: epochal-search
   /whogetsmydata/i: who-gets-my-data
   /surfybrowser/i: surfy-browser
   /prospectorbr/i: prospector-br
@@ -480,10 +482,12 @@ rules:
   /searchcraft/i: search-craft
   /instabridge/i: insta-bridge
   /functionize/i: functionize
+  /webindexbot/i: web-index-bot
   /cybaaagent/i: cybaa-agent
   /wappalyzer/i: wappalyzer
   /nfsbrowser/i: nfs-browser
   /centurybot/i: century-bot
+  /manus-user/i: manus-user
   /sectorbot/i: sector-bot
   /minakibot/i: minaki-bot
   /stripebot/i: stripe-bot

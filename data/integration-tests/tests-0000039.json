@@ -1,356 +1,6 @@
 [
   {
     "headers": {
-      "user-agent": "Mozilla/5.0 (compatible; Hunyuan/1.0; +https://hunyuan.tencent.com/)"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "Mozilla/5.0 (compatible; Hunyuan/1.0; +https://hunyuan.tencent.com/)"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": null,
-        "marketingName": null,
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": false,
-          "size": null
-        },
-        "type": "unknown",
-        "ismobile": false,
-        "istv": false,
-        "dualOrientation": null,
-        "simCount": 0,
-        "bits": 0
-      },
-      "client": {
-        "name": "Hunyuan",
-        "modus": null,
-        "version": "1.0.0",
-        "manufacturer": "tencent",
-        "type": "crawler",
-        "isbot": true,
-        "bits": 0
-      },
-      "os": {
-        "name": null,
-        "marketingName": null,
-        "version": null,
-        "manufacturer": "unknown",
-        "bits": 0
-      },
-      "engine": {
-        "name": null,
-        "version": null,
-        "manufacturer": "unknown"
-      }
-    }
-  },
-  {
-    "headers": {
-      "user-agent": "Mozilla/5.0 (compatible; xAI-Grok/1.0; +https://x.ai/)"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "Mozilla/5.0 (compatible; xAI-Grok/1.0; +https://x.ai/)"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": null,
-        "marketingName": null,
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": false,
-          "size": null
-        },
-        "type": "unknown",
-        "ismobile": false,
-        "istv": false,
-        "dualOrientation": null,
-        "simCount": 0,
-        "bits": 0
-      },
-      "client": {
-        "name": "Grok",
-        "modus": null,
-        "version": "1.0.0",
-        "manufacturer": "x-ai",
-        "type": "crawler",
-        "isbot": true,
-        "bits": 0
-      },
-      "os": {
-        "name": null,
-        "marketingName": null,
-        "version": null,
-        "manufacturer": "unknown",
-        "bits": 0
-      },
-      "engine": {
-        "name": null,
-        "version": null,
-        "manufacturer": "unknown"
-      }
-    }
-  },
-  {
-    "headers": {
-      "user-agent": "Mozilla/5.0 (compatible; GrokBot/1.0; +https://x.ai/)"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "Mozilla/5.0 (compatible; GrokBot/1.0; +https://x.ai/)"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": null,
-        "marketingName": null,
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": false,
-          "size": null
-        },
-        "type": "unknown",
-        "ismobile": false,
-        "istv": false,
-        "dualOrientation": null,
-        "simCount": 0,
-        "bits": 0
-      },
-      "client": {
-        "name": "GrokBot",
-        "modus": null,
-        "version": "1.0.0",
-        "manufacturer": "x-ai",
-        "type": "crawler",
-        "isbot": true,
-        "bits": 0
-      },
-      "os": {
-        "name": null,
-        "marketingName": null,
-        "version": null,
-        "manufacturer": "unknown",
-        "bits": 0
-      },
-      "engine": {
-        "name": null,
-        "version": null,
-        "manufacturer": "unknown"
-      }
-    }
-  },
-  {
-    "headers": {
-      "user-agent": "Mozilla/5.0 (compatible; MoonshotBot/1.0; +https://kimi.ai/)"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "Mozilla/5.0 (compatible; MoonshotBot/1.0; +https://kimi.ai/)"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": null,
-        "marketingName": null,
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": false,
-          "size": null
-        },
-        "type": "unknown",
-        "ismobile": false,
-        "istv": false,
-        "dualOrientation": null,
-        "simCount": 0,
-        "bits": 0
-      },
-      "client": {
-        "name": "MoonshotBot",
-        "modus": null,
-        "version": "1.0.0",
-        "manufacturer": "moonshot-ai",
-        "type": "crawler",
-        "isbot": true,
-        "bits": 0
-      },
-      "os": {
-        "name": null,
-        "marketingName": null,
-        "version": null,
-        "manufacturer": "unknown",
-        "bits": 0
-      },
-      "engine": {
-        "name": null,
-        "version": null,
-        "manufacturer": "unknown"
-      }
-    }
-  },
-  {
-    "headers": {
-      "user-agent": "Mozilla/5.0 (compatible; Qwenbot/1.0; +https://qwen.alibaba.com/)"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "Mozilla/5.0 (compatible; Qwenbot/1.0; +https://qwen.alibaba.com/)"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": null,
-        "marketingName": null,
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": false,
-          "size": null
-        },
-        "type": "unknown",
-        "ismobile": false,
-        "istv": false,
-        "dualOrientation": null,
-        "simCount": 0,
-        "bits": 0
-      },
-      "client": {
-        "name": "Qwenbot",
-        "modus": null,
-        "version": "1.0.0",
-        "manufacturer": "alibaba",
-        "type": "crawler",
-        "isbot": true,
-        "bits": 0
-      },
-      "os": {
-        "name": null,
-        "marketingName": null,
-        "version": null,
-        "manufacturer": "unknown",
-        "bits": 0
-      },
-      "engine": {
-        "name": null,
-        "version": null,
-        "manufacturer": "unknown"
-      }
-    }
-  },
-  {
-    "headers": {
-      "user-agent": "Mozilla/5.0 (compatible; research)"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "Mozilla/5.0 (compatible; research)"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": null,
-        "marketingName": null,
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": false,
-          "size": null
-        },
-        "type": "unknown",
-        "ismobile": false,
-        "istv": false,
-        "dualOrientation": null,
-        "simCount": 0,
-        "bits": 0
-      },
-      "client": {
-        "name": "Generic Bot",
-        "modus": null,
-        "version": null,
-        "manufacturer": "unknown",
-        "type": "crawler",
-        "isbot": true,
-        "bits": 0
-      },
-      "os": {
-        "name": null,
-        "marketingName": null,
-        "version": null,
-        "manufacturer": "unknown",
-        "bits": 0
-      },
-      "engine": {
-        "name": null,
-        "version": null,
-        "manufacturer": "unknown"
-      }
-    }
-  },
-  {
-    "headers": {
-      "user-agent": "Mozilla/5.0 (compatible; scrape_central/1.0)"
-    },
-    "expected": {
-      "headers": {
-        "user-agent": "Mozilla/5.0 (compatible; scrape_central/1.0)"
-      },
-      "device": {
-        "architecture": "",
-        "deviceName": null,
-        "marketingName": null,
-        "manufacturer": "unknown",
-        "brand": "unknown",
-        "display": {
-          "width": null,
-          "height": null,
-          "touch": false,
-          "size": null
-        },
-        "type": "unknown",
-        "ismobile": false,
-        "istv": false,
-        "dualOrientation": null,
-        "simCount": 0,
-        "bits": 0
-      },
-      "client": {
-        "name": "scrape_central",
-        "modus": null,
-        "version": "1.0.0",
-        "manufacturer": "unknown",
-        "type": "crawler",
-        "isbot": true,
-        "bits": 0
-      },
-      "os": {
-        "name": null,
-        "marketingName": null,
-        "version": null,
-        "manufacturer": "unknown",
-        "bits": 0
-      },
-      "engine": {
-        "name": null,
-        "version": null,
-        "manufacturer": "unknown"
-      }
-    }
-  },
-  {
-    "headers": {
       "user-agent": "Mozilla/5.0 (compatible; GrokBot/1.0; +https://x.ai/grokbot)"
     },
     "expected": {
@@ -4985,6 +4635,356 @@
         "manufacturer": "unknown",
         "type": "crawler",
         "isbot": true,
+        "bits": 0
+      },
+      "os": {
+        "name": null,
+        "marketingName": null,
+        "version": null,
+        "manufacturer": "unknown",
+        "bits": 0
+      },
+      "engine": {
+        "name": null,
+        "version": null,
+        "manufacturer": "unknown"
+      }
+    }
+  },
+  {
+    "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; BLGBot/1.0)"
+    },
+    "expected": {
+      "headers": {
+        "user-agent": "Mozilla/5.0 (compatible; BLGBot/1.0)"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": null,
+        "marketingName": null,
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": false,
+          "size": null
+        },
+        "type": "unknown",
+        "ismobile": false,
+        "istv": false,
+        "dualOrientation": null,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "Generic Bot",
+        "modus": null,
+        "version": null,
+        "manufacturer": "unknown",
+        "type": "crawler",
+        "isbot": true,
+        "bits": 0
+      },
+      "os": {
+        "name": null,
+        "marketingName": null,
+        "version": null,
+        "manufacturer": "unknown",
+        "bits": 0
+      },
+      "engine": {
+        "name": null,
+        "version": null,
+        "manufacturer": "unknown"
+      }
+    }
+  },
+  {
+    "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; WPIndexBot/1.1; +https://wpindex.app/bot)"
+    },
+    "expected": {
+      "headers": {
+        "user-agent": "Mozilla/5.0 (compatible; WPIndexBot/1.1; +https://wpindex.app/bot)"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": null,
+        "marketingName": null,
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": false,
+          "size": null
+        },
+        "type": "unknown",
+        "ismobile": false,
+        "istv": false,
+        "dualOrientation": null,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "Generic Bot",
+        "modus": null,
+        "version": null,
+        "manufacturer": "unknown",
+        "type": "crawler",
+        "isbot": true,
+        "bits": 0
+      },
+      "os": {
+        "name": null,
+        "marketingName": null,
+        "version": null,
+        "manufacturer": "unknown",
+        "bits": 0
+      },
+      "engine": {
+        "name": null,
+        "version": null,
+        "manufacturer": "unknown"
+      }
+    }
+  },
+  {
+    "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; NativeAdAnalysis/0.3)"
+    },
+    "expected": {
+      "headers": {
+        "user-agent": "Mozilla/5.0 (compatible; NativeAdAnalysis/0.3)"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": null,
+        "marketingName": null,
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": false,
+          "size": null
+        },
+        "type": "unknown",
+        "ismobile": false,
+        "istv": false,
+        "dualOrientation": null,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": null,
+        "modus": null,
+        "version": null,
+        "manufacturer": "unknown",
+        "type": "unknown",
+        "isbot": false,
+        "bits": 0
+      },
+      "os": {
+        "name": null,
+        "marketingName": null,
+        "version": null,
+        "manufacturer": "unknown",
+        "bits": 0
+      },
+      "engine": {
+        "name": null,
+        "version": null,
+        "manufacturer": "unknown"
+      }
+    }
+  },
+  {
+    "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; serpex-index/1.0; +https://serpex.dev)"
+    },
+    "expected": {
+      "headers": {
+        "user-agent": "Mozilla/5.0 (compatible; serpex-index/1.0; +https://serpex.dev)"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": null,
+        "marketingName": null,
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": false,
+          "size": null
+        },
+        "type": "unknown",
+        "ismobile": false,
+        "istv": false,
+        "dualOrientation": null,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "Generic Bot",
+        "modus": null,
+        "version": null,
+        "manufacturer": "unknown",
+        "type": "crawler",
+        "isbot": true,
+        "bits": 0
+      },
+      "os": {
+        "name": null,
+        "marketingName": null,
+        "version": null,
+        "manufacturer": "unknown",
+        "bits": 0
+      },
+      "engine": {
+        "name": null,
+        "version": null,
+        "manufacturer": "unknown"
+      }
+    }
+  },
+  {
+    "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; BellasellResearch/1.0; +mailto:research@bellasell.com)"
+    },
+    "expected": {
+      "headers": {
+        "user-agent": "Mozilla/5.0 (compatible; BellasellResearch/1.0; +mailto:research@bellasell.com)"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": null,
+        "marketingName": null,
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": false,
+          "size": null
+        },
+        "type": "unknown",
+        "ismobile": false,
+        "istv": false,
+        "dualOrientation": null,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "Generic Bot",
+        "modus": null,
+        "version": null,
+        "manufacturer": "unknown",
+        "type": "crawler",
+        "isbot": true,
+        "bits": 0
+      },
+      "os": {
+        "name": null,
+        "marketingName": null,
+        "version": null,
+        "manufacturer": "unknown",
+        "bits": 0
+      },
+      "engine": {
+        "name": null,
+        "version": null,
+        "manufacturer": "unknown"
+      }
+    }
+  },
+  {
+    "headers": {
+      "user-agent": "Mozilla/5.0 image-review/1.0"
+    },
+    "expected": {
+      "headers": {
+        "user-agent": "Mozilla/5.0 image-review/1.0"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": null,
+        "marketingName": null,
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": false,
+          "size": null
+        },
+        "type": "unknown",
+        "ismobile": false,
+        "istv": false,
+        "dualOrientation": null,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": "image-review",
+        "modus": null,
+        "version": "1.0.0",
+        "manufacturer": "unknown",
+        "type": "crawler",
+        "isbot": true,
+        "bits": 0
+      },
+      "os": {
+        "name": null,
+        "marketingName": null,
+        "version": null,
+        "manufacturer": "unknown",
+        "bits": 0
+      },
+      "engine": {
+        "name": null,
+        "version": null,
+        "manufacturer": "unknown"
+      }
+    }
+  },
+  {
+    "headers": {
+      "user-agent": "Mozilla/5.0 (compatible; site-liveness/1.0)"
+    },
+    "expected": {
+      "headers": {
+        "user-agent": "Mozilla/5.0 (compatible; site-liveness/1.0)"
+      },
+      "device": {
+        "architecture": "",
+        "deviceName": null,
+        "marketingName": null,
+        "manufacturer": "unknown",
+        "brand": "unknown",
+        "display": {
+          "width": null,
+          "height": null,
+          "touch": false,
+          "size": null
+        },
+        "type": "unknown",
+        "ismobile": false,
+        "istv": false,
+        "dualOrientation": null,
+        "simCount": 0,
+        "bits": 0
+      },
+      "client": {
+        "name": null,
+        "modus": null,
+        "version": null,
+        "manufacturer": "unknown",
+        "type": "unknown",
+        "isbot": false,
         "bits": 0
       },
       "os": {

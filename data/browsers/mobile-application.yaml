@@ -4823,3 +4823,20 @@ ring-central-app:
     search:
       - RCAppMobile
   engine: null
+history-hound:
+  name: HistoryHound
+  manufacturer: unknown
+  type: mobile-application
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - HistoryHound
+  engine: null
+lyft-app:
+  name: 'Lyft App'
+  manufacturer: lyft
+  type: mobile-application
+  version:
+    factory: null
+    search: null
+  engine: null

@@ -102,7 +102,7 @@ final class SecChUaClientCode implements ClientCodeInterface
             'puffin' => 'puffin-cloud-browser',
             'reflectionbot' => 'reflection-bot',
             'ccleaner browser' => 'ccleaner-browser',
-            'opera gx' => 'opera-gx',
+            'opera gx', 'opera gx android' => 'opera-gx',
             'neo' => 'neo-browser',
             default => $code,
         };

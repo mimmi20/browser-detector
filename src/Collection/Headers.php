@@ -403,6 +403,10 @@ final readonly class Headers
                         case 'sender-bot':
                         case 'chatgpt-user-bot':
                         case 'applebot':
+                        case 'meta-webindexer':
+                        case 'safari':
+                        case 'oai-searchbot':
+                        case 'barrierefrei-finder-bot':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 
@@ -496,6 +500,7 @@ final readonly class Headers
                         case 'google-news':
                         case '360-speed-browser':
                         case 'functionize':
+                        case 'xtract-bot':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 
@@ -517,7 +522,7 @@ final readonly class Headers
                         case 'headline bot':
                         case 'hanalei-bot':
                         case 'statistik-hessen':
-                        case 'claudebot':
+                        case 'claude-bot':
                         case 'meta-external-agent':
                         case 'abeval-bot':
                         case 'petalbot':
