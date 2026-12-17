@@ -675,6 +675,8 @@ final class XRequestedWithTest extends TestCase
             ['com.fevdev.nakedbrowserlts', true, 'naked-browser', true, null, false, Os::unknown],
             ['com.fevdev.nakedbrowserpro', true, 'naked-browser-pro', true, null, false, Os::unknown],
             ['com.ksmobile.launcher', true, 'cm-launcher', true, null, false, Os::unknown],
+            ['com.facebook.aura', true, 'muse', true, null, false, Os::unknown],
+            ['com.codamigo.famigo', true, 'famino-shared-family-calendar', true, null, false, Os::unknown],
         ];
     }
 }

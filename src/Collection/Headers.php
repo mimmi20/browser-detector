@@ -540,6 +540,7 @@ final readonly class Headers
                         case 'agent-hunt-research':
                         case 'minaki-bot':
                         case 'term-scope-bot':
+                        case 'bodds-discovery':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 

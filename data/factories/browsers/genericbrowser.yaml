@@ -22,6 +22,7 @@ rules:
   /qqbrowser\/mini/i: qqbrowser-mini
   /qqbrowserlite/i: qqbrowser-lite
   /startmebot/i: startme-bot
+  /enrichbtob/i: enrich-btob
   /qqbrowser/i: qqbrowser
   /evc-batch/i: evc-batch
   /pinterestbot/i: pinterest-bot
@@ -721,6 +722,7 @@ rules:
   /implisensebot/i: implisensebot
   /buibui-bot/i: buibui-bot
   /startpageprivateimageproxy/i: startpage-private-image-proxy
+  /food-reference-check/i: food-reference-check
   /thumbshots-de-bot/i: thumbshots-de-bot
   /aiohttp/i: aiohttp
   /apache\//i: apache-server
@@ -887,6 +889,7 @@ rules:
   /taktikapp-linkcheck/i: taktikapp-linkcheck
   /backlink-check\.de/i: backlink-check-bot
   /bookmarklinkcheck/i: bookmark-link-check
+  /autoseo-linkcheck/i: auto-seo-link-check
   /mailbot-ispdb/i: mailbot-ispdb
   /linkcheckbot/i: linkcheck-bot
   /linkcheck/i: linkcheck
@@ -1386,6 +1389,7 @@ rules:
   /webcrawler\/.*matzefixit/i: matze-fix-it-web-crawler
   /orbitscan-policy-scanner/i: orbit-scan-policy-scanner
   '/valve steam gameoverlay/i': steam-in-game-overlay
+  /attractorcompanyenricher/i: attractor-company-enricher
   # @todo
   /indexbot\/.*serviceform/i: serviceform-index-bot
   /eggheadlabsleadresearch/i: egghead-labs-lead-research
@@ -1476,6 +1480,7 @@ rules:
   /agent-hunt-research/i: agent-hunt-research
   /img-dataset-fetcher/i: img-dataset-fetcher
   /totalemailextractor/i: total-email-extractor
+  /atlassellersjsonbot/i: atlas-sellers-json-bot
   # @todo
   /steamchaturllookup/i: steam-chat-url-lookup
   /dynatracesynthetic/i: dynatrace-synthetic
@@ -1780,6 +1785,8 @@ rules:
   /domainextractor/i: domain-extractor
   /tenable_wasscan/i: tenable-asm
   /thumbshots-?bot/i: thumbshotsbot
+  /bodds-discovery/i: bodds-discovery
+  /companyenricher/i: company-enricher
   # @todo
   /vexelsearchbot/i: vexel-search-bot
   /awariosmartbot/i: awario-smart-bot
@@ -2298,6 +2305,7 @@ rules:
   /sparklebot/i: sparkle-bot
   /4ort-nexus/i: 4ort-nexus
   /foghornbot/i: foghorn-bot
+  /astrionbot/i: astrion-bot
   # @todo
   /kozmonavt|kocmohabt/i: kozmonavt
   /stractbot/i: stract-bot

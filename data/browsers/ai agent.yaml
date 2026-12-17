@@ -16,3 +16,12 @@ amazon-buy-for-me:
     search:
       - AmazonBuyForMe
   engine: null
+claude-agent:
+  name: Claude-Agent
+  manufacturer: anthropic
+  type: 'ai agent'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Claude-Agent
+  engine: null
