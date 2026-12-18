@@ -17302,3 +17302,12 @@ astrion-bot:
     search:
       - AstrionBot
   engine: unknown
+dandroid-crawler:
+  name: DandroidCrawler
+  manufacturer: byte-dev
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - DandroidCrawler
+  engine: unknown

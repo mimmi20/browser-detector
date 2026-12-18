@@ -502,6 +502,7 @@ final readonly class Headers
                         case 'functionize':
                         case 'xtract-bot':
                         case 'company-enricher':
+                        case 'page-source-search-bot':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 
@@ -542,6 +543,7 @@ final readonly class Headers
                         case 'minaki-bot':
                         case 'term-scope-bot':
                         case 'bodds-discovery':
+                        case 'web-image-collection-research':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 
