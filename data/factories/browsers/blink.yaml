@@ -247,6 +247,7 @@ rules:
   /imoandroid\/20\d{2}/i: imo-hd-video-calls-chat
   /grokapp/i: grok-app
   /com\.google\.maps|androidmapswebview/i: google-maps
+  /web-image-collection-research/i: web-image-collection-research
   '/valve steam gameoverlay/i': steam-in-game-overlay
   /ok(?:android|ios|app)/i: odnoklassniki
   /corpmap-redirectcheck/i: corp-map-redirect-check
