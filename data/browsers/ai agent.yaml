@@ -25,3 +25,12 @@ claude-agent:
     search:
       - Claude-Agent
   engine: null
+google-agent:
+  name: Google-Agent
+  manufacturer: google
+  type: 'ai agent'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Google-Agent
+  engine: null

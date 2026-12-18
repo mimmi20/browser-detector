@@ -1792,7 +1792,7 @@
   platform: android-tv
 'sony kd-4kd-49xe9005':
   deviceName: KD-4KD-49XE9005
-  marketingName: KD-4KD-49XE9005
+  marketingName: KD-49XE9005
   manufacturer: sony
   brand: sony
   dualOrientation: false
@@ -1818,3 +1818,17 @@
     size: 48.5
   type: tv
   platform: linux
+'sony smart tv 2019':
+  deviceName: 'Smart TV (2019)'
+  marketingName: 'Smart TV (2019)'
+  manufacturer: sony
+  brand: sony
+  dualOrientation: false
+  simCount: 0
+  display:
+    width: null
+    height: null
+    touch: false
+    size: null
+  type: tv
+  platform: null

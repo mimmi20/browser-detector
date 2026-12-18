@@ -501,6 +501,7 @@ final readonly class Headers
                         case '360-speed-browser':
                         case 'functionize':
                         case 'xtract-bot':
+                        case 'company-enricher':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 

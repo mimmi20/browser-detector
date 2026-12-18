@@ -449,6 +449,7 @@ rules:
   '/com\.tcl\.browser|\d+\/tclwebkit\d+[.\d]*/i': browse-here
   /geedoproductsearch/i: geedo-product-search
   /googleagent-search/i: google-agent-search
+  /google-agent/i: google-agent
   /iaskbot|iaskspider/i: i-ask-bot
   /avastsecurebrowser/i: avast-secure-browser
   /nametech-devcheck/i: nametech-devcheck
