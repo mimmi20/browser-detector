@@ -5512,5 +5512,6 @@ nuanti-meta:
   version:
     factory: \BrowserDetector\Version\VersionBuilderFactory
     search:
+      - NuantiMeta
       - Nuanti
   engine: webkit

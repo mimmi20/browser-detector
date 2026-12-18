@@ -34,3 +34,12 @@ google-agent:
     search:
       - Google-Agent
   engine: null
+google-agent-mariner:
+  name: GoogleAgent-Mariner
+  manufacturer: google
+  type: 'ai agent'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - GoogleAgent-Mariner
+  engine: null
