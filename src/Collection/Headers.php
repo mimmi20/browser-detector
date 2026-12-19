@@ -705,7 +705,7 @@ final readonly class Headers
 
         // if (
         //     array_key_exists('user-agent', $headersWithClientCode)
-        //     && ($headersWithClientCode['user-agent'] ?? null)?->getValue() === 'Lightpanda/1.0 internal-testing-crawler'/**/
+        //     && ($headersWithClientCode['user-agent'] ?? null)?->getValue() === 'MerchantResearchBot/1.0 (+https://example.org/crawler; contact: abuse@example.org)'/**/
         // ) {
         //     var_dump($headersWithClientCode, $clientCodes, $clientVersions);
         //

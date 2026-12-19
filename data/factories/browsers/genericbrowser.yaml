@@ -952,6 +952,7 @@ rules:
   /socialcast/i: 'socialcast bot'
   /cloudinary/i: cloudinary
   /intelligentsearchassistant/i: intelligent-search-assistant
+  /merchantresearchbot/i: merchant-research-bot
   /rankactivelinkbot/i: rankactivelinkbot
   /dnsresearchbot/i: dns-research-bot
   /researchbot/i: research-bot
@@ -1482,7 +1483,6 @@ rules:
   /img-dataset-fetcher/i: img-dataset-fetcher
   /totalemailextractor/i: total-email-extractor
   /atlassellersjsonbot/i: atlas-sellers-json-bot
-  /merchantresearchbot/i: merchant-research-bot
   # @todo
   /steamchaturllookup/i: steam-chat-url-lookup
   /dynatracesynthetic/i: dynatrace-synthetic
