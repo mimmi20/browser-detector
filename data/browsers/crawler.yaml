@@ -17311,3 +17311,12 @@ dandroid-crawler:
     search:
       - DandroidCrawler
   engine: unknown
+merchant-research-bot:
+  name: MerchantResearchBot
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - MerchantResearchBot
+  engine: unknown

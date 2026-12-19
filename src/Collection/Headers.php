@@ -503,6 +503,7 @@ final readonly class Headers
                         case 'xtract-bot':
                         case 'company-enricher':
                         case 'page-source-search-bot':
+                        case 'merchant-research-bot':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 
