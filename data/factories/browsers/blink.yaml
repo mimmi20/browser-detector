@@ -247,10 +247,12 @@ rules:
   /imoandroid\/20\d{2}/i: imo-hd-video-calls-chat
   /grokapp/i: grok-app
   /com\.google\.maps|androidmapswebview/i: google-maps
+  /web-image-collection-research/i: web-image-collection-research
   '/valve steam gameoverlay/i': steam-in-game-overlay
   /ok(?:android|ios|app)/i: odnoklassniki
   /corpmap-redirectcheck/i: corp-map-redirect-check
   /loungescale-research/i: lounge-scale-research
+  /googleagent-mariner/i: google-agent-mariner
   '/trill app_version/i': tiktok
   /aliexpressandroid/i: ali-express
   /kundensuche-check/i: kundensuche-check
@@ -274,6 +276,7 @@ rules:
   /blackboard/i: blackboard-app
   /dogtorance/i: dogtorance-app
   /xiaoyuzhou/i: xiao-yu-zhou
+  /nuantimeta/i: nuanti-meta
   /googlebot/i: googlebot
   /tuyasmart/i: smart-life
   /kakaotalk/i: kakaotalk
@@ -409,6 +412,7 @@ rules:
   /beakerbrowser/i: beaker-browser
   /trellodesktop/i: trello-desktop
   /kerioconnect/i: kerio-connect
+  /claude-agent/i: claude-agent
   /claude-user/i: claude-user
   /notionmail/i: notion-mail
   /tweakstyle/i: tweak-style
@@ -448,6 +452,7 @@ rules:
   '/com\.tcl\.browser|\d+\/tclwebkit\d+[.\d]*/i': browse-here
   /geedoproductsearch/i: geedo-product-search
   /googleagent-search/i: google-agent-search
+  /google-agent/i: google-agent
   /iaskbot|iaskspider/i: i-ask-bot
   /avastsecurebrowser/i: avast-secure-browser
   /nametech-devcheck/i: nametech-devcheck

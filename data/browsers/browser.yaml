@@ -5505,3 +5505,13 @@ steam-in-game-overlay:
     search:
       - 'Valve Steam GameOverlay'
   engine: null
+nuanti-meta:
+  name: 'Nuanti Meta'
+  manufacturer: nuanti
+  type: browser
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - NuantiMeta
+      - Nuanti
+  engine: webkit

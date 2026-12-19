@@ -482,6 +482,8 @@ final class XRequestedWithClientCode implements ClientCodeInterface
             'com.fevdev.nakedbrowser', 'com.fevdev.nakedbrowserlts' => 'naked-browser',
             'com.fevdev.nakedbrowserpro' => 'naked-browser-pro',
             'com.ksmobile.launcher' => 'cm-launcher',
+            'com.facebook.aura' => 'muse',
+            'com.codamigo.famigo' => 'famino-shared-family-calendar',
             default => null,
         };
     }

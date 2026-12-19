@@ -16,3 +16,30 @@ amazon-buy-for-me:
     search:
       - AmazonBuyForMe
   engine: null
+claude-agent:
+  name: Claude-Agent
+  manufacturer: anthropic
+  type: 'ai agent'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Claude-Agent
+  engine: null
+google-agent:
+  name: Google-Agent
+  manufacturer: google
+  type: 'ai agent'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Google-Agent
+  engine: null
+google-agent-mariner:
+  name: GoogleAgent-Mariner
+  manufacturer: google
+  type: 'ai agent'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - GoogleAgent-Mariner
+  engine: null
