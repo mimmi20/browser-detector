@@ -358,5 +358,50 @@
       "version": "144.0.7559.246",
       "manufacturer": "google"
     }
+  },
+  {
+    "headers": {
+      "user-agent": "Mozilla/5.0 (Linux; Android 7.1.2; AFTCL001 Build/NS6546;) AppleWebKit/537.36 (KHTML, like Gecko) Silk/156.31.406448 like Chrome/156.0.8078.79 Safari/537.36"
+    },
+    "device": {
+      "architecture": "",
+      "deviceName": "AFTCL001",
+      "marketingName": "Fire TV Stick HD (2026)",
+      "manufacturer": "amazon",
+      "brand": "amazon",
+      "display": {
+        "width": null,
+        "height": null,
+        "touch": false,
+        "size": null
+      },
+      "type": "tv-stick",
+      "ismobile": false,
+      "istv": true,
+      "dualOrientation": false,
+      "simCount": 0,
+      "bits": 0
+    },
+    "client": {
+      "name": "Silk",
+      "modus": null,
+      "version": "156.31.406448",
+      "manufacturer": "amazon",
+      "type": "browser",
+      "isbot": false,
+      "bits": 0
+    },
+    "os": {
+      "name": "Fire OS",
+      "marketingName": "Fire OS",
+      "version": "6.0.0",
+      "manufacturer": "amazon",
+      "bits": 0
+    },
+    "engine": {
+      "name": "Blink",
+      "version": "156.0.8078.79",
+      "manufacturer": "google"
+    }
   }
 ]
