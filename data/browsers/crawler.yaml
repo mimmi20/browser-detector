@@ -17230,3 +17230,93 @@ wanna-bot:
     search:
       - WannaBot
   engine: unknown
+bodds-discovery:
+  name: BODDS-Discovery
+  manufacturer: bodds
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - BODDS-Discovery
+  engine: unknown
+attractor-company-enricher:
+  name: AttractorCompanyEnricher
+  manufacturer: attractor
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - AttractorCompanyEnricher
+  engine: unknown
+company-enricher:
+  name: CompanyEnricher
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - CompanyEnricher
+  engine: unknown
+enrich-btob:
+  name: EnrichBtoB
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - EnrichBtoB
+  engine: unknown
+food-reference-check:
+  name: food-reference-check
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - food-reference-check
+  engine: unknown
+atlas-sellers-json-bot:
+  name: AtlasSellersJsonBot
+  manufacturer: shigo-tech
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - AtlasSellersJsonBot
+  engine: unknown
+auto-seo-link-check:
+  name: AutoSEO-LinkCheck
+  manufacturer: auto-seo
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - AutoSEO-LinkCheck
+  engine: unknown
+astrion-bot:
+  name: AstrionBot
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - AstrionBot
+  engine: unknown
+dandroid-crawler:
+  name: DandroidCrawler
+  manufacturer: byte-dev
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - DandroidCrawler
+  engine: unknown
+merchant-research-bot:
+  name: MerchantResearchBot
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - MerchantResearchBot
+  engine: unknown

@@ -501,6 +501,9 @@ final readonly class Headers
                         case '360-speed-browser':
                         case 'functionize':
                         case 'xtract-bot':
+                        case 'company-enricher':
+                        case 'page-source-search-bot':
+                        case 'merchant-research-bot':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 
@@ -540,6 +543,8 @@ final readonly class Headers
                         case 'agent-hunt-research':
                         case 'minaki-bot':
                         case 'term-scope-bot':
+                        case 'bodds-discovery':
+                        case 'web-image-collection-research':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 
@@ -700,7 +705,7 @@ final readonly class Headers
 
         // if (
         //     array_key_exists('user-agent', $headersWithClientCode)
-        //     && ($headersWithClientCode['user-agent'] ?? null)?->getValue() === 'Lightpanda/1.0 internal-testing-crawler'/**/
+        //     && ($headersWithClientCode['user-agent'] ?? null)?->getValue() === 'MerchantResearchBot/1.0 (+https://example.org/crawler; contact: abuse@example.org)'/**/
         // ) {
         //     var_dump($headersWithClientCode, $clientCodes, $clientVersions);
         //

@@ -4555,12 +4555,12 @@
         "bits": 0
       },
       "client": {
-        "name": "Android Webkit",
+        "name": "DandroidCrawler",
         "modus": null,
-        "version": null,
-        "manufacturer": "google",
-        "type": "browser",
-        "isbot": false,
+        "version": "0.1.0",
+        "manufacturer": "byte-dev",
+        "type": "crawler",
+        "isbot": true,
         "bits": 0
       },
       "os": {
@@ -4571,9 +4571,9 @@
         "bits": 0
       },
       "engine": {
-        "name": "WebKit",
+        "name": null,
         "version": null,
-        "manufacturer": "apple"
+        "manufacturer": "unknown"
       }
     }
   },

@@ -215,3 +215,12 @@ claude-user:
     search:
       - Claude-User
   engine: unknown
+muse:
+  name: Muse
+  manufacturer: meta
+  type: 'ai assistant'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Muse
+  engine: unknown
