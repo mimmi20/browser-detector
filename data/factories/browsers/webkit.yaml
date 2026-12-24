@@ -330,8 +330,8 @@ rules:
   /netflix/i: netflix-app
   /acrobat/i: adobe-acrobat-reader
   /hcom\//i: hotels-com
-  /edga\//i: 'edge mobile for android'
-  /edgw\//i: 'edge webview'
+  /edga\//i: edge-mobile-for-android
+  /edgw\//i: edge-webview
   /podimo/i: podimo
   /keeper/i: keeper
   /apkxdl/i: apkxdl
@@ -351,7 +351,7 @@ rules:
   '/avid link desktop app/i': avid-link
   /boxee/i: boxee
   /qtwebkit/i: qtwebkit
-  /instagram/i: 'instagram app'
+  /instagram/i: instagram-app
   /webclip/i: 'webclip app'
   /mercury/i: mercury
   /roblox/i: roblox-app
@@ -635,7 +635,7 @@ rules:
   /uconnectlive/i: uconnect-live
   '/wh questions/i': wh-questions
   /idownloader/i: idownloader
-  /oppobrowser/i: 'oppo browser'
+  /oppobrowser/i: oppo-browser
   /radio\.net/i: 'radio.net app'
   /arabellamuc/i: 'radio arabella'
   /arabicradio/i: 'arabicradio app'

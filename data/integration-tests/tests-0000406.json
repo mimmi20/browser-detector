@@ -3377,11 +3377,11 @@
         "bits": 0
       },
       "client": {
-        "name": "PerplexityBot",
+        "name": "HeyFeed-AgentScore",
         "modus": null,
-        "version": "1.0.0",
-        "manufacturer": "perplexity",
-        "type": "AI Search Crawler",
+        "version": "2.0.0",
+        "manufacturer": "heyfeed-ai",
+        "type": "crawler",
         "isbot": true,
         "bits": 0
       },
@@ -3577,10 +3577,10 @@
         "bits": 0
       },
       "client": {
-        "name": "enrich",
+        "name": "LeadfeederBot",
         "modus": null,
-        "version": null,
-        "manufacturer": "unknown",
+        "version": "1.0.0",
+        "manufacturer": "dealfront",
         "type": "crawler",
         "isbot": true,
         "bits": 0
@@ -3627,12 +3627,12 @@
         "bits": 0
       },
       "client": {
-        "name": "Chrome",
+        "name": "CompanyEnricher",
         "modus": null,
-        "version": "124.0.0",
-        "manufacturer": "google",
-        "type": "browser",
-        "isbot": false,
+        "version": "1.0.0",
+        "manufacturer": "unknown",
+        "type": "crawler",
+        "isbot": true,
         "bits": 0
       },
       "os": {

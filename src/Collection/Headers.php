@@ -474,7 +474,7 @@ final readonly class Headers
                         case 'huawei-mobile-services':
                         case 'duckduck-bot':
                         case 'petalbot':
-                        case 'instagram app':
+                        case 'instagram-app':
                         case 'mistral-ai-user':
                         case 'meta-webindexer':
                         case 'cohere-ai':

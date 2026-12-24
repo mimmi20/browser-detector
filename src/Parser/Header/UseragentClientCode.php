@@ -105,7 +105,7 @@ final readonly class UseragentClientCode implements ClientCodeInterface
                 $client = mb_strtolower($matches['client'] ?? '');
 
                 return match ($client) {
-                    'instagram' => 'instagram app',
+                    'instagram' => 'instagram-app',
                     'virgin radio' => 'virgin-radio',
                     'tivimate' => 'tivimate-app',
                     'pugpigbolt' => 'pugpig-bolt',

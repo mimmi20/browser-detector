@@ -141,7 +141,7 @@ cfnetwork:
     class: null
     search: null
   engine: webkit
-'citrix chrome app':
+citrix-chrome-app:
   name: 'Citrix Chrome App'
   manufacturer: citrix
   type: application
@@ -345,7 +345,7 @@ iweb:
     class: null
     search: null
   engine: webkit
-'kamelio app':
+kamelio-app:
   name: 'Kamelio App'
   manufacturer: kamelio
   type: application
@@ -640,7 +640,7 @@ salesforce-app:
     search:
       - Salesforce1
   engine: webkit
-'samsung crossapp':
+samsung-crossapp:
   name: 'Samsung CrossApp'
   manufacturer: samsung
   type: application

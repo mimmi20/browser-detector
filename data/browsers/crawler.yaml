@@ -17428,3 +17428,12 @@ free-domain-finder:
     search:
       - FreeDomainFinder
   engine: unknown
+mrc-labs-studio:
+  name: MRC-Labs-Studio
+  manufacturer: mrc-studio
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - MRC-Labs-Studio
+  engine: unknown
