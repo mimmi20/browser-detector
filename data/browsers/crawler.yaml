@@ -17392,3 +17392,39 @@ fewosuma:
     search:
       - fewosuma
   engine: unknown
+compliance-index-bot:
+  name: ComplianceIndexBot
+  manufacturer: it-solutions-group
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - ComplianceIndexBot
+  engine: unknown
+lead-feeder-bot:
+  name: LeadfeederBot
+  manufacturer: dealfront
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - LeadfeederBot
+  engine: unknown
+heyfeed-agent-score:
+  name: HeyFeed-AgentScore
+  manufacturer: heyfeed-ai
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - HeyFeed-AgentScore
+  engine: unknown
+free-domain-finder:
+  name: FreeDomainFinder
+  manufacturer: gasi
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - FreeDomainFinder
+  engine: unknown

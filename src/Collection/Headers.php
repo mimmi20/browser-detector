@@ -407,6 +407,7 @@ final readonly class Headers
                         case 'safari':
                         case 'oai-searchbot':
                         case 'barrierefrei-finder-bot':
+                        case 'sitekiosk':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 
@@ -506,6 +507,7 @@ final readonly class Headers
                         case 'merchant-research-bot':
                         case 'cloudflare-web-scanner':
                         case 'xtracta-bot':
+                        case 'anti-browser-spy':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 
@@ -547,6 +549,8 @@ final readonly class Headers
                         case 'term-scope-bot':
                         case 'bodds-discovery':
                         case 'web-image-collection-research':
+                        case 'google-search':
+                        case 'compliance-index-bot':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 

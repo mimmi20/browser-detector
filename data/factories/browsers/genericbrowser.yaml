@@ -1524,6 +1524,7 @@ rules:
   /mapdbwebsitereview/i: map-db-website-review
   /globaldirectorybot/i: global-directory-bot
   /realcyber-enricher/i: real-cyber-enricher
+  /heyfeed-agentscore/i: heyfeed-agent-score
   # @todo
   /digitalshadowsbot/i: digital-shadows-bot
   /netpeakcheckerbot/i: netpeak-checker-bot
@@ -1659,6 +1660,7 @@ rules:
   /probe-image-size/i: probe-image-size
   /registercheckbot/i: register-check-bot
   /scrappingproject/i: scrapping-project
+  /freedomainfinder/i: free-domain-finder
   # @todo
   /copyviodetector/i: copyvio-detector
   /statistikhessen/i: statistik-hessen
@@ -1938,6 +1940,7 @@ rules:
   /safemailproxy/i: safe-mail-proxy
   /myra-accounts/i: myra-accounts
   /leadmoderadar/i: lead-mode-radar
+  /leadfeederbot/i: lead-feeder-bot
   # @todo
   /researchscan/i: rwth-aachen-researchscan
   /dataprovider/i: dataprovider-spider
