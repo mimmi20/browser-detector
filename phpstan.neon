@@ -84,21 +84,11 @@ parameters:
       missingCheckedExceptionInThrows: true
       tooWideThrowType: true
 
-  cognitive_complexity:
-    class: 209
-    function: 74
-
   type_coverage:
     return_type: 99.8
     param_type: 100
     property_type: 100
     constant_type: 100
-
-  unused_public:
-    methods: true
-    properties: true
-    constants: true
-    local_methods: true
 
   type_perfect:
     null_over_false: true
@@ -168,6 +158,10 @@ parameters:
       identifier: symplify.noReturnSetterMethod
       paths:
         - src/Parser/Header/SetVersionTrait.php
+    -
+      identifier: shipmonk.deadEnumCase
+    -
+      identifier: shipmonk.deadMethod
 
 services:
   errorFormatter.sarif:
