@@ -17320,3 +17320,75 @@ merchant-research-bot:
     search:
       - MerchantResearchBot
   engine: unknown
+cloudflare-web-scanner:
+  name: CloudflareWebScanner
+  manufacturer: cloud-flare
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - CloudflareWebScanner
+  engine: unknown
+xtracta-bot:
+  name: XtractaBot
+  manufacturer: xtracta
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - XtractaBot
+  engine: unknown
+interleaved-curation-bot:
+  name: InterleavedCurationBot
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - InterleavedCurationBot
+  engine: unknown
+best-links-contact-bot:
+  name: BestLinksContactBot
+  manufacturer: bestlinks
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - BestLinksContactBot
+  engine: unknown
+sourceip-sweep:
+  name: SourceIP-Sweep
+  manufacturer: sourceip-intelligence
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - SourceIP-Sweep
+  engine: unknown
+linkup-user:
+  name: Linkup-User
+  manufacturer: linkup
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Linkup-User
+  engine: unknown
+core-auto-bot:
+  name: CoreAutoBot
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - CoreAutoBot
+  engine: unknown
+fewosuma:
+  name: fewosuma
+  manufacturer: it-training-consulting-gerhard-stoebe
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - fewosuma
+  engine: unknown

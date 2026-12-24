@@ -672,6 +672,7 @@ rules:
   /statusnestbacklinkspider/i: statusnest-backlink-spider
   '/online link validator/i': online-link-validator
   /featurebaselinksafety/i: featurebase-link-safety
+  /bestlinkscontactbot/i: best-links-contact-bot
   /monitorbacklinkswp/i: incoming-links-wordpress-plugin
   /linkscanprocessor/i: link-scan-processor
   /openbacklinksbot/i: open-backlinks-bot
@@ -1416,6 +1417,7 @@ rules:
   /ankaufsprofilrecherche/i: ankaufsprofil-recherche
   /board-discovery-script/i: board-discovery-script
   /posthogimagefetcherbot/i: post-hog-image-fetcher-bot
+  /interleavedcurationbot/i: interleaved-curation-bot
   # @todo
   /secincyte-categorybot/i: secincyte-categorybot
   /donabase-psp-research/i: donabase-psp-research
@@ -1844,6 +1846,7 @@ rules:
   /amle-sitecheck/i: amle-site-check
   /lastbotcapture/i: last-bot-capture
   /cookierocksbot/i: cookie-rocks-bot
+  /sourceip-sweep/i: sourceip-sweep
   # @todo
   /censysinspect/i: censysinspect
   /t3versionsbot/i: t3-versions-bot
@@ -2192,6 +2195,8 @@ rules:
   /weberknecht/i: weberknecht
   /bazarganbot/i: bazargan-bot
   /overturebot/i: overture-bot
+  /linkup-user/i: linkup-user
+  /coreautobot/i: core-auto-bot
   # @todo
   /domainscan/i: domainscan-server-monitoring
   /jobroboter/i: jobroboter
@@ -2308,6 +2313,7 @@ rules:
   /4ort-nexus/i: 4ort-nexus
   /foghornbot/i: foghorn-bot
   /astrionbot/i: astrion-bot
+  /xtractabot/i: xtracta-bot
   # @todo
   /kozmonavt|kocmohabt/i: kozmonavt
   /stractbot/i: stract-bot
@@ -2580,6 +2586,7 @@ rules:
   /reconbot/i: recon-bot
   /bakenbot/i: baken-bot
   /kwickbot/i: kwick-bot
+  /fewosuma/i: fewosuma
   # @todo:
   /whatcms/i: what-cms
   /phoenix/i: phoenix

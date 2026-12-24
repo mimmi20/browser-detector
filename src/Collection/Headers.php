@@ -504,6 +504,8 @@ final readonly class Headers
                         case 'company-enricher':
                         case 'page-source-search-bot':
                         case 'merchant-research-bot':
+                        case 'cloudflare-web-scanner':
+                        case 'xtracta-bot':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 
@@ -805,6 +807,7 @@ final readonly class Headers
                     if ($lastPlatformCode instanceof \UaData\OsInterface) {
                         switch ($lastPlatformCode) {
                             case \BrowserDetector\Data\Os::ios:
+                            case \BrowserDetector\Data\Os::android:
                                 $platform       = $lastPlatformCode;
                                 $platformHeader = array_last($headersWithPlatformCode);
 

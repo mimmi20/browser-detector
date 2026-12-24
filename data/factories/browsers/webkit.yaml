@@ -450,6 +450,7 @@ rules:
   /dalvik/i: dalvik
   /android/i: android-webkit
   '/(?<!devicename:)nokia|nokiabrowser/i': nokiabrowser
+  /cloudflarewebscanner/i: cloudflare-web-scanner
   '/bonprix mobile app/i': bonprix-app
   /linkdexbot-mobile/i: linkdex-bot-mobile
   /oai-searchbot/i: oai-searchbot
