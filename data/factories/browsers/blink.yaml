@@ -23,15 +23,15 @@ rules:
   /yasearchbrowser|yandexsearchbrowser/i: ya-search-browser
   '/yabrowser\/[0-9_.]+ \(lite\)/i': yabrowser-lite
   /yabrowser|yasearchapp/i: yabrowser
-  /kamelio/i: 'kamelio app'
+  /kamelio/i: kamelio-app
   /acheetahi/i: cm-browser
   '/puffin\/(\d+[.\d]+)fp/i': puffin-cloud-browser
   /puffin/i: puffin
   /picobrowser/i: pico-browser
   /oculusbrowser/i: oculus-browser
   /surfbrowser|surf\//i: surfbrowser
-  /avirascout/i: 'avira scout'
-  /samsungbrowser\/crossapp/i: 'samsung crossapp'
+  /avirascout/i: avira-scout
+  /samsungbrowser\/crossapp/i: samsung-crossapp
   /samsungbrowser/i: samsungbrowser
   '/(?<!_)silk/i': silk
   /coc_coc_browser/i: coc_coc_browser
@@ -42,7 +42,7 @@ rules:
   /beamrise/i: beamrise
   /diglo/i: diglo
   /apusbrowser/i: apusbrowser
-  /iridium/i: 'iridium browser'
+  /iridium/i: iridium-browser
   /mxnitro/i: maxthon-nitro
   /maxthon|mxbrowser/i: maxthon
   /wxwork/i: wecom
@@ -54,9 +54,9 @@ rules:
   /wkbrowser/i: wkbrowser
   /mb2345browser|com\.browser2345/i: 2345-browser
   /2345explorer/i: 2345-explorer
-  /2345chrome/i: '2345 chrome'
-  /115browser/i: '115 browser'
-  /114browser/i: '114 browser'
+  /2345chrome/i: 2345-chrome
+  /115browser/i: 115-browser
+  /114browser/i: 114-browser
   /sohunews/i: sohunews-app
   /alohalite/i: aloha-browser-lite
   /alohabrowser|aloha\//i: aloha-browser
@@ -68,7 +68,7 @@ rules:
   /mzbrowser/i: mz-browser
   /klar\//i: firefox-klar
   /focus\//i: firefox-focus
-  '/eui browser/i': 'eui browser'
+  '/eui browser/i': eui-browser
   /slimboat/i: slimboat
   /yandexsearch/i: yandexsearch
   /audiencenetworkforandroid/i: facebook-audience-network
@@ -102,23 +102,24 @@ rules:
   /navermatome/i: matome
   /ecosia/i: ecosia
   /bingbot|msnbot|msrbot/i: bingbot
-  /edga\//i: 'edge mobile for android'
-  /edgw\//i: 'edge webview'
+  /edga\//i: edge-mobile-for-android
+  /edgw\//i: edge-webview
   /edg\//i: edge
-  /citrixchromeapp/i: 'citrix chrome app'
+  /citrixchromeapp/i: citrix-chrome-app
   /kiwi chrome/i: kiwi
   /yaanibrowser/i: yaanibrowser
   /refindbot/i: refindbot
-  /instagram/i: 'instagram app'
+  /instagram/i: instagram-app
   /hawk\/quickbrowser/i: hawk-quick-browser
   /hawk\/turbobrowser/i: hawk-turbo-browser
-  /quickbrowser/i: 'quick browser'
+  /quickbrowser/i: quick-browser
   '/(?<!b)line\//i': line
-  /oppobrowser/i: 'oppo browser'
+  /oppobrowser/i: oppo-browser
   /sogoumobilebrowser/i: sogou-mobile-browser
-  '/(?<![ap])lebrowser|com\.lenovo\.browser/i': 'lenovo browser'
-  /mobilelenovobrowser/i: 'mobile lenovo browser'
-  '/mint browser/i': 'mint browser'
+  /data443-oraclebrowser/i: data443-oracle-browser
+  '/(?<![acip])lebrowser|com\.lenovo\.browser/i': lenovo-browser
+  /mobilelenovobrowser/i: mobile-lenovo-browser
+  '/mint browser/i': mint-browser
   /harmony360browser/i: harmony-360-browser
   '/360 aphone browser|360 ?browser/i': 360-browser
   /browse\//i: browse
@@ -137,12 +138,12 @@ rules:
   /altibrowser/i: altibrowser
   /wikibrowser/i: wikibrowser
   /minibrowser/i: minibrowser
-  /pibrowser/i: 'pi browser'
+  /pibrowser/i: pi-browser
   /hibrowser/i: hi-browser
   /ibrowser/i: ibrowser
   '/airwatch browser/i': airwatch-browser
   '/espn app|espn radio/i': espn-radio
-  /chromeplus/i: 'chrome plus'
+  /chromeplus/i: chrome-plus
   /iemobile|wpdesktop|zunewp7|xblwp7/i: iemobile
   '/dead ?link ?checker/i': dead-link-checker
   /superbird/i: superbird
@@ -252,8 +253,10 @@ rules:
   /ok(?:android|ios|app)/i: odnoklassniki
   /corpmap-redirectcheck/i: corp-map-redirect-check
   /loungescale-research/i: lounge-scale-research
+  /cloudflarewebscanner/i: cloudflare-web-scanner
   /googleagent-mariner/i: google-agent-mariner
   '/trill app_version/i': tiktok
+  /complianceindexbot/i: compliance-index-bot
   /aliexpressandroid/i: ali-express
   /kundensuche-check/i: kundensuche-check
   /reddit\/version/i: reddit-app
@@ -265,6 +268,7 @@ rules:
   /googlebot-image/i: google-image-search
   /fulldivebrowser/i: fulldive-browser
   /perplexity-user/i: perplexity-user
+  /companyenricher/i: company-enricher
   '/gnews android/i': google-news
   /yahoosearch/i: yahoo-search
   /lexibrowser/i: lexi-browser
@@ -277,6 +281,7 @@ rules:
   /dogtorance/i: dogtorance-app
   /xiaoyuzhou/i: xiao-yu-zhou
   /nuantimeta/i: nuanti-meta
+  /bluestacks/i: blue-stacks
   /googlebot/i: googlebot
   /tuyasmart/i: smart-life
   /kakaotalk/i: kakaotalk
@@ -323,6 +328,7 @@ rules:
   '/sogou web spider/i': sogou-web-spider
   /oai-searchbot/i: oai-searchbot
   '/chromium gost/i': 'chromium gost'
+  /sitekiosk/i: sitekiosk
   /chromium/i: chromium
   '/(?<!ri)viera/i': smartviera
   /nichrome/i: nichrome

@@ -407,6 +407,7 @@ final readonly class Headers
                         case 'safari':
                         case 'oai-searchbot':
                         case 'barrierefrei-finder-bot':
+                        case 'sitekiosk':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 
@@ -473,7 +474,7 @@ final readonly class Headers
                         case 'huawei-mobile-services':
                         case 'duckduck-bot':
                         case 'petalbot':
-                        case 'instagram app':
+                        case 'instagram-app':
                         case 'mistral-ai-user':
                         case 'meta-webindexer':
                         case 'cohere-ai':
@@ -504,6 +505,9 @@ final readonly class Headers
                         case 'company-enricher':
                         case 'page-source-search-bot':
                         case 'merchant-research-bot':
+                        case 'cloudflare-web-scanner':
+                        case 'xtracta-bot':
+                        case 'anti-browser-spy':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 
@@ -545,6 +549,8 @@ final readonly class Headers
                         case 'term-scope-bot':
                         case 'bodds-discovery':
                         case 'web-image-collection-research':
+                        case 'google-search':
+                        case 'compliance-index-bot':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 
@@ -805,6 +811,7 @@ final readonly class Headers
                     if ($lastPlatformCode instanceof \UaData\OsInterface) {
                         switch ($lastPlatformCode) {
                             case \BrowserDetector\Data\Os::ios:
+                            case \BrowserDetector\Data\Os::android:
                                 $platform       = $lastPlatformCode;
                                 $platformHeader = array_last($headersWithPlatformCode);
 

@@ -213,6 +213,7 @@ rules:
   /gaisbot/i: gais-bot
   /thinkchaos/i: think-chaos
   /robotstxtfetcher/i: robots-txt-fetcher
+  /mrc-labs-studio/i: mrc-labs-studio
   /polon/i: polon
   '/(?<![\/\(])robots(?![\._\-]txt)|testcrawler/i': testcrawler
   /mediumbot-metatagfetcher/i: mediumbot-metatag-fetcher
@@ -672,6 +673,7 @@ rules:
   /statusnestbacklinkspider/i: statusnest-backlink-spider
   '/online link validator/i': online-link-validator
   /featurebaselinksafety/i: featurebase-link-safety
+  /bestlinkscontactbot/i: best-links-contact-bot
   /monitorbacklinkswp/i: incoming-links-wordpress-plugin
   /linkscanprocessor/i: link-scan-processor
   /openbacklinksbot/i: open-backlinks-bot
@@ -1157,7 +1159,7 @@ rules:
   /bbc\.co\.uk\/display\/men\/page\+monitor/i: bbc-page-monitor
   '/kaspersky lab content filtering research/i': kaspersky-content-filtering-research
   '/cloudflare custom hostname verification/i': cloudflare-custom-hostname-verification
-  '/(?<![ap])lebrowser|com\.lenovo\.browser/i': 'lenovo browser'
+  '/(?<![acip])lebrowser|com\.lenovo\.browser/i': lenovo-browser
   /com\.meecel\.feedreader\.rssdemonad/i: rss-demon
   /com\.apple\.invitation-registration/i: apple-invites
   '/microb|maemo ?browser|tablet browser/i': microb
@@ -1416,6 +1418,7 @@ rules:
   /ankaufsprofilrecherche/i: ankaufsprofil-recherche
   /board-discovery-script/i: board-discovery-script
   /posthogimagefetcherbot/i: post-hog-image-fetcher-bot
+  /interleavedcurationbot/i: interleaved-curation-bot
   # @todo
   /secincyte-categorybot/i: secincyte-categorybot
   /donabase-psp-research/i: donabase-psp-research
@@ -1522,6 +1525,7 @@ rules:
   /mapdbwebsitereview/i: map-db-website-review
   /globaldirectorybot/i: global-directory-bot
   /realcyber-enricher/i: real-cyber-enricher
+  /heyfeed-agentscore/i: heyfeed-agent-score
   # @todo
   /digitalshadowsbot/i: digital-shadows-bot
   /netpeakcheckerbot/i: netpeak-checker-bot
@@ -1657,6 +1661,7 @@ rules:
   /probe-image-size/i: probe-image-size
   /registercheckbot/i: register-check-bot
   /scrappingproject/i: scrapping-project
+  /freedomainfinder/i: free-domain-finder
   # @todo
   /copyviodetector/i: copyvio-detector
   /statistikhessen/i: statistik-hessen
@@ -1844,6 +1849,7 @@ rules:
   /amle-sitecheck/i: amle-site-check
   /lastbotcapture/i: last-bot-capture
   /cookierocksbot/i: cookie-rocks-bot
+  /sourceip-sweep/i: sourceip-sweep
   # @todo
   /censysinspect/i: censysinspect
   /t3versionsbot/i: t3-versions-bot
@@ -1935,6 +1941,7 @@ rules:
   /safemailproxy/i: safe-mail-proxy
   /myra-accounts/i: myra-accounts
   /leadmoderadar/i: lead-mode-radar
+  /leadfeederbot/i: lead-feeder-bot
   # @todo
   /researchscan/i: rwth-aachen-researchscan
   /dataprovider/i: dataprovider-spider
@@ -2064,6 +2071,7 @@ rules:
   /termscopebot/i: term-scope-bot
   /swarm-census/i: swarm-census
   /librarianbot/i: librarian-bot
+  /speedtest-go/i: speedtest-go
   # @todo
   /bitsightbot/i: bitsightbot
   /surdotlybot/i: surdotlybot
@@ -2192,6 +2200,8 @@ rules:
   /weberknecht/i: weberknecht
   /bazarganbot/i: bazargan-bot
   /overturebot/i: overture-bot
+  /linkup-user/i: linkup-user
+  /coreautobot/i: core-auto-bot
   # @todo
   /domainscan/i: domainscan-server-monitoring
   /jobroboter/i: jobroboter
@@ -2308,6 +2318,7 @@ rules:
   /4ort-nexus/i: 4ort-nexus
   /foghornbot/i: foghorn-bot
   /astrionbot/i: astrion-bot
+  /xtractabot/i: xtracta-bot
   # @todo
   /kozmonavt|kocmohabt/i: kozmonavt
   /stractbot/i: stract-bot
@@ -2439,6 +2450,7 @@ rules:
   /veskonbot/i: veskon-bot
   /stripebot/i: stripe-bot
   /hybridbot/i: hybrid-bot
+  /hatchfeed/i: muse
   # @todo:
   /neevabot/i: neevabot
   /msoffice/i: office
@@ -2580,6 +2592,7 @@ rules:
   /reconbot/i: recon-bot
   /bakenbot/i: baken-bot
   /kwickbot/i: kwick-bot
+  /fewosuma/i: fewosuma
   # @todo:
   /whatcms/i: what-cms
   /phoenix/i: phoenix
