@@ -15,7 +15,7 @@
 
 ## Requirements
 
-This library requires PHP 8.3+.
+This library requires PHP 8.5+.
 Also a PSR-3 compatible logger and a PSR-16 compatible cache are required.
 
 ## Installation
@@ -57,6 +57,15 @@ $detector        = $detectorFactory();
 
 $result = $detector->getBrowser($the_user_agent);
 ```
+
+### Caching and updates
+
+Detection results are stored in the PSR-16 cache you pass to the `DetectorFactory`. The cache key depends only on the
+request headers, not on the version of this library, and no TTL is set by the library. After an upgrade or a rollback,
+results calculated by the other version are returned until they expire or are removed.
+
+Clear the cache whenever you change the version of this library or its dependencies, or use a separate cache namespace
+for each deployed version.
 
 ## The result
 
