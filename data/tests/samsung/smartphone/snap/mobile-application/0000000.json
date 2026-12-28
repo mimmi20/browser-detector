@@ -214,15 +214,60 @@
       "bits": 0
     },
     "os": {
-      "name": "Mac OS X",
-      "marketingName": "Mac OS X",
+      "name": "Android",
+      "marketingName": "Android",
       "version": "14.0.0",
-      "manufacturer": "apple",
+      "manufacturer": "google",
       "bits": 0
     },
     "engine": {
       "name": "Blink",
       "version": "124.0.6367.124",
+      "manufacturer": "google"
+    }
+  },
+  {
+    "headers": {
+      "user-agent": "Mozilla/5.0 (Linux; Android 14; SM-A146U Build/UP1A.231005.007; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/121.0.6167.165 Mobile Safari/537.36 Snapchat/12.85.1.0 (SM-A146U; Android 14#A146USQS6CXC1#34; gzip; panda; )"
+    },
+    "device": {
+      "architecture": "",
+      "deviceName": "SM-A146U",
+      "marketingName": "Galaxy A14 5G (USA)",
+      "manufacturer": "samsung",
+      "brand": "samsung",
+      "display": {
+        "width": 2408,
+        "height": 1080,
+        "touch": true,
+        "size": 6.6
+      },
+      "type": "smartphone",
+      "ismobile": true,
+      "istv": false,
+      "dualOrientation": true,
+      "simCount": 1,
+      "bits": 0
+    },
+    "client": {
+      "name": "Snapchat",
+      "modus": null,
+      "version": "12.85.1.0",
+      "manufacturer": "snap",
+      "type": "mobile-application",
+      "isbot": false,
+      "bits": 0
+    },
+    "os": {
+      "name": "Android",
+      "marketingName": "Android",
+      "version": "14.0.0",
+      "manufacturer": "google",
+      "bits": 0
+    },
+    "engine": {
+      "name": "Blink",
+      "version": "121.0.6167.165",
       "manufacturer": "google"
     }
   }
