@@ -323,6 +323,7 @@ rules:
   /prerender/i: prerender
   /accessiblewebbot/i: accessible-web-bot
   /reflectionbot/i: reflection-bot
+  /wappalyzer/i: wappalyzer
   /headlessedg/i: headless-edge
   /headlesschrome/i: headless-chrome
   '/sogou web spider/i': sogou-web-spider
@@ -380,6 +381,7 @@ rules:
   '/elements browser/i': 'elements browser'
   '/origin(?![-_a])/i': origin
   /framerelectron/i: framer-electron
+  /lastbotcapture/i: last-bot-capture
   /ntentbrowser/i: ntentbrowser
   /teslabrowser/i: teslabrowser
   /sparkdesktop/i: spark-desktop
@@ -495,7 +497,6 @@ rules:
   /functionize/i: functionize
   /webindexbot/i: web-index-bot
   /cybaaagent/i: cybaa-agent
-  /wappalyzer/i: wappalyzer
   /nfsbrowser/i: nfs-browser
   /centurybot/i: century-bot
   /manus-user/i: manus-user
