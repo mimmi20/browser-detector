@@ -1376,3 +1376,12 @@ ocaml-cohttp:
     search:
       - 'ocaml\-cohttp'
   engine: null
+speedtest-go:
+  name: 'speedtest-go'
+  manufacturer: unknown
+  type: library
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - 'speedtest\-go'
+  engine: null

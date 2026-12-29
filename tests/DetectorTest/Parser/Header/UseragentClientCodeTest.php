@@ -61,7 +61,7 @@ final class UseragentClientCodeTest extends TestCase
     public static function providerUa1(): array
     {
         return [
-            ['Instagram 396.0.0.46.242 Android (35/15; 420dpi; 1080x2400; Xiaomi; 24030PN60G; aurora; qcom; de_DE; 785863896)', 'instagram app'],
+            ['Instagram 396.0.0.46.242 Android (35/15; 420dpi; 1080x2400; Xiaomi; 24030PN60G; aurora; qcom; de_DE; 785863896)', 'instagram-app'],
             ['Virgin Radio/45.2.0.22026 / (Linux; Android 14) ExoPlayerLib/2.17.1 / samsung (SM-G996B)', 'virgin-radio'],
             ['TiviMate/4.7.0 (Onn. 4K Streaming Box; Android 12)', 'tivimate-app'],
             ['PugpigBolt 3.8.10 (samsung, Android 13) on phone (model SM-G998U)', 'pugpig-bolt'],

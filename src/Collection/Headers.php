@@ -407,6 +407,7 @@ final readonly class Headers
                         case 'safari':
                         case 'oai-searchbot':
                         case 'barrierefrei-finder-bot':
+                        case 'sitekiosk':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 
@@ -473,7 +474,7 @@ final readonly class Headers
                         case 'huawei-mobile-services':
                         case 'duckduck-bot':
                         case 'petalbot':
-                        case 'instagram app':
+                        case 'instagram-app':
                         case 'mistral-ai-user':
                         case 'meta-webindexer':
                         case 'cohere-ai':
@@ -504,6 +505,9 @@ final readonly class Headers
                         case 'company-enricher':
                         case 'page-source-search-bot':
                         case 'merchant-research-bot':
+                        case 'cloudflare-web-scanner':
+                        case 'xtracta-bot':
+                        case 'anti-browser-spy':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 
@@ -545,6 +549,8 @@ final readonly class Headers
                         case 'term-scope-bot':
                         case 'bodds-discovery':
                         case 'web-image-collection-research':
+                        case 'google-search':
+                        case 'compliance-index-bot':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 
@@ -781,6 +787,7 @@ final readonly class Headers
         if ($firstPlatformCode instanceof \UaData\OsInterface) {
             $platform       = $firstPlatformCode;
             $platformHeader = array_first($headersWithPlatformCode);
+            $versionHeader  = null;
 
             switch ($firstPlatformCode) {
                 case \BrowserDetector\Data\Os::linux:
@@ -793,6 +800,9 @@ final readonly class Headers
                     ) {
                         $platform       = $lastPlatformCode;
                         $platformHeader = array_last($headersWithPlatformCode);
+
+                        // the platform version client hint belongs to Linux, not to the selected platform
+                        $versionHeader = $platformHeader;
                     } else {
                         $platformHeader = array_first($headersWithPlatformCode);
                     }
@@ -805,8 +815,12 @@ final readonly class Headers
                     if ($lastPlatformCode instanceof \UaData\OsInterface) {
                         switch ($lastPlatformCode) {
                             case \BrowserDetector\Data\Os::ios:
+                            case \BrowserDetector\Data\Os::android:
                                 $platform       = $lastPlatformCode;
                                 $platformHeader = array_last($headersWithPlatformCode);
+
+                                // the platform version client hint belongs to macOS, not to the selected platform
+                                $versionHeader = $platformHeader;
 
                                 break;
                             default:
@@ -871,7 +885,7 @@ final readonly class Headers
                 \BrowserDetector\Data\Os::fireos => $this->getVersionForFireOs(),
                 \BrowserDetector\Data\Os::windows => $this->getVersionForWindows(),
                 \BrowserDetector\Data\Os::chromeos => $this->getVersionForChromeOs(),
-                default => $this->getVersionForGeneric($platform, $platformHeader),
+                default => $this->getVersionForGeneric($platform, $platformHeader, $versionHeader),
             };
 
             if ($platform === \BrowserDetector\Data\Os::windows) {
@@ -1024,13 +1038,27 @@ final readonly class Headers
         );
     }
 
-    /** @throws VersionContainsDerivateException */
-    private function getPlatformVersion(\UaData\OsInterface $os): VersionInterface
-    {
+    /**
+     * @param HeaderInterface|null $versionHeader the header the platform was detected from, if the platform version client hint does not belong to that platform
+     *
+     * @throws VersionContainsDerivateException
+     */
+    private function getPlatformVersion(
+        \UaData\OsInterface $os,
+        HeaderInterface | null $versionHeader = null,
+    ): VersionInterface {
+        if ($versionHeader?->hasPlatformVersion()) {
+            return $versionHeader->getPlatformVersionWithOs($os);
+        }
+
         $headersWithPlatformVersion = array_filter(
             $this->headers,
             static fn (HeaderInterface $header): bool => $header->hasPlatformVersion(),
         );
+
+        if ($versionHeader instanceof HeaderInterface) {
+            unset($headersWithPlatformVersion['sec-ch-ua-platform-version']);
+        }
 
         $platformHeaderVersion = array_first($headersWithPlatformVersion);
 
@@ -1100,9 +1128,10 @@ final readonly class Headers
     private function getVersionForGeneric(
         \UaData\OsInterface &$os,
         HeaderInterface | null $platformHeader,
+        HeaderInterface | null $versionHeader,
     ): VersionInterface {
         try {
-            return $this->getPlatformVersion($os);
+            return $this->getPlatformVersion($os, $versionHeader);
         } catch (VersionContainsDerivateException $e) {
             $derivate = $e->getDerivate();
 

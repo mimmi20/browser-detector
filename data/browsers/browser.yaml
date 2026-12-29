@@ -1,4 +1,4 @@
-'114 browser':
+114-browser:
   name: '114 Browser'
   manufacturer: unknown
   type: browser
@@ -7,7 +7,7 @@
     search:
       - 114Browser
   engine: blink
-'115 browser':
+115-browser:
   name: '115 Browser'
   manufacturer: 115-com
   type: browser
@@ -42,7 +42,7 @@
     factory: null
     search: null
   engine: blink
-'2345 chrome':
+2345-chrome:
   name: '2345 Chrome'
   manufacturer: leysin-media
   type: browser
@@ -332,7 +332,7 @@ aviator:
     search:
       - Aviator
   engine: null
-'avira scout':
+avira-scout:
   name: 'Avira Scout'
   manufacturer: avira-operations
   type: browser
@@ -619,7 +619,7 @@ chrome:
     search:
       - CriOS
   engine: webkit
-'chrome plus':
+chrome-plus:
   name: 'Chrome Plus'
   manufacturer: maple-studio
   type: browser
@@ -912,7 +912,7 @@ edge:
     search:
       - Edge
   engine: edge
-'edge mobile for android':
+edge-mobile-for-android:
   name: 'Edge Mobile for Android'
   manufacturer: microsoft
   type: browser
@@ -930,7 +930,7 @@ edge-mobile-for-ios:
     search:
       - EdgiOS
   engine: webkit
-'edge webview':
+edge-webview:
   name: 'Edge WebView'
   manufacturer: microsoft
   type: browser
@@ -998,7 +998,7 @@ espial-tv-browser:
       - Espial
       - Escape
   engine: webkit
-'eui browser':
+eui-browser:
   name: 'eUI Browser'
   manufacturer: unknown
   type: browser
@@ -1466,7 +1466,7 @@ ipick:
     search:
       - iPick
   engine: webkit
-'iridium browser':
+iridium-browser:
   name: 'Iridium Browser'
   manufacturer: iridium-browser-team
   type: browser
@@ -1642,7 +1642,7 @@ konqueror:
     search:
       - Kuaiso
   engine: blink
-'lenovo browser':
+lenovo-browser:
   name: 'Lenovo Browser'
   manufacturer: lenovo
   bits: 32
@@ -1846,7 +1846,7 @@ minimo:
     search:
       - Minimo
   engine: gecko
-'mint browser':
+mint-browser:
   name: 'Mint Browser'
   manufacturer: xiaomi
   type: browser
@@ -1874,7 +1874,7 @@ miui-browser:
       - MIUI\/V
       - MIUI
   engine: null
-'mobile lenovo browser':
+mobile-lenovo-browser:
   name: 'Mobile Lenovo Browser'
   manufacturer: lenovo
   bits: 32
@@ -2286,7 +2286,7 @@ opera-touch:
       - OPT
       - 'Opera Touch'
   engine: null
-'oppo browser':
+oppo-browser:
   name: 'Oppo Browser'
   manufacturer: oppo
   type: browser
@@ -2577,7 +2577,7 @@ quark:
       - QuarkPC
       - Quark
   engine: null
-'quick browser':
+quick-browser:
   name: 'Quick Browser'
   manufacturer: carlrogers
   type: browser
@@ -3509,7 +3509,7 @@ adblock-browser:
     search:
       - ABB
   engine: null
-'pi browser':
+pi-browser:
   name: 'Pi Browser'
   manufacturer: 'pi community'
   type: browser
@@ -5515,3 +5515,12 @@ nuanti-meta:
       - NuantiMeta
       - Nuanti
   engine: webkit
+data443-oracle-browser:
+  name: Data443-OracleBrowser
+  manufacturer: data-443-risk-mitigation
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Data443-OracleBrowser
+  engine: unknown

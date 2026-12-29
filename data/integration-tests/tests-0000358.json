@@ -5149,12 +5149,12 @@
         "bits": 0
       },
       "client": {
-        "name": "Chrome",
+        "name": "CloudflareWebScanner",
         "modus": null,
-        "version": "147.0.0",
-        "manufacturer": "google",
-        "type": "browser",
-        "isbot": false,
+        "version": "1.0.0",
+        "manufacturer": "cloud-flare",
+        "type": "crawler",
+        "isbot": true,
         "bits": 0
       },
       "os": {
