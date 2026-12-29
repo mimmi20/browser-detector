@@ -508,6 +508,7 @@ final readonly class Headers
                         case 'cloudflare-web-scanner':
                         case 'xtracta-bot':
                         case 'anti-browser-spy':
+                        case 'i-ask-bot':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 
@@ -551,6 +552,7 @@ final readonly class Headers
                         case 'web-image-collection-research':
                         case 'google-search':
                         case 'compliance-index-bot':
+                        case 'dataprovider-spider':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 

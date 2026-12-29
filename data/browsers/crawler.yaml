@@ -17437,3 +17437,21 @@ mrc-labs-studio:
     search:
       - MRC-Labs-Studio
   engine: unknown
+robots-check:
+  name: robots-check
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - robots-check
+  engine: unknown
+dronacharya-jobs-bot:
+  name: DronacharyaJobsBot
+  manufacturer: aback-group
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - DronacharyaJobsBot
+  engine: unknown

@@ -8,3 +8,12 @@ claude-bot:
       - Anthropic-Claude
       - ClaudeBot
   engine: unknown
+mistralai-training:
+  name: MistralAI-Training
+  manufacturer: mistral-ai
+  type: 'ai data scraper'
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - MistralAI-Training
+  engine: unknown

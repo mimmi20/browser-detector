@@ -214,6 +214,7 @@ rules:
   /thinkchaos/i: think-chaos
   /robotstxtfetcher/i: robots-txt-fetcher
   /mrc-labs-studio/i: mrc-labs-studio
+  /robots-check/i: robots-check
   /polon/i: polon
   '/(?<![\/\(])robots(?![\._\-]txt)|testcrawler/i': testcrawler
   /mediumbot-metatagfetcher/i: mediumbot-metatag-fetcher
@@ -1526,6 +1527,7 @@ rules:
   /globaldirectorybot/i: global-directory-bot
   /realcyber-enricher/i: real-cyber-enricher
   /heyfeed-agentscore/i: heyfeed-agent-score
+  /dronacharyajobsbot/i: dronacharya-jobs-bot
   # @todo
   /digitalshadowsbot/i: digital-shadows-bot
   /netpeakcheckerbot/i: netpeak-checker-bot
