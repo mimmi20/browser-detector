@@ -17455,3 +17455,57 @@ dronacharya-jobs-bot:
     search:
       - DronacharyaJobsBot
   engine: unknown
+web-image-archive:
+  name: WebImageArchive
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - WebImageArchive
+  engine: unknown
+woxa-search:
+  name: WoxaSearch
+  manufacturer: woxa
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - WoxaSearch
+  engine: unknown
+digalead:
+  name: digalead
+  manufacturer: rondix-ventures
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - digalead
+  engine: unknown
+gcpjson-links:
+  name: gcpjson-links
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - gcpjson-links
+  engine: unknown
+de-domain-archive:
+  name: DE-Domain-Archive
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - DE-Domain-Archive
+  engine: unknown
+security-assessment-harvester:
+  name: security-assessment-harvester
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - security-assessment-harvester
+  engine: unknown
