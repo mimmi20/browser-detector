@@ -110,7 +110,7 @@ final readonly class PlatformParser implements PlatformParserInterface
             '/kfreebsd/i' => Os::debianWithFreeBSDKernel,
             '/darwin; freebsd/i' => Os::macintosh,
             '/freebsd/i' => Os::freebsd,
-            '/(?<![0-9\-])bsd(?!ik)/i' => Os::bsd,
+            '/(?<![0-9e\-])bsd(?![ik])/i' => Os::bsd,
             '/debian apt-http/i' => Os::debian,
             '/plasma mobile/i' => Os::plasmaMobile,
             '/kubuntu/i' => Os::kubuntu,

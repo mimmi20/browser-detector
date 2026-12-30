@@ -5524,3 +5524,12 @@ data443-oracle-browser:
     search:
       - Data443-OracleBrowser
   engine: unknown
+supermium:
+  name: Supermium
+  manufacturer: shane-fournier
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Supermium
+  engine: unknown
