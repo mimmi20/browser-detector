@@ -1817,12 +1817,12 @@
         "bits": 0
       },
       "client": {
-        "name": "Chrome",
+        "name": "Checkly",
         "modus": null,
-        "version": "134.0.6998.35",
-        "manufacturer": "google",
-        "type": "browser",
-        "isbot": false,
+        "version": null,
+        "manufacturer": "checkly",
+        "type": "crawler",
+        "isbot": true,
         "bits": 0
       },
       "os": {
@@ -1867,12 +1867,12 @@
         "bits": 0
       },
       "client": {
-        "name": "Chrome",
+        "name": "NewRelicSynthetics",
         "modus": null,
-        "version": "100.0.4896.60",
-        "manufacturer": "google",
-        "type": "browser",
-        "isbot": false,
+        "version": "1.0.0",
+        "manufacturer": "unknown",
+        "type": "site-monitor",
+        "isbot": true,
         "bits": 0
       },
       "os": {
@@ -1917,12 +1917,12 @@
         "bits": 0
       },
       "client": {
-        "name": "Chrome",
+        "name": "Cozmo",
         "modus": null,
-        "version": "152.0.0.0",
-        "manufacturer": "google",
-        "type": "browser",
-        "isbot": false,
+        "version": "1.0.0",
+        "manufacturer": "scan-my-seo",
+        "type": "crawler",
+        "isbot": true,
         "bits": 0
       },
       "os": {
@@ -1967,12 +1967,12 @@
         "bits": 0
       },
       "client": {
-        "name": "Chrome",
+        "name": "Scope3",
         "modus": null,
-        "version": "133.0.0.0",
-        "manufacturer": "google",
-        "type": "browser",
-        "isbot": false,
+        "version": "2.0.0",
+        "manufacturer": "apostra",
+        "type": "crawler",
+        "isbot": true,
         "bits": 0
       },
       "os": {
@@ -2017,12 +2017,12 @@
         "bits": 0
       },
       "client": {
-        "name": "Chrome",
+        "name": "New York Times Newsgathering",
         "modus": null,
-        "version": "110.0.0.0",
-        "manufacturer": "google",
-        "type": "browser",
-        "isbot": false,
+        "version": null,
+        "manufacturer": "new-york-times",
+        "type": "crawler",
+        "isbot": true,
         "bits": 0
       },
       "os": {
@@ -2067,12 +2067,12 @@
         "bits": 0
       },
       "client": {
-        "name": "Generic Bot",
+        "name": "Feeder",
         "modus": null,
-        "version": null,
-        "manufacturer": "unknown",
-        "type": "crawler",
-        "isbot": true,
+        "version": "1.0.0",
+        "manufacturer": "really-simple",
+        "type": "feed-reader",
+        "isbot": false,
         "bits": 0
       },
       "os": {
@@ -2117,11 +2117,11 @@
         "bits": 0
       },
       "client": {
-        "name": "Chrome",
+        "name": "Antigravity",
         "modus": null,
-        "version": "152.0.7977.167",
+        "version": "2.42.0",
         "manufacturer": "google",
-        "type": "browser",
+        "type": "mobile-application",
         "isbot": false,
         "bits": 0
       },
@@ -2167,11 +2167,11 @@
         "bits": 0
       },
       "client": {
-        "name": "Chrome",
+        "name": "Antigravity",
         "modus": null,
-        "version": "152.0.7977.167",
+        "version": "2.41.1",
         "manufacturer": "google",
-        "type": "browser",
+        "type": "mobile-application",
         "isbot": false,
         "bits": 0
       },
@@ -2417,12 +2417,12 @@
         "bits": 0
       },
       "client": {
-        "name": "Safari",
+        "name": "Google-Agent",
         "modus": null,
         "version": null,
-        "manufacturer": "apple",
-        "type": "browser",
-        "isbot": false,
+        "manufacturer": "google",
+        "type": "AI Agent",
+        "isbot": true,
         "bits": 0
       },
       "os": {
@@ -3317,11 +3317,11 @@
         "bits": 0
       },
       "client": {
-        "name": "Chrome WebView",
+        "name": "Snapchat",
         "modus": null,
-        "version": "131.0.6678.20",
-        "manufacturer": "google",
-        "type": "browser",
+        "version": "13.14.0.48",
+        "manufacturer": "snap",
+        "type": "mobile-application",
         "isbot": false,
         "bits": 0
       },
@@ -4573,10 +4573,10 @@
         "bits": 0
       },
       "client": {
-        "name": "Chrome",
+        "name": "Vivaldi",
         "modus": null,
-        "version": "142.0.0",
-        "manufacturer": "google",
+        "version": "7.7.0",
+        "manufacturer": "vivaldi",
         "type": "browser",
         "isbot": false,
         "bits": 0
