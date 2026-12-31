@@ -26,7 +26,7 @@ use UaParser\DeviceParserInterface;
 use UaRequest\Exception\NotFoundException;
 use UaRequest\Header\DeviceCodeOnlyHeader;
 use UaResult\Bits\Bits;
-use UaResult\Device\Architecture;
+use UaArchitecture\Architecture;
 
 use function preg_match;
 use function sprintf;

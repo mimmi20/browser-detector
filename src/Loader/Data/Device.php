@@ -25,7 +25,7 @@ use Symfony\Component\Yaml\Exception\ParseException;
 use Symfony\Component\Yaml\Yaml;
 use UaDeviceType\Type;
 use UaResult\Bits\Bits;
-use UaResult\Device\Architecture;
+use UaArchitecture\Architecture;
 use UnexpectedValueException;
 
 use function array_key_exists;
@@ -193,7 +193,8 @@ final class Device implements DataInterface
                     : null;
 
                 $this->items[$stringKey] = new DataDevice(
-                    architecture: Architecture::from($dataArchitecture ?? ''),
+                    architecture: Architecture::tryFrom($dataArchitecture ?? '')
+                        ?? Architecture::unknown,
                     deviceName: $data['deviceName'],
                     marketingName: $data['marketingName'],
                     manufacturer: $data['manufacturer'],

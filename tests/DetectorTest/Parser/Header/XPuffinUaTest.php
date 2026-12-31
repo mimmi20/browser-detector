@@ -26,7 +26,7 @@ use PHPUnit\Framework\TestCase;
 use UaRequest\Exception\NotFoundException;
 use UaRequest\Header\XPuffinUa;
 use UaResult\Bits\Bits;
-use UaResult\Device\Architecture;
+use UaArchitecture\Architecture;
 
 use function sprintf;
 

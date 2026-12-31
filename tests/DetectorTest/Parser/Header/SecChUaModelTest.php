@@ -27,7 +27,7 @@ use Psr\Log\LoggerInterface;
 use UaRequest\Exception\NotFoundException;
 use UaRequest\Header\DeviceCodeOnlyHeader;
 use UaResult\Bits\Bits;
-use UaResult\Device\Architecture;
+use UaArchitecture\Architecture;
 
 use function mb_strtolower;
 use function mb_trim;

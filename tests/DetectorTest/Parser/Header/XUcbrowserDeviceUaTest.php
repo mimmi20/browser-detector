@@ -29,7 +29,7 @@ use UaParser\PlatformParserInterface;
 use UaRequest\Exception\NotFoundException;
 use UaRequest\Header\XUcbrowserDeviceUa;
 use UaResult\Bits\Bits;
-use UaResult\Device\Architecture;
+use UaArchitecture\Architecture;
 
 use function sprintf;
 

@@ -34,7 +34,7 @@ use UaParser\DeviceParserInterface;
 use UaParser\EngineParserInterface;
 use UaRequest\Header\XOperaminiPhoneUa;
 use UaResult\Bits\Bits;
-use UaResult\Device\Architecture;
+use UaArchitecture\Architecture;
 use UnexpectedValueException;
 
 use function sprintf;

@@ -33,7 +33,7 @@ use PHPUnit\Framework\TestCase;
 use UaParser\DeviceParserInterface;
 use UaRequest\Header\FullHeader;
 use UaResult\Bits\Bits;
-use UaResult\Device\Architecture;
+use UaArchitecture\Architecture;
 use UnexpectedValueException;
 
 use function preg_match;

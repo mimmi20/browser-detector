@@ -34,7 +34,7 @@ use UaRequest\Header\HeaderInterface;
 use UaRequest\RequestBuilderInterface;
 use UaResult\Bits\Bits;
 use UaResult\Company\Company;
-use UaResult\Device\Architecture;
+use UaArchitecture\Architecture;
 use UaResult\Device\Device;
 use UaResult\Device\Display;
 use UaResult\Os\Os;

@@ -38,7 +38,7 @@ use UaResult\Bits\Bits;
 use UaResult\Browser\Browser;
 use UaResult\Browser\BrowserInterface;
 use UaResult\Company\Company;
-use UaResult\Device\Architecture;
+use UaArchitecture\Architecture;
 use UaResult\Device\Device;
 use UaResult\Device\Display;
 use UaResult\Device\FormFactor;

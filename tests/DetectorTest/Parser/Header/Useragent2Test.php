@@ -42,7 +42,7 @@ use UaParser\PlatformParserInterface;
 use UaRequest\Header\FullHeader;
 use UaResult\Bits\Bits;
 use UaResult\Company\Company;
-use UaResult\Device\Architecture;
+use UaArchitecture\Architecture;
 use UaResult\Engine\Engine;
 use UnexpectedValueException;
 
