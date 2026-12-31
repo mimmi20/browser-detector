@@ -24,10 +24,10 @@ use PHPUnit\Framework\Exception;
 use PHPUnit\Framework\ExpectationFailedException;
 use PHPUnit\Framework\TestCase;
 use Psr\Log\LoggerInterface;
+use UaArchitecture\Architecture;
 use UaRequest\Exception\NotFoundException;
 use UaRequest\Header\DeviceCodeOnlyHeader;
 use UaResult\Bits\Bits;
-use UaArchitecture\Architecture;
 
 use function mb_strtolower;
 use function mb_trim;

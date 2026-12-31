@@ -31,6 +31,7 @@ use PHPUnit\Framework\Exception;
 use PHPUnit\Framework\ExpectationFailedException;
 use PHPUnit\Framework\TestCase;
 use Psr\Log\LoggerInterface;
+use UaArchitecture\Architecture;
 use UaLoader\BrowserLoaderInterface;
 use UaLoader\EngineLoaderInterface;
 use UaLoader\PlatformLoaderInterface;
@@ -42,7 +43,6 @@ use UaParser\PlatformParserInterface;
 use UaRequest\Header\FullHeader;
 use UaResult\Bits\Bits;
 use UaResult\Company\Company;
-use UaArchitecture\Architecture;
 use UaResult\Engine\Engine;
 use UnexpectedValueException;
 

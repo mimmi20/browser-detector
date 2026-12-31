@@ -13,9 +13,9 @@ declare(strict_types = 1);
 
 namespace BrowserDetector\Loader\InitData;
 
+use UaArchitecture\Architecture;
 use UaDeviceType\Type;
 use UaResult\Bits\Bits;
-use UaArchitecture\Architecture;
 
 /** @phpcs:disable SlevomatCodingStandard.Classes.RequireConstructorPropertyPromotion.RequiredConstructorPropertyPromotion */
 final class Device

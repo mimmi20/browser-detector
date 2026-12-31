@@ -26,10 +26,10 @@ use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\Exception;
 use PHPUnit\Framework\ExpectationFailedException;
 use PHPUnit\Framework\TestCase;
+use UaArchitecture\Architecture;
 use UaRequest\Exception\NotFoundException;
 use UaRequest\Header\ClientHeader;
 use UaResult\Bits\Bits;
-use UaArchitecture\Architecture;
 use UnexpectedValueException;
 
 use function sprintf;

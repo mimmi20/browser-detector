@@ -23,9 +23,9 @@ use RecursiveIteratorIterator;
 use SplFileInfo;
 use Symfony\Component\Yaml\Exception\ParseException;
 use Symfony\Component\Yaml\Yaml;
+use UaArchitecture\Architecture;
 use UaDeviceType\Type;
 use UaResult\Bits\Bits;
-use UaArchitecture\Architecture;
 use UnexpectedValueException;
 
 use function array_key_exists;
