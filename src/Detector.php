@@ -24,6 +24,7 @@ use Psr\Log\LoggerInterface;
 use Psr\SimpleCache\InvalidArgumentException;
 use UaBits\Bits;
 use UaDeviceType\Type;
+use UaFormFactor\FormFactor;
 use UaLoader\BrowserLoaderInterface;
 use UaLoader\EngineLoaderInterface;
 use UaLoader\Exception\NotFoundException;
@@ -31,7 +32,6 @@ use UaLoader\PlatformLoaderInterface;
 use UaRequest\GenericRequestInterface;
 use UaRequest\Header\HeaderInterface;
 use UaRequest\RequestBuilderInterface;
-use UaResult\Device\FormFactor;
 use UaResult\Result\Result;
 use UnexpectedValueException;
 
