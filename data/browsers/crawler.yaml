@@ -17509,3 +17509,30 @@ security-assessment-harvester:
     search:
       - security-assessment-harvester
   engine: unknown
+rprobe:
+  name: rprobe
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - rprobe
+  engine: unknown
+lesezeichen-check:
+  name: LesezeichenCheck
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - LesezeichenCheck
+  engine: unknown
+parse-bot:
+  name: Parsebot
+  manufacturer: parse-api
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Parsebot
+  engine: unknown

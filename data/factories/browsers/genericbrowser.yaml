@@ -370,6 +370,7 @@ rules:
   /newsbeuter/i: newsbeuter
   /downcast/i: downcast
   /boxee/i: boxee
+  '/com\.google\.tvos\.googleinteractivemediaads/i': interactive-media-ads-sdk
   '/(?<!like )itunes/i': itunes
   '/apple ?tv/i': apple-tv-app
   '/^symfony httpclient/i': symfony-http-client
@@ -2602,6 +2603,7 @@ rules:
   /kwickbot/i: kwick-bot
   /fewosuma/i: fewosuma
   /digalead/i: digalead
+  /parsebot/i: parse-bot
   # @todo:
   /whatcms/i: what-cms
   /phoenix/i: phoenix
