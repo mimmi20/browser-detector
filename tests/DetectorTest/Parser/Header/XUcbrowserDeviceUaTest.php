@@ -23,13 +23,13 @@ use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\ExpectationFailedException;
 use PHPUnit\Framework\TestCase;
 use UaArchitecture\Architecture;
+use UaBits\Bits;
 use UaNormalizer\Normalizer\Exception\Exception;
 use UaNormalizer\NormalizerFactory;
 use UaParser\DeviceParserInterface;
 use UaParser\PlatformParserInterface;
 use UaRequest\Exception\NotFoundException;
 use UaRequest\Header\XUcbrowserDeviceUa;
-use UaResult\Bits\Bits;
 
 use function sprintf;
 

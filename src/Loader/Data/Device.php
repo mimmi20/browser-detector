@@ -24,8 +24,8 @@ use SplFileInfo;
 use Symfony\Component\Yaml\Exception\ParseException;
 use Symfony\Component\Yaml\Yaml;
 use UaArchitecture\Architecture;
+use UaBits\Bits;
 use UaDeviceType\Type;
-use UaResult\Bits\Bits;
 use UnexpectedValueException;
 
 use function array_key_exists;

@@ -18,11 +18,11 @@ use BrowserDetector\Version\VersionBuilderInterface;
 use Override;
 use Psr\Log\LoggerInterface;
 use RuntimeException;
+use UaBits\Bits;
 use UaBrowserType\Type;
 use UaLoader\BrowserLoaderInterface;
 use UaLoader\Data\ClientDataInterface;
 use UaLoader\Exception\NotFoundException;
-use UaResult\Bits\Bits;
 use UaResult\Browser\Browser;
 use UaResult\Company\Company;
 

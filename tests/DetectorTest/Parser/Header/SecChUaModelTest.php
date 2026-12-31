@@ -25,9 +25,9 @@ use PHPUnit\Framework\ExpectationFailedException;
 use PHPUnit\Framework\TestCase;
 use Psr\Log\LoggerInterface;
 use UaArchitecture\Architecture;
+use UaBits\Bits;
 use UaRequest\Exception\NotFoundException;
 use UaRequest\Header\DeviceCodeOnlyHeader;
-use UaResult\Bits\Bits;
 
 use function mb_strtolower;
 use function mb_trim;

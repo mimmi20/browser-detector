@@ -30,9 +30,9 @@ use PHPUnit\Framework\Exception;
 use PHPUnit\Framework\ExpectationFailedException;
 use PHPUnit\Framework\TestCase;
 use UaArchitecture\Architecture;
+use UaBits\Bits;
 use UaRequest\Exception\NotFoundException;
 use UaRequest\Header\ClientHeader;
-use UaResult\Bits\Bits;
 use UnexpectedValueException;
 
 use function in_array;
