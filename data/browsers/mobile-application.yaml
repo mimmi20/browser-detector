@@ -4848,3 +4848,12 @@ famino-shared-family-calendar:
     factory: null
     search: null
   engine: null
+antigravity:
+  name: Antigravity
+  manufacturer: google
+  type: mobile-application
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Antigravity
+  engine: null

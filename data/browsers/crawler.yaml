@@ -17536,3 +17536,48 @@ parse-bot:
     search:
       - Parsebot
   engine: unknown
+privaia-jobs-indexer:
+  name: PrivaiaJobsIndexer
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - PrivaiaJobsIndexer
+  engine: unknown
+nytimes-newsgathering:
+  name: 'New York Times Newsgathering'
+  manufacturer: new-york-times
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - nyt_scraping
+  engine: null
+scope3:
+  name: Scope3
+  manufacturer: apostra
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Scope3
+  engine: null
+cozmo:
+  name: Cozmo
+  manufacturer: scan-my-seo
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - ScanMySEO
+  engine: null
+checkly:
+  name: Checkly
+  manufacturer: checkly
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Checkly
+  engine: null

@@ -303,6 +303,7 @@ final class SecChUaTest extends TestCase
             ['"Not:A-Brand";v="8", "Chromium";v="156", "Neo";v="156"', true, 'neo-browser', true, '156.0.0', true, Engine::blink, true, '156.0.0'],
             ['"None";v="4", "Chromium";v="138", "Not.A/Brand";v="24"', false, null, false, null, true, Engine::blink, true, '138.0.0'],
             ['"Opera GX Android";v="3", "Opera GX Android";v="3", "Android WebView";v="149", "Chromium";v="149", "Not)A;Brand";v="24"', true, 'opera-gx', true, '3.0.0', true, Engine::blink, true, '149.0.0'],
+            ['"Google Chrome";v="142", "Vivaldi";v="7.7", "Chromium";v="142", "Not_A Brand";v="99"', true, 'vivaldi', true, '7.7.0', true, Engine::blink, true, '142.0.0'],
         ];
     }
 }

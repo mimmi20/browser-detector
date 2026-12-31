@@ -509,6 +509,7 @@ final readonly class Headers
                         case 'xtracta-bot':
                         case 'anti-browser-spy':
                         case 'i-ask-bot':
+                        case 'claude-agent':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 
