@@ -5518,7 +5518,7 @@ nuanti-meta:
 data443-oracle-browser:
   name: Data443-OracleBrowser
   manufacturer: data-443-risk-mitigation
-  type: crawler
+  type: browser
   version:
     factory: \BrowserDetector\Version\VersionBuilderFactory
     search:
@@ -5527,7 +5527,7 @@ data443-oracle-browser:
 supermium:
   name: Supermium
   manufacturer: shane-fournier
-  type: crawler
+  type: browser
   version:
     factory: \BrowserDetector\Version\VersionBuilderFactory
     search:
