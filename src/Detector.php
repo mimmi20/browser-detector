@@ -3,7 +3,7 @@
 /**
  * This file is part of the browser-detector package.
  *
- * Copyright (c) 2012-2026, Thomas Mueller <mimmi20@live.de>
+ * Copyright (c) 2012-2027, Thomas Mueller <mimmi20@live.de>
  *
  * For the full copyright and license information, please view the LICENSE
  * file that was distributed with this source code.
@@ -206,6 +206,19 @@ final readonly class Detector implements DetectorInterface
         $deviceBits   = $headers->getDeviceBitness();
         $deviceType   = $device->getType();
 
+        $headersArray = array_map(
+            callback: static fn (HeaderInterface $header): string => $header->getValue(),
+            array: $genericRequest->getHeaders(),
+        );
+
+        // if (
+        //     array_key_exists('sec-ch-ua-form-factors', $headersArray)
+        //     && $headersArray['sec-ch-ua-form-factors'] === '"EInk", "Xr"'
+        //     && $headersArray['user-agent'] === 'Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Mobile Safari/537.36'
+        // ) {
+        //     var_dump($deviceFormFactor);
+        // }
+
         if ($deviceFormFactor === FormFactor::unknown || $deviceFormFactor === FormFactor::mobile) {
             $isMobile = $headers->getDeviceIsMobile() ?? $deviceType->isMobile();
         } elseif ($deviceFormFactor === FormFactor::desktop) {
@@ -226,10 +239,7 @@ final readonly class Detector implements DetectorInterface
         }
 
         return new Result(
-            headers: array_map(
-                callback: static fn (HeaderInterface $header): string => $header->getValue(),
-                array: $genericRequest->getHeaders(),
-            ),
+            headers: $headersArray,
             device: $device
                 ->withArchitecture($architecture)
                 ->withType($deviceType)
