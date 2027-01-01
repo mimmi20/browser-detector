@@ -1708,5 +1708,95 @@
       "version": null,
       "manufacturer": "unknown"
     }
+  },
+  {
+    "headers": {
+      "user-agent": "atc/1.0 watchOS/8 model/Watch6,2 hwp/t8301 build/18T567 (6; dt:226)"
+    },
+    "device": {
+      "architecture": "",
+      "deviceName": "Watch 6,2",
+      "marketingName": "Watch Series 6 (44mm)",
+      "manufacturer": "apple",
+      "brand": "apple",
+      "display": {
+        "width": 448,
+        "height": 368,
+        "touch": true,
+        "size": 1.78
+      },
+      "type": "smart-watch",
+      "ismobile": true,
+      "istv": false,
+      "dualOrientation": true,
+      "simCount": 0,
+      "bits": 0
+    },
+    "client": {
+      "name": null,
+      "modus": null,
+      "version": null,
+      "manufacturer": "unknown",
+      "type": "unknown",
+      "isbot": false,
+      "bits": 0
+    },
+    "os": {
+      "name": "watchOS",
+      "marketingName": "watchOS",
+      "version": "8.0.0",
+      "manufacturer": "apple",
+      "bits": 0
+    },
+    "engine": {
+      "name": null,
+      "version": null,
+      "manufacturer": "unknown"
+    }
+  },
+  {
+    "headers": {
+      "user-agent": "atc/1.0 watchOS/5.1.3 model/Watch3,4 hwp/t8004 build/16S5535a (6; dt:156)"
+    },
+    "device": {
+      "architecture": "",
+      "deviceName": "Watch 3,4",
+      "marketingName": "Watch Series 3 (42mm)",
+      "manufacturer": "apple",
+      "brand": "apple",
+      "display": {
+        "width": 390,
+        "height": 312,
+        "touch": true,
+        "size": 1.65
+      },
+      "type": "smart-watch",
+      "ismobile": true,
+      "istv": false,
+      "dualOrientation": true,
+      "simCount": 0,
+      "bits": 0
+    },
+    "client": {
+      "name": null,
+      "modus": null,
+      "version": null,
+      "manufacturer": "unknown",
+      "type": "unknown",
+      "isbot": false,
+      "bits": 0
+    },
+    "os": {
+      "name": "watchOS",
+      "marketingName": "watchOS",
+      "version": "5.1.3",
+      "manufacturer": "apple",
+      "bits": 0
+    },
+    "engine": {
+      "name": null,
+      "version": null,
+      "manufacturer": "unknown"
+    }
   }
 ]
