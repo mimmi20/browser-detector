@@ -1494,3 +1494,12 @@ sonic-wall-mobile-connect-for-os-x:
     search:
       - 'SonicWALL Mobile Connect for OS X'
   engine: null
+antigravity:
+  name: Antigravity
+  manufacturer: google
+  type: application
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Antigravity
+  engine: null
