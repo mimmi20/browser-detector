@@ -1,6 +1,6 @@
 rules:
   /bdbrowserhd/i: baidu-browser-hd
-  /tiktok|musical_ly|com\.zhiliaoapp\.musically/i: tiktok
+  /tiktok|musical_ly|com\.zhiliaoapp\.musically|trill_/i: tiktok
   '/bidubrowser|(?<!n)spark\//i': baidu-spark
   /tieba/i: tieba
   /baidubrowser|bdbrowser/i: baidu-browser
@@ -16,6 +16,7 @@ rules:
   '/ mms\//i': opera-neon
   /huaweibrowser/i: huawei-browser
   '/hmscore(?:[ \/][\d.]+)?(?!.*huaweibrowser)/i': huawei-mobile-services
+  /camoufox/i: camoufox
   '/opera mobi|(?:android|mtk|maui|samsung|windows ce|symbos).*(?:opera|opr\/)|(?:opera|opr\/).*(?:android|mtk|maui|samsung|windows ce|symbos)/i': opera-mobile
   /opr\//i: opera
   /midori/i: midori

@@ -17581,3 +17581,12 @@ checkly:
     search:
       - Checkly
   engine: null
+fzjuelich-bot:
+  name: fzjuelich-bot
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - fzjuelich-bot
+  engine: unknown

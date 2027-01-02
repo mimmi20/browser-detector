@@ -5533,3 +5533,12 @@ supermium:
     search:
       - Supermium
   engine: unknown
+camoufox:
+  name: Camoufox
+  manufacturer: unknown
+  type: browser
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Camoufox
+  engine: gecko

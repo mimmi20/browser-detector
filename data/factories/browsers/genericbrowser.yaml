@@ -1127,7 +1127,7 @@ rules:
   /tvirl/i: tvirl
   '/chrome.*(?<!agent)version|(?<!agent)version.*chrome|com\.android\.browser/i': 'android webview'
   /^com\.jio\.media\.jiobeats\/|^com\.saavn\.android|^saavn/i: jio-saavn
-  /tiktok|musical_ly|com\.zhiliaoapp\.musically/i: tiktok
+  /tiktok|musical_ly|com\.zhiliaoapp\.musically|trill_/i: tiktok
   '/quantcast profile builder/i': 'quantcast profile builder'
   /me\.android\.browser/i: 'me browser'
   /bookshelf-android/i: bookshelf
@@ -1950,6 +1950,7 @@ rules:
   /myra-accounts/i: myra-accounts
   /leadmoderadar/i: lead-mode-radar
   /leadfeederbot/i: lead-feeder-bot
+  /fzjuelich-bot/i: fzjuelich-bot
   # @todo
   /researchscan/i: rwth-aachen-researchscan
   /dataprovider/i: dataprovider-spider
@@ -2328,6 +2329,7 @@ rules:
   /astrionbot/i: astrion-bot
   /xtractabot/i: xtracta-bot
   /woxasearch/i: woxa-search
+  /fastmailua/i: fastmail
   # @todo
   /kozmonavt|kocmohabt/i: kozmonavt
   /stractbot/i: stract-bot

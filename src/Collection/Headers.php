@@ -683,7 +683,7 @@ final readonly class Headers
             'miui-browser', 'huawei-browser', 'hola', 'tusk-browser', 'ojr-browser', 'surfy-browser', 'smartview-browser', 'vibe-mate', 'vd-browser', 'arvin-browser', 'sp-browser', 'duckduck-bot' => $clientVersions['user-agent'] ?? array_last(
                 $clientVersions,
             ),
-            'vivaldi', 'samsungbrowser' => array_key_exists(
+            'vivaldi', 'samsungbrowser', 'yowser' => array_key_exists(
                 'sec-ch-ua-full-version-list',
                 $headersWithClientCodeFiltered,
             ) ? $clientVersions['sec-ch-ua-full-version-list']
