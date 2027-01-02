@@ -627,3 +627,12 @@ silver-reader:
     search:
       - SilverReader
   engine: unknown
+feeder:
+  name: Feeder
+  manufacturer: really-simple
+  type: feed-reader
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Feeder
+  engine: unknown

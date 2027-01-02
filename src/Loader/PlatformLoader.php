@@ -3,7 +3,7 @@
 /**
  * This file is part of the browser-detector package.
  *
- * Copyright (c) 2012-2026, Thomas Mueller <mimmi20@live.de>
+ * Copyright (c) 2012-2027, Thomas Mueller <mimmi20@live.de>
  *
  * For the full copyright and license information, please view the LICENSE
  * file that was distributed with this source code.
@@ -17,9 +17,9 @@ use BrowserDetector\Version\VersionBuilderInterface;
 use BrowserDetector\Version\VersionInterface;
 use Override;
 use Psr\Log\LoggerInterface;
+use UaBits\Bits;
 use UaLoader\Exception\NotFoundException;
 use UaLoader\PlatformLoaderInterface;
-use UaResult\Bits\Bits;
 use UaResult\Company\Company;
 use UaResult\Os\Os;
 use UaResult\Os\OsInterface;

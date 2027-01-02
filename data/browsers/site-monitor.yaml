@@ -567,3 +567,12 @@ sixy-ch:
     search:
       - Sixy\.ch
   engine: null
+new-relic-synthetics:
+  name: NewRelicSynthetics
+  manufacturer: unknown
+  type: site-monitor
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - NewRelicSynthetics
+  engine: null

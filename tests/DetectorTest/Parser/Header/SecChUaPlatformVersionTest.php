@@ -3,7 +3,7 @@
 /**
  * This file is part of the browser-detector package.
  *
- * Copyright (c) 2012-2026, Thomas Mueller <mimmi20@live.de>
+ * Copyright (c) 2012-2027, Thomas Mueller <mimmi20@live.de>
  *
  * For the full copyright and license information, please view the LICENSE
  * file that was distributed with this source code.
@@ -26,10 +26,10 @@ use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\Exception;
 use PHPUnit\Framework\ExpectationFailedException;
 use PHPUnit\Framework\TestCase;
+use UaArchitecture\Architecture;
+use UaBits\Bits;
 use UaRequest\Exception\NotFoundException;
 use UaRequest\Header\PlatformVersionOnlyHeader;
-use UaResult\Bits\Bits;
-use UaResult\Device\Architecture;
 use UnexpectedValueException;
 
 use function sprintf;

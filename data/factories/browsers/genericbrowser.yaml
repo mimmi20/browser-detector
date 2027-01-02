@@ -214,6 +214,7 @@ rules:
   /thinkchaos/i: think-chaos
   /robotstxtfetcher/i: robots-txt-fetcher
   /mrc-labs-studio/i: mrc-labs-studio
+  /robots-check/i: robots-check
   /polon/i: polon
   '/(?<![\/\(])robots(?![\._\-]txt)|testcrawler/i': testcrawler
   /mediumbot-metatagfetcher/i: mediumbot-metatag-fetcher
@@ -369,6 +370,7 @@ rules:
   /newsbeuter/i: newsbeuter
   /downcast/i: downcast
   /boxee/i: boxee
+  '/com\.google\.tvos\.googleinteractivemediaads/i': interactive-media-ads-sdk
   '/(?<!like )itunes/i': itunes
   '/apple ?tv/i': apple-tv-app
   '/^symfony httpclient/i': symfony-http-client
@@ -680,6 +682,7 @@ rules:
   /linkscannerbot/i: link-scanner-bot
   /brokenlinksbot/i: broken-links-bot
   '/linkstats bot/i': 'linkstats bot'
+  /gcpjson-links/i: gcpjson-links
   /linksmanager/i: linksmanager
   /bcklinks/i: bcklinks
   /ohdear\/|ohdear\.app/i: oh-dear
@@ -1124,7 +1127,7 @@ rules:
   /tvirl/i: tvirl
   '/chrome.*(?<!agent)version|(?<!agent)version.*chrome|com\.android\.browser/i': 'android webview'
   /^com\.jio\.media\.jiobeats\/|^com\.saavn\.android|^saavn/i: jio-saavn
-  /tiktok|musical_ly|com\.zhiliaoapp\.musically/i: tiktok
+  /tiktok|musical_ly|com\.zhiliaoapp\.musically|trill_/i: tiktok
   '/quantcast profile builder/i': 'quantcast profile builder'
   /me\.android\.browser/i: 'me browser'
   /bookshelf-android/i: bookshelf
@@ -1357,6 +1360,7 @@ rules:
   /ecommercelab-catalog-research/i: ecommercelab-catalog-research
   /atevesearchsourceurldiscovery/i: ateve-search-source-url-discovery
   /kitten-cv-web-company-scanner/i: kitten-cv-web-company-scanner
+  /security-assessment-harvester/i: security-assessment-harvester
   # @todo
   /akquise-werning-branchentext/i: akquise-werning-branchentext
   /searchbot\/.*theradicalparty/i: radical-search-bot
@@ -1526,6 +1530,8 @@ rules:
   /globaldirectorybot/i: global-directory-bot
   /realcyber-enricher/i: real-cyber-enricher
   /heyfeed-agentscore/i: heyfeed-agent-score
+  /dronacharyajobsbot/i: dronacharya-jobs-bot
+  /mistralai-training/i: mistralai-training
   # @todo
   /digitalshadowsbot/i: digital-shadows-bot
   /netpeakcheckerbot/i: netpeak-checker-bot
@@ -1610,6 +1616,7 @@ rules:
   /actes-activecheck/i: actes-active-check
   /nametech-devcheck/i: nametech-devcheck
   /was\.tenable\.com/i: tenable-asm
+  /de-domain-archive/i: de-domain-archive
   # @todo
   /uphonewebbrowser/i: uphone-browser
   /accessiblewebbot/i: accessible-web-bot
@@ -1794,6 +1801,7 @@ rules:
   /thumbshots-?bot/i: thumbshotsbot
   /bodds-discovery/i: bodds-discovery
   /companyenricher/i: company-enricher
+  /webimagearchive/i: web-image-archive
   # @todo
   /vexelsearchbot/i: vexel-search-bot
   /awariosmartbot/i: awario-smart-bot
@@ -1942,6 +1950,7 @@ rules:
   /myra-accounts/i: myra-accounts
   /leadmoderadar/i: lead-mode-radar
   /leadfeederbot/i: lead-feeder-bot
+  /fzjuelich-bot/i: fzjuelich-bot
   # @todo
   /researchscan/i: rwth-aachen-researchscan
   /dataprovider/i: dataprovider-spider
@@ -2319,6 +2328,8 @@ rules:
   /foghornbot/i: foghorn-bot
   /astrionbot/i: astrion-bot
   /xtractabot/i: xtracta-bot
+  /woxasearch/i: woxa-search
+  /fastmailua/i: fastmail
   # @todo
   /kozmonavt|kocmohabt/i: kozmonavt
   /stractbot/i: stract-bot
@@ -2593,6 +2604,9 @@ rules:
   /bakenbot/i: baken-bot
   /kwickbot/i: kwick-bot
   /fewosuma/i: fewosuma
+  /digalead/i: digalead
+  /parsebot/i: parse-bot
+  /feeder\//i: feeder
   # @todo:
   /whatcms/i: what-cms
   /phoenix/i: phoenix

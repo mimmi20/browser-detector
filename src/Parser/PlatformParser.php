@@ -3,7 +3,7 @@
 /**
  * This file is part of the browser-detector package.
  *
- * Copyright (c) 2012-2026, Thomas Mueller <mimmi20@live.de>
+ * Copyright (c) 2012-2027, Thomas Mueller <mimmi20@live.de>
  *
  * For the full copyright and license information, please view the LICENSE
  * file that was distributed with this source code.
@@ -110,7 +110,7 @@ final readonly class PlatformParser implements PlatformParserInterface
             '/kfreebsd/i' => Os::debianWithFreeBSDKernel,
             '/darwin; freebsd/i' => Os::macintosh,
             '/freebsd/i' => Os::freebsd,
-            '/(?<![0-9\-])bsd(?!k)/i' => Os::bsd,
+            '/(?<![0-9e\-])bsd(?![ik])/i' => Os::bsd,
             '/debian apt-http/i' => Os::debian,
             '/plasma mobile/i' => Os::plasmaMobile,
             '/kubuntu/i' => Os::kubuntu,

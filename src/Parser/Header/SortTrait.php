@@ -3,7 +3,7 @@
 /**
  * This file is part of the browser-detector package.
  *
- * Copyright (c) 2012-2026, Thomas Mueller <mimmi20@live.de>
+ * Copyright (c) 2012-2027, Thomas Mueller <mimmi20@live.de>
  *
  * For the full copyright and license information, please view the LICENSE
  * file that was distributed with this source code.
@@ -46,7 +46,7 @@ trait SortTrait
             $code = mb_strtolower($brand);
 
             $fullVersionList[$brand] = match ($code) {
-                'operamobile', 'microsoft edge webview2', 'yowser', 'edge side panel', 'version', 'opera mini android', 'puffin', 'opera gx android' => 2,
+                'operamobile', 'microsoft edge webview2', 'yowser', 'edge side panel', 'version', 'opera mini android', 'puffin', 'opera gx android', 'vivaldi' => 2,
                 'chromium' => 0,
                 default => 1,
             };

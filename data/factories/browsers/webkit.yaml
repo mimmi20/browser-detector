@@ -103,6 +103,8 @@ rules:
   /google-extended/i: google-extended
   /trellodesktop/i: trello-desktop
   /opencode-user/i: open-code-user
+  /lead-?scraper/i: lead-scraper
+  /google-agent/i: google-agent
   /blogbeatbot/i: blog-beat-bot
   /linkedinbot/i: linkedinbot
   /telegrambot/i: telegrambot
@@ -306,7 +308,7 @@ rules:
   /nprone_android/i: npr-app
   /tiktokspider/i: tiktok-spider
   '/com\.tcl\.browser|\d+\/tclwebkit\d+[.\d]*/i': browse-here
-  /tiktok|musical_ly|com\.zhiliaoapp\.musically/i: tiktok
+  /tiktok|musical_ly|com\.zhiliaoapp\.musically|trill_/i: tiktok
   /imoandroid\/20\d{2}/i: imo-hd-video-calls-chat
   /avastsecurebrowser/i: avast-secure-browser
   /uphonewebbrowser/i: uphone-browser
@@ -452,6 +454,7 @@ rules:
   '/(?<!devicename:)nokia|nokiabrowser/i': nokiabrowser
   /cloudflarewebscanner/i: cloudflare-web-scanner
   '/bonprix mobile app/i': bonprix-app
+  /mistralai-training/i: mistralai-training
   /linkdexbot-mobile/i: linkdex-bot-mobile
   /oai-searchbot/i: oai-searchbot
   /keenable-user/i: keenable-user

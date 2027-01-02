@@ -3,7 +3,7 @@
 /**
  * This file is part of the browser-detector package.
  *
- * Copyright (c) 2012-2026, Thomas Mueller <mimmi20@live.de>
+ * Copyright (c) 2012-2027, Thomas Mueller <mimmi20@live.de>
  *
  * For the full copyright and license information, please view the LICENSE
  * file that was distributed with this source code.
@@ -482,7 +482,7 @@ final class XRequestedWithClientCode implements ClientCodeInterface
             'com.fevdev.nakedbrowser', 'com.fevdev.nakedbrowserlts' => 'naked-browser',
             'com.fevdev.nakedbrowserpro' => 'naked-browser-pro',
             'com.ksmobile.launcher' => 'cm-launcher',
-            'com.facebook.aura' => 'muse',
+            'com.facebook.aura', 'aura' => 'muse',
             'com.codamigo.famigo' => 'famino-shared-family-calendar',
             default => null,
         };

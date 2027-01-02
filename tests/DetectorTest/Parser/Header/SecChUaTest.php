@@ -3,7 +3,7 @@
 /**
  * This file is part of the browser-detector package.
  *
- * Copyright (c) 2012-2026, Thomas Mueller <mimmi20@live.de>
+ * Copyright (c) 2012-2027, Thomas Mueller <mimmi20@live.de>
  *
  * For the full copyright and license information, please view the LICENSE
  * file that was distributed with this source code.
@@ -29,10 +29,10 @@ use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\Exception;
 use PHPUnit\Framework\ExpectationFailedException;
 use PHPUnit\Framework\TestCase;
+use UaArchitecture\Architecture;
+use UaBits\Bits;
 use UaRequest\Exception\NotFoundException;
 use UaRequest\Header\ClientHeader;
-use UaResult\Bits\Bits;
-use UaResult\Device\Architecture;
 use UnexpectedValueException;
 
 use function in_array;
@@ -303,6 +303,7 @@ final class SecChUaTest extends TestCase
             ['"Not:A-Brand";v="8", "Chromium";v="156", "Neo";v="156"', true, 'neo-browser', true, '156.0.0', true, Engine::blink, true, '156.0.0'],
             ['"None";v="4", "Chromium";v="138", "Not.A/Brand";v="24"', false, null, false, null, true, Engine::blink, true, '138.0.0'],
             ['"Opera GX Android";v="3", "Opera GX Android";v="3", "Android WebView";v="149", "Chromium";v="149", "Not)A;Brand";v="24"', true, 'opera-gx', true, '3.0.0', true, Engine::blink, true, '149.0.0'],
+            ['"Google Chrome";v="142", "Vivaldi";v="7.7", "Chromium";v="142", "Not_A Brand";v="99"', true, 'vivaldi', true, '7.7.0', true, Engine::blink, true, '142.0.0'],
         ];
     }
 }

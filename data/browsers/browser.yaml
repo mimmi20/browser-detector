@@ -5518,9 +5518,27 @@ nuanti-meta:
 data443-oracle-browser:
   name: Data443-OracleBrowser
   manufacturer: data-443-risk-mitigation
-  type: crawler
+  type: browser
   version:
     factory: \BrowserDetector\Version\VersionBuilderFactory
     search:
       - Data443-OracleBrowser
   engine: unknown
+supermium:
+  name: Supermium
+  manufacturer: shane-fournier
+  type: browser
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Supermium
+  engine: unknown
+camoufox:
+  name: Camoufox
+  manufacturer: unknown
+  type: browser
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Camoufox
+  engine: gecko

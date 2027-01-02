@@ -3,7 +3,7 @@
 /**
  * This file is part of the browser-detector package.
  *
- * Copyright (c) 2012-2026, Thomas Mueller <mimmi20@live.de>
+ * Copyright (c) 2012-2027, Thomas Mueller <mimmi20@live.de>
  *
  * For the full copyright and license information, please view the LICENSE
  * file that was distributed with this source code.
@@ -24,11 +24,11 @@ use Psr\Log\LoggerInterface;
 use ReflectionException;
 use ReflectionProperty;
 use RuntimeException;
+use UaArchitecture\Architecture;
+use UaBits\Bits;
 use UaDeviceType\Type;
 use UaLoader\Exception\NotFoundException;
-use UaResult\Bits\Bits;
 use UaResult\Company\Company;
-use UaResult\Device\Architecture;
 use UaResult\Device\Device;
 use UaResult\Device\Display;
 use UnexpectedValueException;

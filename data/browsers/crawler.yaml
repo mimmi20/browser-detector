@@ -17437,3 +17437,156 @@ mrc-labs-studio:
     search:
       - MRC-Labs-Studio
   engine: unknown
+robots-check:
+  name: robots-check
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - robots-check
+  engine: unknown
+dronacharya-jobs-bot:
+  name: DronacharyaJobsBot
+  manufacturer: aback-group
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - DronacharyaJobsBot
+  engine: unknown
+web-image-archive:
+  name: WebImageArchive
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - WebImageArchive
+  engine: unknown
+woxa-search:
+  name: WoxaSearch
+  manufacturer: woxa
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - WoxaSearch
+  engine: unknown
+digalead:
+  name: digalead
+  manufacturer: rondix-ventures
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - digalead
+  engine: unknown
+gcpjson-links:
+  name: gcpjson-links
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - gcpjson-links
+  engine: unknown
+de-domain-archive:
+  name: DE-Domain-Archive
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - DE-Domain-Archive
+  engine: unknown
+security-assessment-harvester:
+  name: security-assessment-harvester
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - security-assessment-harvester
+  engine: unknown
+rprobe:
+  name: rprobe
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - rprobe
+  engine: unknown
+lesezeichen-check:
+  name: LesezeichenCheck
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - LesezeichenCheck
+  engine: unknown
+parse-bot:
+  name: Parsebot
+  manufacturer: parse-api
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Parsebot
+  engine: unknown
+privaia-jobs-indexer:
+  name: PrivaiaJobsIndexer
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - PrivaiaJobsIndexer
+  engine: unknown
+nytimes-newsgathering:
+  name: 'New York Times Newsgathering'
+  manufacturer: new-york-times
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - nyt_scraping
+  engine: null
+scope3:
+  name: Scope3
+  manufacturer: apostra
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Scope3
+  engine: null
+cozmo:
+  name: Cozmo
+  manufacturer: scan-my-seo
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - ScanMySEO
+  engine: null
+checkly:
+  name: Checkly
+  manufacturer: checkly
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - Checkly
+  engine: null
+fzjuelich-bot:
+  name: fzjuelich-bot
+  manufacturer: unknown
+  type: crawler
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - fzjuelich-bot
+  engine: unknown

@@ -3,7 +3,7 @@
 /**
  * This file is part of the browser-detector package.
  *
- * Copyright (c) 2012-2026, Thomas Mueller <mimmi20@live.de>
+ * Copyright (c) 2012-2027, Thomas Mueller <mimmi20@live.de>
  *
  * For the full copyright and license information, please view the LICENSE
  * file that was distributed with this source code.
@@ -25,7 +25,10 @@ use BrowserDetector\Version\NullVersion;
 use BrowserDetector\Version\VersionBuilder;
 use BrowserDetector\Version\VersionInterface;
 use Psr\Log\LoggerInterface;
+use UaArchitecture\Architecture;
+use UaBits\Bits;
 use UaDeviceType\Type;
+use UaFormFactor\FormFactor;
 use UaLoader\BrowserLoaderInterface;
 use UaLoader\Data\ClientDataInterface;
 use UaLoader\Data\DeviceDataInterface;
@@ -34,14 +37,11 @@ use UaLoader\Exception\NotFoundException;
 use UaLoader\PlatformLoaderInterface;
 use UaRequest\GenericRequestInterface;
 use UaRequest\Header\HeaderInterface;
-use UaResult\Bits\Bits;
 use UaResult\Browser\Browser;
 use UaResult\Browser\BrowserInterface;
 use UaResult\Company\Company;
-use UaResult\Device\Architecture;
 use UaResult\Device\Device;
 use UaResult\Device\Display;
-use UaResult\Device\FormFactor;
 use UaResult\Engine\Engine;
 use UaResult\Engine\EngineInterface;
 use UaResult\Os\Os;
@@ -508,6 +508,8 @@ final readonly class Headers
                         case 'cloudflare-web-scanner':
                         case 'xtracta-bot':
                         case 'anti-browser-spy':
+                        case 'i-ask-bot':
+                        case 'claude-agent':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 
@@ -551,6 +553,7 @@ final readonly class Headers
                         case 'web-image-collection-research':
                         case 'google-search':
                         case 'compliance-index-bot':
+                        case 'dataprovider-spider':
                             $clientCodename = $lastClientCodename;
                             $clientHeader   = array_last($headersWithClientCode);
 
@@ -680,7 +683,7 @@ final readonly class Headers
             'miui-browser', 'huawei-browser', 'hola', 'tusk-browser', 'ojr-browser', 'surfy-browser', 'smartview-browser', 'vibe-mate', 'vd-browser', 'arvin-browser', 'sp-browser', 'duckduck-bot' => $clientVersions['user-agent'] ?? array_last(
                 $clientVersions,
             ),
-            'vivaldi', 'samsungbrowser' => array_key_exists(
+            'vivaldi', 'samsungbrowser', 'yowser' => array_key_exists(
                 'sec-ch-ua-full-version-list',
                 $headersWithClientCodeFiltered,
             ) ? $clientVersions['sec-ch-ua-full-version-list']

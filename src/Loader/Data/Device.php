@@ -3,7 +3,7 @@
 /**
  * This file is part of the browser-detector package.
  *
- * Copyright (c) 2012-2026, Thomas Mueller <mimmi20@live.de>
+ * Copyright (c) 2012-2027, Thomas Mueller <mimmi20@live.de>
  *
  * For the full copyright and license information, please view the LICENSE
  * file that was distributed with this source code.
@@ -23,9 +23,9 @@ use RecursiveIteratorIterator;
 use SplFileInfo;
 use Symfony\Component\Yaml\Exception\ParseException;
 use Symfony\Component\Yaml\Yaml;
+use UaArchitecture\Architecture;
+use UaBits\Bits;
 use UaDeviceType\Type;
-use UaResult\Bits\Bits;
-use UaResult\Device\Architecture;
 use UnexpectedValueException;
 
 use function array_key_exists;
@@ -193,7 +193,8 @@ final class Device implements DataInterface
                     : null;
 
                 $this->items[$stringKey] = new DataDevice(
-                    architecture: Architecture::from($dataArchitecture ?? ''),
+                    architecture: Architecture::tryFrom($dataArchitecture ?? '')
+                        ?? Architecture::unknown,
                     deviceName: $data['deviceName'],
                     marketingName: $data['marketingName'],
                     manufacturer: $data['manufacturer'],

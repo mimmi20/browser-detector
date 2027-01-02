@@ -1385,3 +1385,12 @@ speedtest-go:
     search:
       - 'speedtest\-go'
   engine: null
+interactive-media-ads-sdk:
+  name: 'Interactive Media Ads SDK'
+  manufacturer: google
+  type: library
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - 'com\.google\.tvos\.GoogleInteractiveMediaAds'
+  engine: null

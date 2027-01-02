@@ -476,3 +476,12 @@ postman:
     search:
       - Postman
   engine: unknown
+fastmail:
+  name: Fastmail
+  manufacturer: unknown
+  type: service-agent
+  version:
+    factory: \BrowserDetector\Version\VersionBuilderFactory
+    search:
+      - FastmailUA
+  engine: unknown
